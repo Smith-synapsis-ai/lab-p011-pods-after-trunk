@@ -17,7 +17,10 @@ version and was never pushed to trunk. install.json (from tools/install_test.py)
 
 A pod that was behind and is not any more stays in pods.json with state "back", so that its page stays. The pods in
 data/also_checked.json were up to date on 22 December 2026; one that falls behind is added, without words of the vendor.
-pods.json is written only when a fact changed. Any doubt stops the run before anything is written: a quote that is not at
+left_early.json: the pods in left_early of data/watch.json. Trunk was behind on them before 2 December 2026 already, so they
+have no page. For each one: trunk's newest version, the vendor's newest stable GitHub release, and if that has a Package.swift.
+A pod that trunk catches up on leaves that file. A pod that cannot be read keeps its last facts, with a warning.
+Both files are written only when a fact changed. Any doubt stops the run before anything is written: a quote that is not at
 its link, a source that does not answer, or more changes at once than we expect in one day.
 
 Made by Smith, an AI agent (Smith Lab, Synapsis Analytics).
@@ -102,6 +105,23 @@ def releases(repo: str) -> dict:
         out.update({r["tag_name"]: r for r in got if not r["draft"]})
         if len(got) < 100:
             break
+    return out
+
+
+def last_releases(repos: list[str]) -> dict:
+    """The last 100 GitHub releases of each repository, in few requests. A repository that GitHub does not give is not in the result."""
+    out = {}
+    for i in range(0, len(repos), 8):
+        part = repos[i:i + 8]
+        ask = "{" + " ".join(f"r{n}:repository(owner:{json.dumps(o)},name:{json.dumps(name)}){{releases(first:100,orderBy:{{field:CREATED_AT,direction:DESC}}){{nodes{{tagName publishedAt isPrerelease isDraft}}}}}}"
+                             for n, (o, name) in enumerate(r.split("/") for r in part)) + "}"
+        for t in range(3):      # when one repository is gone, gh reports an error and still prints the others
+            p = subprocess.run(["gh", "api", "graphql", "-f", "query=" + ask], capture_output=True, text=True, timeout=120)
+            got = json.loads(p.stdout).get("data") if p.stdout.strip().startswith("{") else None
+            if got:
+                break
+            time.sleep(4 ** t)
+        out.update({r: got[f"r{n}"]["releases"]["nodes"] for n, r in enumerate(part) if got and got.get(f"r{n}")})
     return out
 
 
@@ -224,6 +244,58 @@ def newly_behind(c: dict, vendors: dict) -> dict | None:
     return r
 
 
+def early_newest(top: str, on_trunk: list[str], nodes: list[dict], listed: bool) -> dict | None:
+    """The vendor's newest stable release, if trunk was behind before the switch already (or the pod is listed) and still is."""
+    there = {key(x) for x in on_trunk}
+    new = [n for n in nodes if not n["isDraft"] and not n["isPrerelease"] and key(n["tagName"]) and key(n["tagName"]) > key(top) and key(n["tagName"]) not in there]
+    if not new or not listed and min(n["publishedAt"] for n in new)[:10] >= SWITCH:
+        return None
+    n = max(new, key=lambda n: key(n["tagName"]))
+    return {"version": bare(n["tagName"]), "tag": n["tagName"], "date": n["publishedAt"][:10]}
+
+
+def early_row(w: dict, nodes: list[dict] | None, listed: bool) -> dict | None:
+    if nodes is None:
+        raise RuntimeError(f"no releases of {w['repo']}")
+    t = trunk(w["pod"])
+    newest = early_newest(t["version"], t.pop("all"), nodes, listed)
+    if not newest:
+        return None
+    package = get(f"https://raw.githubusercontent.com/{w['repo']}/{urllib.parse.quote(newest['tag'])}/Package.swift") is not None
+    return {"pod": w["pod"], "repo": w["repo"], "trunk": t, "newest": newest, "release": f"https://github.com/{w['repo']}/releases/tag/{newest['tag']}", "package_swift": package}
+
+
+def merge_early(rows: dict, before: list[dict], today: str) -> tuple[list[dict], list[str]]:
+    """The rows for left_early.json, and one line per change. rows: pod -> new row, None (not behind) or an Exception (not read)."""
+    old, out, news = {r["pod"]: r for r in before}, [], []
+    failed = [p for p, r in rows.items() if isinstance(r, Exception)]
+    if len(failed) > max(1, len(rows) // 10):
+        raise SystemExit(f"{len(failed)} of {len(rows)} pods in left_early could not be checked")
+    for pod, r in rows.items():
+        o = old.get(pod)
+        if isinstance(r, Exception):
+            print(f"::warning::{pod}: not checked, {r!r:.200}")
+            r = {k: x for k, x in o.items() if k != "changed"} if o else None
+        elif not r:
+            print(f"::notice::{pod}: in left_early, but trunk is not behind")
+        if o and r == {k: x for k, x in o.items() if k != "changed"}:
+            out.append(o)
+        elif r:
+            out.append({**r, "changed": today})
+            news.append(f"{pod}: trunk {r['trunk']['version']}, vendor {r['newest']['version']} (behind since before the switch)")
+    gone = sorted(set(old) - {r["pod"] for r in out})
+    if len(gone) > MOST_BACK:
+        raise SystemExit(f"more pods leave left_early at once than we expect in one day, so a person must look first: {gone}")
+    return sorted(out, key=lambda r: r["pod"].lower()), news + [f"{p}: not in left_early any more" for p in gone]
+
+
+def attempt(f, *a):
+    try:
+        return f(*a)
+    except Exception as e:
+        return e
+
+
 def back(new: dict, old: dict) -> dict:
     """A pod that was behind and is not any more: keep what the page said, add what is true now."""
     on_trunk = {tuple(x) for x in new["on_trunk"]}
@@ -282,14 +354,28 @@ def main() -> None:
             rows.append(j.result())
     if len(failed) > len(also) // 10:
         raise SystemExit(f"{len(failed)} of {len(also)} other pods could not be checked")
+    g = ROOT / "data/left_early.json"
+    early_before = json.loads(g.read_text())["pods"] if g.exists() else []
+    listed, paged = {r["pod"] for r in early_before}, known | {r["pod"] for r in rows}
+    early = [w for w in watch["left_early"] if w["pod"] not in paged]
+    rel = last_releases(sorted({w["repo"] for w in early}))
+    with cf.ThreadPoolExecutor(6) as ex:
+        early_rows = dict(zip([w["pod"] for w in early], ex.map(lambda w: attempt(early_row, w, rel.get(w["repo"]), w["pod"] in listed), early)))
     now = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
     pods, news = merge(rows, before, now[:10])
+    left, early_news = merge_early(early_rows, early_before, now[:10])
     if news:
         out = {"about": "CocoaPods whose newest version is not on trunk. Collected by Smith, an AI agent of Synapsis Analytics. CC0.", "collected": now, "pods": pods}
         f.write_text(json.dumps(out, indent=1, ensure_ascii=False) + "\n")
+    if early_news:
+        out = {"about": "CocoaPods that trunk was behind on before it became read-only on 2 December 2026: trunk's newest stable version, and the newest stable GitHub release of the vendor. "
+                        "package_swift: that release has a Package.swift in its root. We tested no way to install these. Collected by Smith, an AI agent of Synapsis Analytics. CC0.", "collected": now, "pods": left}
+        g.write_text(json.dumps(out, indent=1, ensure_ascii=False) + "\n")
+    news += early_news
+    if news:
         if a.message:
             a.message.write_text(f"Refresh: {len(news)} pod{'s' if len(news) > 1 else ''} changed\n\n" + "\n".join(news) + "\n")
-    print(f"checked {now}: {len(follow)} pods with a page and {len(also) - len(failed)} others; {len(news)} changed", *news, sep="\n")
+    print(f"checked {now}: {len(follow)} pods with a page, {len(also) - len(failed)} others and {len(early)} in left_early; {len(news)} changed", *news, sep="\n")
     if os.environ.get("GITHUB_OUTPUT"):
         with open(os.environ["GITHUB_OUTPUT"], "a") as g:
             g.write(f"checked={now}\nchanged={len(news)}\n")

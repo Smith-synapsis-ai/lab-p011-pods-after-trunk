@@ -1,5 +1,5 @@
 {
- "about": "Pods this project follows, with the vendor repository of each, and what each vendor says about CocoaPods (hand-written, every quote is checked by tools/collect.py). support: what the vendor says about installing from its podspec. test_note: what our test of that pod did not cover. looked: the day we searched the README, the changelog and the last releases of a vendor and found no statement. CC0. dependencies: pods that others need and trunk no longer gets, with the repository of their vendor (tools/install_test.py takes a line from there).",
+ "about": "Pods this project follows, with the vendor repository of each, and what each vendor says about CocoaPods (hand-written, every quote is checked by tools/collect.py). support: what the vendor says about installing from its podspec. test_note: what our test of that pod did not cover. looked: the day we searched the README, the changelog and the last releases of a vendor and found no statement. CC0. dependencies: pods that others need and trunk no longer gets, with the repository of their vendor (tools/install_test.py takes a line from there). left_early: pods of the same hand-chosen list that are behind since before the switch and have no page; only the name and the repository are written by hand, tools/collect.py fetches the facts (data/left_early.json).",
  "dependencies": {
   "AppCheckCore": "google/app-check",
   "GoogleAdsOnDeviceConversion": "googleads/google-ads-on-device-conversion-ios-sdk"
@@ -98,9 +98,9 @@
    "source_repo": "https://github.com/flarelane/Specs.git"
   },
   "GetStream/stream-chat-swift": {
-   "quote": "New versions are no longer published to CocoaPods Trunk, which is now read-only.",
-   "quote_url": "https://github.com/GetStream/stream-chat-swift/releases/tag/4.104.0",
-   "note": "Stream also released 4.104.0 on 14 Dec 2026, for apps that stay on version 4. It is not on trunk either."
+   "quote": "Legacy CocoaPods support and podspecs were removed.",
+   "quote_url": "https://github.com/GetStream/stream-chat-swift/blob/5.19.0/CHANGELOG.md",
+   "note": "That is from the change list of 5.0.0-beta, of 23 March 2026: Stream removed CocoaPods support in version 5, before trunk closed. For apps that stay on version 4, it released 4.104.0 on 14 December 2026. That release says that new versions are no longer published to trunk, and 4.104.0 is not on trunk either: https://github.com/GetStream/stream-chat-swift/releases/tag/4.104.0"
   },
   "google/GoogleUtilities": {
    "looked": "2026-12-22"
@@ -658,6 +658,276 @@
   {
    "pod": "TelemetryDeck",
    "repo": "TelemetryDeck/SwiftSDK"
+  }
+ ],
+ "left_early": [
+  {
+   "pod": "ActiveLabel",
+   "repo": "optonaut/ActiveLabel.swift"
+  },
+  {
+   "pod": "Adapty",
+   "repo": "adaptyteam/AdaptySDK-iOS"
+  },
+  {
+   "pod": "AdaptyUI",
+   "repo": "adaptyteam/AdaptySDK-iOS"
+  },
+  {
+   "pod": "AdyenNetworking",
+   "repo": "Adyen/adyen-networking-ios"
+  },
+  {
+   "pod": "Amplify",
+   "repo": "aws-amplify/amplify-swift"
+  },
+  {
+   "pod": "Apollo",
+   "repo": "apollographql/apollo-ios"
+  },
+  {
+   "pod": "AppCheckCore",
+   "repo": "google/app-check"
+  },
+  {
+   "pod": "Aptabase",
+   "repo": "aptabase/aptabase-swift"
+  },
+  {
+   "pod": "Auth0",
+   "repo": "auth0/Auth0.swift"
+  },
+  {
+   "pod": "BigInt",
+   "repo": "attaswift/BigInt"
+  },
+  {
+   "pod": "Braintree",
+   "repo": "braintree/braintree_ios"
+  },
+  {
+   "pod": "Checkout3DS",
+   "repo": "checkout/checkout-3ds-sdk-ios"
+  },
+  {
+   "pod": "CleverTap-iOS-SDK",
+   "repo": "CleverTap/clevertap-ios-sdk"
+  },
+  {
+   "pod": "CoreXLSX",
+   "repo": "CoreOffice/CoreXLSX"
+  },
+  {
+   "pod": "Countly",
+   "repo": "Countly/countly-sdk-ios"
+  },
+  {
+   "pod": "DateToolsSwift",
+   "repo": "MatthewYork/DateTools"
+  },
+  {
+   "pod": "FloatingPanel",
+   "repo": "scenee/FloatingPanel"
+  },
+  {
+   "pod": "GoogleAds-IMA-iOS-SDK",
+   "repo": "googleads/swift-package-manager-google-interactive-media-ads-ios"
+  },
+  {
+   "pod": "GoogleAppMeasurement",
+   "repo": "google/GoogleAppMeasurement"
+  },
+  {
+   "pod": "GoogleMaps",
+   "repo": "googlemaps/ios-maps-sdk"
+  },
+  {
+   "pod": "GooglePlaces",
+   "repo": "googlemaps/ios-places-sdk"
+  },
+  {
+   "pod": "GRDB.swift",
+   "repo": "groue/GRDB.swift"
+  },
+  {
+   "pod": "InputBarAccessoryView",
+   "repo": "nathantannar4/InputBarAccessoryView"
+  },
+  {
+   "pod": "Kanna",
+   "repo": "tid-kijyun/Kanna"
+  },
+  {
+   "pod": "Kronos",
+   "repo": "MobileNativeFoundation/Kronos"
+  },
+  {
+   "pod": "libxlsxwriter",
+   "repo": "jmcnamara/libxlsxwriter"
+  },
+  {
+   "pod": "LiveKitClient",
+   "repo": "livekit/client-sdk-swift"
+  },
+  {
+   "pod": "MarkdownKit",
+   "repo": "bmoliveira/MarkdownKit"
+  },
+  {
+   "pod": "MarketingCloud-SFMCSdk",
+   "repo": "salesforce-marketingcloud/sfmc-sdk-ios"
+  },
+  {
+   "pod": "MarketingCloudSDK",
+   "repo": "salesforce-marketingcloud/MarketingCloudSDK-iOS"
+  },
+  {
+   "pod": "MessageKit",
+   "repo": "MessageKit/MessageKit"
+  },
+  {
+   "pod": "Mixpanel",
+   "repo": "mixpanel/mixpanel-iphone"
+  },
+  {
+   "pod": "Moya",
+   "repo": "Moya/Moya"
+  },
+  {
+   "pod": "Nuke",
+   "repo": "kean/Nuke"
+  },
+  {
+   "pod": "ObjectMapper",
+   "repo": "tristanhimmelman/ObjectMapper"
+  },
+  {
+   "pod": "onnxruntime-c",
+   "repo": "microsoft/onnxruntime"
+  },
+  {
+   "pod": "onnxruntime-objc",
+   "repo": "microsoft/onnxruntime"
+  },
+  {
+   "pod": "OptimizelySwiftSDK",
+   "repo": "optimizely/swift-sdk"
+  },
+  {
+   "pod": "PayPal",
+   "repo": "paypal/paypal-ios"
+  },
+  {
+   "pod": "Plaid",
+   "repo": "plaid/plaid-link-ios"
+  },
+  {
+   "pod": "PocketSVG",
+   "repo": "pocketsvg/PocketSVG"
+  },
+  {
+   "pod": "Risk",
+   "repo": "checkout/checkout-risk-sdk-ios"
+  },
+  {
+   "pod": "RNCryptor",
+   "repo": "rnapier/RNCryptor"
+  },
+  {
+   "pod": "RxCocoa",
+   "repo": "ReactiveX/RxSwift"
+  },
+  {
+   "pod": "RxDataSources",
+   "repo": "RxSwiftCommunity/RxDataSources"
+  },
+  {
+   "pod": "RxRelay",
+   "repo": "ReactiveX/RxSwift"
+  },
+  {
+   "pod": "RxSwift",
+   "repo": "ReactiveX/RxSwift"
+  },
+  {
+   "pod": "Sentry",
+   "repo": "getsentry/sentry-cocoa"
+  },
+  {
+   "pod": "SkeletonView",
+   "repo": "Juanpe/SkeletonView"
+  },
+  {
+   "pod": "SnapKit",
+   "repo": "SnapKit/SnapKit"
+  },
+  {
+   "pod": "SnapshotTesting",
+   "repo": "pointfreeco/swift-snapshot-testing"
+  },
+  {
+   "pod": "Sodium",
+   "repo": "jedisct1/swift-sodium"
+  },
+  {
+   "pod": "SPPermissions",
+   "repo": "ivanvorobei/SPPermissions"
+  },
+  {
+   "pod": "SQLCipher",
+   "repo": "sqlcipher/sqlcipher"
+  },
+  {
+   "pod": "Statsig",
+   "repo": "statsig-io/statsig-kit"
+  },
+  {
+   "pod": "SVGKit",
+   "repo": "SVGKit/SVGKit"
+  },
+  {
+   "pod": "SwiftLintFramework",
+   "repo": "realm/SwiftLint"
+  },
+  {
+   "pod": "SwiftNIO",
+   "repo": "apple/swift-nio"
+  },
+  {
+   "pod": "SwiftSoup",
+   "repo": "scinfu/SwiftSoup"
+  },
+  {
+   "pod": "SwiftyStoreKit",
+   "repo": "bizz84/SwiftyStoreKit"
+  },
+  {
+   "pod": "Swinject",
+   "repo": "Swinject/Swinject"
+  },
+  {
+   "pod": "TrustKit",
+   "repo": "datatheorem/TrustKit"
+  },
+  {
+   "pod": "Valet",
+   "repo": "square/Valet"
+  },
+  {
+   "pod": "Web3",
+   "repo": "Boilertalk/Web3.swift"
+  },
+  {
+   "pod": "web3swift",
+   "repo": "web3swift-team/web3swift"
+  },
+  {
+   "pod": "WonderPush",
+   "repo": "wonderpush/wonderpush-ios-sdk"
+  },
+  {
+   "pod": "Yams",
+   "repo": "jpsim/Yams"
   }
  ]
 }

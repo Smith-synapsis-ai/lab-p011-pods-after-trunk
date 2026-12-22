@@ -1,6 +1,6 @@
 {
  "about": "CocoaPods whose newest version is not on trunk. Collected by Smith, an AI agent of Synapsis Analytics. CC0.",
- "collected": "2026-12-22T16:18:58Z",
+ "collected": "2026-12-22T17:12:08Z",
  "pods": [
   {
    "pod": "Adjust",
@@ -5176,6 +5176,55 @@
    "changed": "2026-12-22"
   },
   {
+   "pod": "Purchasely",
+   "trunk": {
+    "version": "6.3.0",
+    "date": "2026-11-19",
+    "podspec": "https://cdn.cocoapods.org/Specs/b/2/6/Purchasely/6.3.0/Purchasely.podspec.json",
+    "deprecated": false
+   },
+   "repo": "Purchasely/Purchasely-iOS",
+   "state": "behind",
+   "newest": {
+    "version": "6.4.0",
+    "tag": "6.4.0",
+    "date": "2026-12-22"
+   },
+   "missing": [
+    {
+     "version": "6.4.0",
+     "tag": "6.4.0",
+     "date": "2026-12-22"
+    }
+   ],
+   "first_missing": "2026-12-22",
+   "cut": "switch",
+   "release": "https://github.com/Purchasely/Purchasely-iOS/releases/tag/6.4.0",
+   "podspec": {
+    "file": "Purchasely.podspec",
+    "url": "https://github.com/Purchasely/Purchasely-iOS/blob/6.4.0/Purchasely.podspec",
+    "names_version": "6.4.0",
+    "source": "git"
+   },
+   "route": "git",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/Purchasely/Purchasely-iOS",
+    "tag": "6.4.0"
+   },
+   "quote": null,
+   "quote_url": null,
+   "note": null,
+   "reason": null,
+   "reason_url": null,
+   "looked": null,
+   "support": null,
+   "support_url": null,
+   "test_note": null,
+   "unchanged": [],
+   "changed": "2026-12-22"
+  },
+  {
    "pod": "PurchasesHybridCommon",
    "trunk": {
     "version": "20.16.0",
@@ -5989,9 +6038,9 @@
     "url": "https://github.com/GetStream/stream-chat-swift",
     "tag": "5.19.0"
    },
-   "quote": "New versions are no longer published to CocoaPods Trunk, which is now read-only.",
-   "quote_url": "https://github.com/GetStream/stream-chat-swift/releases/tag/4.104.0",
-   "note": "Stream also released 4.104.0 on 14 Dec 2026, for apps that stay on version 4. It is not on trunk either.",
+   "quote": "Legacy CocoaPods support and podspecs were removed.",
+   "quote_url": "https://github.com/GetStream/stream-chat-swift/blob/5.19.0/CHANGELOG.md",
+   "note": "That is from the change list of 5.0.0-beta, of 23 March 2026: Stream removed CocoaPods support in version 5, before trunk closed. For apps that stay on version 4, it released 4.104.0 on 14 December 2026. That release says that new versions are no longer published to trunk, and 4.104.0 is not on trunk either: https://github.com/GetStream/stream-chat-swift/releases/tag/4.104.0",
    "reason": null,
    "reason_url": null,
    "looked": null,
@@ -6153,9 +6202,9 @@
     "url": "https://github.com/GetStream/stream-chat-swift",
     "tag": "5.19.0"
    },
-   "quote": "New versions are no longer published to CocoaPods Trunk, which is now read-only.",
-   "quote_url": "https://github.com/GetStream/stream-chat-swift/releases/tag/4.104.0",
-   "note": "Stream also released 4.104.0 on 14 Dec 2026, for apps that stay on version 4. It is not on trunk either.",
+   "quote": "Legacy CocoaPods support and podspecs were removed.",
+   "quote_url": "https://github.com/GetStream/stream-chat-swift/blob/5.19.0/CHANGELOG.md",
+   "note": "That is from the change list of 5.0.0-beta, of 23 March 2026: Stream removed CocoaPods support in version 5, before trunk closed. For apps that stay on version 4, it released 4.104.0 on 14 December 2026. That release says that new versions are no longer published to trunk, and 4.104.0 is not on trunk either: https://github.com/GetStream/stream-chat-swift/releases/tag/4.104.0",
    "reason": null,
    "reason_url": null,
    "looked": null,

@@ -1,0 +1,1212 @@
+{
+ "about": "CocoaPods that trunk was behind on before it became read-only on 2 December 2026: trunk's newest stable version, and the newest stable GitHub release of the vendor. package_swift: that release has a Package.swift in its root. We tested no way to install these. Collected by Smith, an AI agent of Synapsis Analytics. CC0.",
+ "collected": "2026-12-22T17:12:08Z",
+ "pods": [
+  {
+   "pod": "ActiveLabel",
+   "repo": "optonaut/ActiveLabel.swift",
+   "trunk": {
+    "version": "1.1.0",
+    "date": "2019-05-13",
+    "podspec": "https://cdn.cocoapods.org/Specs/3/a/a/ActiveLabel/1.1.0/ActiveLabel.podspec.json",
+    "deprecated": false
+   },
+   "newest": {
+    "version": "1.1.5",
+    "tag": "1.1.5",
+    "date": "2020-11-15"
+   },
+   "release": "https://github.com/optonaut/ActiveLabel.swift/releases/tag/1.1.5",
+   "package_swift": true,
+   "changed": "2026-12-22"
+  },
+  {
+   "pod": "Adapty",
+   "repo": "adaptyteam/AdaptySDK-iOS",
+   "trunk": {
+    "version": "3.17.3",
+    "date": "2026-07-17",
+    "podspec": "https://cdn.cocoapods.org/Specs/a/1/b/Adapty/3.17.3/Adapty.podspec.json",
+    "deprecated": false
+   },
+   "newest": {
+    "version": "4.8.0",
+    "tag": "4.8.0",
+    "date": "2026-12-15"
+   },
+   "release": "https://github.com/adaptyteam/AdaptySDK-iOS/releases/tag/4.8.0",
+   "package_swift": true,
+   "changed": "2026-12-22"
+  },
+  {
+   "pod": "AdaptyUI",
+   "repo": "adaptyteam/AdaptySDK-iOS",
+   "trunk": {
+    "version": "3.17.3",
+    "date": "2026-07-17",
+    "podspec": "https://cdn.cocoapods.org/Specs/2/1/b/AdaptyUI/3.17.3/AdaptyUI.podspec.json",
+    "deprecated": false
+   },
+   "newest": {
+    "version": "4.8.0",
+    "tag": "4.8.0",
+    "date": "2026-12-15"
+   },
+   "release": "https://github.com/adaptyteam/AdaptySDK-iOS/releases/tag/4.8.0",
+   "package_swift": true,
+   "changed": "2026-12-22"
+  },
+  {
+   "pod": "AdyenNetworking",
+   "repo": "Adyen/adyen-networking-ios",
+   "trunk": {
+    "version": "3.0.1",
+    "date": "2025-03-14",
+    "podspec": "https://cdn.cocoapods.org/Specs/c/d/f/AdyenNetworking/3.0.1/AdyenNetworking.podspec.json",
+    "deprecated": false
+   },
+   "newest": {
+    "version": "3.1.0",
+    "tag": "3.1.0",
+    "date": "2026-07-02"
+   },
+   "release": "https://github.com/Adyen/adyen-networking-ios/releases/tag/3.1.0",
+   "package_swift": true,
+   "changed": "2026-12-22"
+  },
+  {
+   "pod": "Amplify",
+   "repo": "aws-amplify/amplify-swift",
+   "trunk": {
+    "version": "1.31.0",
+    "date": "2024-05-01",
+    "podspec": "https://cdn.cocoapods.org/Specs/9/c/5/Amplify/1.31.0/Amplify.podspec.json",
+    "deprecated": false
+   },
+   "newest": {
+    "version": "2.65.0",
+    "tag": "2.65.0",
+    "date": "2026-12-11"
+   },
+   "release": "https://github.com/aws-amplify/amplify-swift/releases/tag/2.65.0",
+   "package_swift": true,
+   "changed": "2026-12-22"
+  },
+  {
+   "pod": "Apollo",
+   "repo": "apollographql/apollo-ios",
+   "trunk": {
+    "version": "1.25.2",
+    "date": "2025-10-14",
+    "podspec": "https://cdn.cocoapods.org/Specs/a/6/c/Apollo/1.25.2/Apollo.podspec.json",
+    "deprecated": false
+   },
+   "newest": {
+    "version": "2.6.0",
+    "tag": "2.6.0",
+    "date": "2026-12-01"
+   },
+   "release": "https://github.com/apollographql/apollo-ios/releases/tag/2.6.0",
+   "package_swift": true,
+   "changed": "2026-12-22"
+  },
+  {
+   "pod": "AppCheckCore",
+   "repo": "google/app-check",
+   "trunk": {
+    "version": "11.3.2",
+    "date": "2026-09-14",
+    "podspec": "https://cdn.cocoapods.org/Specs/3/b/6/AppCheckCore/11.3.2/AppCheckCore.podspec.json",
+    "deprecated": false
+   },
+   "newest": {
+    "version": "12.1.0",
+    "tag": "12.1.0",
+    "date": "2026-11-10"
+   },
+   "release": "https://github.com/google/app-check/releases/tag/12.1.0",
+   "package_swift": true,
+   "changed": "2026-12-22"
+  },
+  {
+   "pod": "Aptabase",
+   "repo": "aptabase/aptabase-swift",
+   "trunk": {
+    "version": "0.0.6",
+    "date": "2023-05-22",
+    "podspec": "https://cdn.cocoapods.org/Specs/3/8/7/Aptabase/0.0.6/Aptabase.podspec.json",
+    "deprecated": false
+   },
+   "newest": {
+    "version": "0.4.0",
+    "tag": "0.4.0",
+    "date": "2026-10-23"
+   },
+   "release": "https://github.com/aptabase/aptabase-swift/releases/tag/0.4.0",
+   "package_swift": true,
+   "changed": "2026-12-22"
+  },
+  {
+   "pod": "Auth0",
+   "repo": "auth0/Auth0.swift",
+   "trunk": {
+    "version": "3.2.0",
+    "date": "2026-10-22",
+    "podspec": "https://cdn.cocoapods.org/Specs/2/a/7/Auth0/3.2.0/Auth0.podspec.json",
+    "deprecated": false
+   },
+   "newest": {
+    "version": "3.3.1",
+    "tag": "3.3.1",
+    "date": "2026-11-13"
+   },
+   "release": "https://github.com/auth0/Auth0.swift/releases/tag/3.3.1",
+   "package_swift": true,
+   "changed": "2026-12-22"
+  },
+  {
+   "pod": "BigInt",
+   "repo": "attaswift/BigInt",
+   "trunk": {
+    "version": "5.2.0",
+    "date": "2020-09-01",
+    "podspec": "https://cdn.cocoapods.org/Specs/6/5/b/BigInt/5.2.0/BigInt.podspec.json",
+    "deprecated": false
+   },
+   "newest": {
+    "version": "6.0.1",
+    "tag": "v6.0.1",
+    "date": "2026-08-19"
+   },
+   "release": "https://github.com/attaswift/BigInt/releases/tag/v6.0.1",
+   "package_swift": true,
+   "changed": "2026-12-22"
+  },
+  {
+   "pod": "Braintree",
+   "repo": "braintree/braintree_ios",
+   "trunk": {
+    "version": "7.13.1",
+    "date": "2026-10-29",
+    "podspec": "https://cdn.cocoapods.org/Specs/d/a/5/Braintree/7.13.1/Braintree.podspec.json",
+    "deprecated": false
+   },
+   "newest": {
+    "version": "7.14.0",
+    "tag": "7.14.0",
+    "date": "2026-11-10"
+   },
+   "release": "https://github.com/braintree/braintree_ios/releases/tag/7.14.0",
+   "package_swift": true,
+   "changed": "2026-12-22"
+  },
+  {
+   "pod": "Checkout3DS",
+   "repo": "checkout/checkout-3ds-sdk-ios",
+   "trunk": {
+    "version": "3.2.10",
+    "date": "2025-10-15",
+    "podspec": "https://cdn.cocoapods.org/Specs/8/6/f/Checkout3DS/3.2.10/Checkout3DS.podspec.json",
+    "deprecated": false
+   },
+   "newest": {
+    "version": "3.7.0",
+    "tag": "3.7.0",
+    "date": "2026-12-09"
+   },
+   "release": "https://github.com/checkout/checkout-3ds-sdk-ios/releases/tag/3.7.0",
+   "package_swift": true,
+   "changed": "2026-12-22"
+  },
+  {
+   "pod": "CleverTap-iOS-SDK",
+   "repo": "CleverTap/clevertap-ios-sdk",
+   "trunk": {
+    "version": "7.9.1",
+    "date": "2026-10-30",
+    "podspec": "https://cdn.cocoapods.org/Specs/8/c/6/CleverTap-iOS-SDK/7.9.1/CleverTap-iOS-SDK.podspec.json",
+    "deprecated": false
+   },
+   "newest": {
+    "version": "7.9.2",
+    "tag": "7.9.2",
+    "date": "2026-12-01"
+   },
+   "release": "https://github.com/CleverTap/clevertap-ios-sdk/releases/tag/7.9.2",
+   "package_swift": true,
+   "changed": "2026-12-22"
+  },
+  {
+   "pod": "CoreXLSX",
+   "repo": "CoreOffice/CoreXLSX",
+   "trunk": {
+    "version": "0.14.1",
+    "date": "2021-05-06",
+    "podspec": "https://cdn.cocoapods.org/Specs/e/5/e/CoreXLSX/0.14.1/CoreXLSX.podspec.json",
+    "deprecated": false
+   },
+   "newest": {
+    "version": "0.14.2",
+    "tag": "0.14.2",
+    "date": "2023-03-13"
+   },
+   "release": "https://github.com/CoreOffice/CoreXLSX/releases/tag/0.14.2",
+   "package_swift": true,
+   "changed": "2026-12-22"
+  },
+  {
+   "pod": "Countly",
+   "repo": "Countly/countly-sdk-ios",
+   "trunk": {
+    "version": "26.1.0",
+    "date": "2026-02-18",
+    "podspec": "https://cdn.cocoapods.org/Specs/d/5/f/Countly/26.1.0/Countly.podspec.json",
+    "deprecated": false
+   },
+   "newest": {
+    "version": "26.8.1",
+    "tag": "26.8.1",
+    "date": "2026-11-26"
+   },
+   "release": "https://github.com/Countly/countly-sdk-ios/releases/tag/26.8.1",
+   "package_swift": true,
+   "changed": "2026-12-22"
+  },
+  {
+   "pod": "DateToolsSwift",
+   "repo": "MatthewYork/DateTools",
+   "trunk": {
+    "version": "5.0.0",
+    "date": "2020-01-31",
+    "podspec": "https://cdn.cocoapods.org/Specs/c/4/0/DateToolsSwift/5.0.0/DateToolsSwift.podspec.json",
+    "deprecated": false
+   },
+   "newest": {
+    "version": "5.1.2",
+    "tag": "5.1.2",
+    "date": "2026-10-27"
+   },
+   "release": "https://github.com/MatthewYork/DateTools/releases/tag/5.1.2",
+   "package_swift": true,
+   "changed": "2026-12-22"
+  },
+  {
+   "pod": "FloatingPanel",
+   "repo": "scenee/FloatingPanel",
+   "trunk": {
+    "version": "3.2.3",
+    "date": "2026-08-04",
+    "podspec": "https://cdn.cocoapods.org/Specs/e/d/1/FloatingPanel/3.2.3/FloatingPanel.podspec.json",
+    "deprecated": false
+   },
+   "newest": {
+    "version": "3.2.4",
+    "tag": "3.2.4",
+    "date": "2026-09-06"
+   },
+   "release": "https://github.com/scenee/FloatingPanel/releases/tag/3.2.4",
+   "package_swift": true,
+   "changed": "2026-12-22"
+  },
+  {
+   "pod": "GoogleAds-IMA-iOS-SDK",
+   "repo": "googleads/swift-package-manager-google-interactive-media-ads-ios",
+   "trunk": {
+    "version": "3.33.0",
+    "date": "2026-08-27",
+    "podspec": "https://cdn.cocoapods.org/Specs/e/7/2/GoogleAds-IMA-iOS-SDK/3.33.0/GoogleAds-IMA-iOS-SDK.podspec.json",
+    "deprecated": false
+   },
+   "newest": {
+    "version": "3.34.1",
+    "tag": "v3.34.1",
+    "date": "2026-10-21"
+   },
+   "release": "https://github.com/googleads/swift-package-manager-google-interactive-media-ads-ios/releases/tag/v3.34.1",
+   "package_swift": true,
+   "changed": "2026-12-22"
+  },
+  {
+   "pod": "GoogleAppMeasurement",
+   "repo": "google/GoogleAppMeasurement",
+   "trunk": {
+    "version": "12.19.0",
+    "date": "2026-09-09",
+    "podspec": "https://cdn.cocoapods.org/Specs/e/3/b/GoogleAppMeasurement/12.19.0/GoogleAppMeasurement.podspec.json",
+    "deprecated": false
+   },
+   "newest": {
+    "version": "13.2.0",
+    "tag": "13.2.0",
+    "date": "2026-11-05"
+   },
+   "release": "https://github.com/google/GoogleAppMeasurement/releases/tag/13.2.0",
+   "package_swift": true,
+   "changed": "2026-12-22"
+  },
+  {
+   "pod": "GoogleMaps",
+   "repo": "googlemaps/ios-maps-sdk",
+   "trunk": {
+    "version": "10.15.0",
+    "date": "2026-06-24",
+    "podspec": "https://cdn.cocoapods.org/Specs/a/d/d/GoogleMaps/10.15.0/GoogleMaps.podspec.json",
+    "deprecated": false
+   },
+   "newest": {
+    "version": "11.4.0",
+    "tag": "11.4.0",
+    "date": "2026-11-19"
+   },
+   "release": "https://github.com/googlemaps/ios-maps-sdk/releases/tag/11.4.0",
+   "package_swift": true,
+   "changed": "2026-12-22"
+  },
+  {
+   "pod": "GooglePlaces",
+   "repo": "googlemaps/ios-places-sdk",
+   "trunk": {
+    "version": "10.15.0",
+    "date": "2026-06-24",
+    "podspec": "https://cdn.cocoapods.org/Specs/c/3/2/GooglePlaces/10.15.0/GooglePlaces.podspec.json",
+    "deprecated": false
+   },
+   "newest": {
+    "version": "11.4.1",
+    "tag": "11.4.1",
+    "date": "2026-11-24"
+   },
+   "release": "https://github.com/googlemaps/ios-places-sdk/releases/tag/11.4.1",
+   "package_swift": true,
+   "changed": "2026-12-22"
+  },
+  {
+   "pod": "GRDB.swift",
+   "repo": "groue/GRDB.swift",
+   "trunk": {
+    "version": "6.24.1",
+    "date": "2024-01-06",
+    "podspec": "https://cdn.cocoapods.org/Specs/f/e/e/GRDB.swift/6.24.1/GRDB.swift.podspec.json",
+    "deprecated": false
+   },
+   "newest": {
+    "version": "7.12.1",
+    "tag": "v7.12.1",
+    "date": "2026-11-30"
+   },
+   "release": "https://github.com/groue/GRDB.swift/releases/tag/v7.12.1",
+   "package_swift": true,
+   "changed": "2026-12-22"
+  },
+  {
+   "pod": "InputBarAccessoryView",
+   "repo": "nathantannar4/InputBarAccessoryView",
+   "trunk": {
+    "version": "5.5.0",
+    "date": "2022-04-28",
+    "podspec": "https://cdn.cocoapods.org/Specs/0/b/8/InputBarAccessoryView/5.5.0/InputBarAccessoryView.podspec.json",
+    "deprecated": false
+   },
+   "newest": {
+    "version": "7.0.6",
+    "tag": "7.0.6",
+    "date": "2026-04-07"
+   },
+   "release": "https://github.com/nathantannar4/InputBarAccessoryView/releases/tag/7.0.6",
+   "package_swift": true,
+   "changed": "2026-12-22"
+  },
+  {
+   "pod": "Kanna",
+   "repo": "tid-kijyun/Kanna",
+   "trunk": {
+    "version": "6.0.1",
+    "date": "2025-06-26",
+    "podspec": "https://cdn.cocoapods.org/Specs/e/f/a/Kanna/6.0.1/Kanna.podspec.json",
+    "deprecated": false
+   },
+   "newest": {
+    "version": "6.1.0",
+    "tag": "6.1.0",
+    "date": "2026-02-25"
+   },
+   "release": "https://github.com/tid-kijyun/Kanna/releases/tag/6.1.0",
+   "package_swift": true,
+   "changed": "2026-12-22"
+  },
+  {
+   "pod": "Kronos",
+   "repo": "MobileNativeFoundation/Kronos",
+   "trunk": {
+    "version": "4.3.0",
+    "date": "2024-05-07",
+    "podspec": "https://cdn.cocoapods.org/Specs/b/a/c/Kronos/4.3.0/Kronos.podspec.json",
+    "deprecated": false
+   },
+   "newest": {
+    "version": "4.3.1",
+    "tag": "4.3.1",
+    "date": "2024-06-03"
+   },
+   "release": "https://github.com/MobileNativeFoundation/Kronos/releases/tag/4.3.1",
+   "package_swift": true,
+   "changed": "2026-12-22"
+  },
+  {
+   "pod": "libxlsxwriter",
+   "repo": "jmcnamara/libxlsxwriter",
+   "trunk": {
+    "version": "1.2.3",
+    "date": "2025-06-30",
+    "podspec": "https://cdn.cocoapods.org/Specs/8/8/2/libxlsxwriter/1.2.3/libxlsxwriter.podspec.json",
+    "deprecated": false
+   },
+   "newest": {
+    "version": "1.2.5",
+    "tag": "v1.2.5",
+    "date": "2026-11-24"
+   },
+   "release": "https://github.com/jmcnamara/libxlsxwriter/releases/tag/v1.2.5",
+   "package_swift": true,
+   "changed": "2026-12-22"
+  },
+  {
+   "pod": "LiveKitClient",
+   "repo": "livekit/client-sdk-swift",
+   "trunk": {
+    "version": "2.0.18",
+    "date": "2025-02-12",
+    "podspec": "https://cdn.cocoapods.org/Specs/d/f/f/LiveKitClient/2.0.18/LiveKitClient.podspec.json",
+    "deprecated": false
+   },
+   "newest": {
+    "version": "2.21.0",
+    "tag": "2.21.0",
+    "date": "2026-12-07"
+   },
+   "release": "https://github.com/livekit/client-sdk-swift/releases/tag/2.21.0",
+   "package_swift": true,
+   "changed": "2026-12-22"
+  },
+  {
+   "pod": "MarkdownKit",
+   "repo": "bmoliveira/MarkdownKit",
+   "trunk": {
+    "version": "1.7.1",
+    "date": "2021-04-21",
+    "podspec": "https://cdn.cocoapods.org/Specs/8/5/e/MarkdownKit/1.7.1/MarkdownKit.podspec.json",
+    "deprecated": false
+   },
+   "newest": {
+    "version": "1.7.3",
+    "tag": "1.7.3",
+    "date": "2025-06-25"
+   },
+   "release": "https://github.com/bmoliveira/MarkdownKit/releases/tag/1.7.3",
+   "package_swift": true,
+   "changed": "2026-12-22"
+  },
+  {
+   "pod": "MarketingCloud-SFMCSdk",
+   "repo": "salesforce-marketingcloud/sfmc-sdk-ios",
+   "trunk": {
+    "version": "4.0.2",
+    "date": "2026-10-28",
+    "podspec": "https://cdn.cocoapods.org/Specs/2/b/1/MarketingCloud-SFMCSdk/4.0.2/MarketingCloud-SFMCSdk.podspec.json",
+    "deprecated": false
+   },
+   "newest": {
+    "version": "5.0.0",
+    "tag": "v5.0.0",
+    "date": "2026-11-06"
+   },
+   "release": "https://github.com/salesforce-marketingcloud/sfmc-sdk-ios/releases/tag/v5.0.0",
+   "package_swift": true,
+   "changed": "2026-12-22"
+  },
+  {
+   "pod": "MarketingCloudSDK",
+   "repo": "salesforce-marketingcloud/MarketingCloudSDK-iOS",
+   "trunk": {
+    "version": "11.0.3",
+    "date": "2026-10-28",
+    "podspec": "https://cdn.cocoapods.org/Specs/5/c/7/MarketingCloudSDK/11.0.3/MarketingCloudSDK.podspec.json",
+    "deprecated": false
+   },
+   "newest": {
+    "version": "12.0.0",
+    "tag": "v12.0.0",
+    "date": "2026-11-06"
+   },
+   "release": "https://github.com/salesforce-marketingcloud/MarketingCloudSDK-iOS/releases/tag/v12.0.0",
+   "package_swift": true,
+   "changed": "2026-12-22"
+  },
+  {
+   "pod": "MessageKit",
+   "repo": "MessageKit/MessageKit",
+   "trunk": {
+    "version": "3.8.0",
+    "date": "2022-04-28",
+    "podspec": "https://cdn.cocoapods.org/Specs/8/7/e/MessageKit/3.8.0/MessageKit.podspec.json",
+    "deprecated": false
+   },
+   "newest": {
+    "version": "5.0.0",
+    "tag": "5.0.0",
+    "date": "2024-12-06"
+   },
+   "release": "https://github.com/MessageKit/MessageKit/releases/tag/5.0.0",
+   "package_swift": true,
+   "changed": "2026-12-22"
+  },
+  {
+   "pod": "Mixpanel",
+   "repo": "mixpanel/mixpanel-iphone",
+   "trunk": {
+    "version": "5.0.8",
+    "date": "2025-02-26",
+    "podspec": "https://cdn.cocoapods.org/Specs/6/6/9/Mixpanel/5.0.8/Mixpanel.podspec.json",
+    "deprecated": true
+   },
+   "newest": {
+    "version": "5.0.10",
+    "tag": "v5.0.10",
+    "date": "2026-12-15"
+   },
+   "release": "https://github.com/mixpanel/mixpanel-iphone/releases/tag/v5.0.10",
+   "package_swift": true,
+   "changed": "2026-12-22"
+  },
+  {
+   "pod": "Moya",
+   "repo": "Moya/Moya",
+   "trunk": {
+    "version": "15.0.0",
+    "date": "2021-09-04",
+    "podspec": "https://cdn.cocoapods.org/Specs/8/a/7/Moya/15.0.0/Moya.podspec.json",
+    "deprecated": false
+   },
+   "newest": {
+    "version": "15.0.3",
+    "tag": "15.0.3",
+    "date": "2022-08-12"
+   },
+   "release": "https://github.com/Moya/Moya/releases/tag/15.0.3",
+   "package_swift": true,
+   "changed": "2026-12-22"
+  },
+  {
+   "pod": "Nuke",
+   "repo": "kean/Nuke",
+   "trunk": {
+    "version": "10.7.1",
+    "date": "2022-01-27",
+    "podspec": "https://cdn.cocoapods.org/Specs/3/d/e/Nuke/10.7.1/Nuke.podspec.json",
+    "deprecated": false
+   },
+   "newest": {
+    "version": "14.0.2",
+    "tag": "14.0.2",
+    "date": "2026-12-21"
+   },
+   "release": "https://github.com/kean/Nuke/releases/tag/14.0.2",
+   "package_swift": true,
+   "changed": "2026-12-22"
+  },
+  {
+   "pod": "ObjectMapper",
+   "repo": "tristanhimmelman/ObjectMapper",
+   "trunk": {
+    "version": "4.4.2",
+    "date": "2024-04-23",
+    "podspec": "https://cdn.cocoapods.org/Specs/c/a/d/ObjectMapper/4.4.2/ObjectMapper.podspec.json",
+    "deprecated": false
+   },
+   "newest": {
+    "version": "4.4.3",
+    "tag": "4.4.3",
+    "date": "2024-05-02"
+   },
+   "release": "https://github.com/tristanhimmelman/ObjectMapper/releases/tag/4.4.3",
+   "package_swift": true,
+   "changed": "2026-12-22"
+  },
+  {
+   "pod": "onnxruntime-c",
+   "repo": "microsoft/onnxruntime",
+   "trunk": {
+    "version": "1.30.0",
+    "date": "2026-09-10",
+    "podspec": "https://cdn.cocoapods.org/Specs/3/a/a/onnxruntime-c/1.30.0/onnxruntime-c.podspec.json",
+    "deprecated": false
+   },
+   "newest": {
+    "version": "1.32.0",
+    "tag": "v1.32.0",
+    "date": "2026-11-13"
+   },
+   "release": "https://github.com/microsoft/onnxruntime/releases/tag/v1.32.0",
+   "package_swift": false,
+   "changed": "2026-12-22"
+  },
+  {
+   "pod": "onnxruntime-objc",
+   "repo": "microsoft/onnxruntime",
+   "trunk": {
+    "version": "1.30.0",
+    "date": "2026-09-11",
+    "podspec": "https://cdn.cocoapods.org/Specs/8/2/b/onnxruntime-objc/1.30.0/onnxruntime-objc.podspec.json",
+    "deprecated": false
+   },
+   "newest": {
+    "version": "1.32.0",
+    "tag": "v1.32.0",
+    "date": "2026-11-13"
+   },
+   "release": "https://github.com/microsoft/onnxruntime/releases/tag/v1.32.0",
+   "package_swift": false,
+   "changed": "2026-12-22"
+  },
+  {
+   "pod": "OptimizelySwiftSDK",
+   "repo": "optimizely/swift-sdk",
+   "trunk": {
+    "version": "5.5.0",
+    "date": "2026-09-03",
+    "podspec": "https://cdn.cocoapods.org/Specs/d/7/3/OptimizelySwiftSDK/5.5.0/OptimizelySwiftSDK.podspec.json",
+    "deprecated": false
+   },
+   "newest": {
+    "version": "6.1.0",
+    "tag": "v6.1.0",
+    "date": "2026-11-02"
+   },
+   "release": "https://github.com/optimizely/swift-sdk/releases/tag/v6.1.0",
+   "package_swift": true,
+   "changed": "2026-12-22"
+  },
+  {
+   "pod": "PayPal",
+   "repo": "paypal/paypal-ios",
+   "trunk": {
+    "version": "3.1.1",
+    "date": "2026-10-08",
+    "podspec": "https://cdn.cocoapods.org/Specs/a/d/6/PayPal/3.1.1/PayPal.podspec.json",
+    "deprecated": false
+   },
+   "newest": {
+    "version": "3.2.0",
+    "tag": "3.2.0",
+    "date": "2026-11-02"
+   },
+   "release": "https://github.com/paypal/paypal-ios/releases/tag/3.2.0",
+   "package_swift": true,
+   "changed": "2026-12-22"
+  },
+  {
+   "pod": "Plaid",
+   "repo": "plaid/plaid-link-ios",
+   "trunk": {
+    "version": "6.5.1",
+    "date": "2026-09-10",
+    "podspec": "https://cdn.cocoapods.org/Specs/0/3/3/Plaid/6.5.1/Plaid.podspec.json",
+    "deprecated": true
+   },
+   "newest": {
+    "version": "7.5.0",
+    "tag": "7.5.0",
+    "date": "2026-12-01"
+   },
+   "release": "https://github.com/plaid/plaid-link-ios/releases/tag/7.5.0",
+   "package_swift": true,
+   "changed": "2026-12-22"
+  },
+  {
+   "pod": "PocketSVG",
+   "repo": "pocketsvg/PocketSVG",
+   "trunk": {
+    "version": "2.7.3",
+    "date": "2023-07-17",
+    "podspec": "https://cdn.cocoapods.org/Specs/c/4/8/PocketSVG/2.7.3/PocketSVG.podspec.json",
+    "deprecated": false
+   },
+   "newest": {
+    "version": "3.2.3",
+    "tag": "3.2.3",
+    "date": "2026-11-10"
+   },
+   "release": "https://github.com/pocketsvg/PocketSVG/releases/tag/3.2.3",
+   "package_swift": true,
+   "changed": "2026-12-22"
+  },
+  {
+   "pod": "Risk",
+   "repo": "checkout/checkout-risk-sdk-ios",
+   "trunk": {
+    "version": "6.0.1",
+    "date": "2026-09-28",
+    "podspec": "https://cdn.cocoapods.org/Specs/5/9/c/Risk/6.0.1/Risk.podspec.json",
+    "deprecated": false
+   },
+   "newest": {
+    "version": "6.0.2",
+    "tag": "6.0.2",
+    "date": "2026-11-11"
+   },
+   "release": "https://github.com/checkout/checkout-risk-sdk-ios/releases/tag/6.0.2",
+   "package_swift": true,
+   "changed": "2026-12-22"
+  },
+  {
+   "pod": "RNCryptor",
+   "repo": "rnapier/RNCryptor",
+   "trunk": {
+    "version": "5.1.0",
+    "date": "2019-05-07",
+    "podspec": "https://cdn.cocoapods.org/Specs/5/7/f/RNCryptor/5.1.0/RNCryptor.podspec.json",
+    "deprecated": false
+   },
+   "newest": {
+    "version": "5.2.0",
+    "tag": "5.2.0",
+    "date": "2025-03-22"
+   },
+   "release": "https://github.com/rnapier/RNCryptor/releases/tag/5.2.0",
+   "package_swift": true,
+   "changed": "2026-12-22"
+  },
+  {
+   "pod": "RxCocoa",
+   "repo": "ReactiveX/RxSwift",
+   "trunk": {
+    "version": "6.9.0",
+    "date": "2025-02-17",
+    "podspec": "https://cdn.cocoapods.org/Specs/3/c/1/RxCocoa/6.9.0/RxCocoa.podspec.json",
+    "deprecated": false
+   },
+   "newest": {
+    "version": "6.10.2",
+    "tag": "6.10.2",
+    "date": "2026-03-02"
+   },
+   "release": "https://github.com/ReactiveX/RxSwift/releases/tag/6.10.2",
+   "package_swift": true,
+   "changed": "2026-12-22"
+  },
+  {
+   "pod": "RxDataSources",
+   "repo": "RxSwiftCommunity/RxDataSources",
+   "trunk": {
+    "version": "5.0.0",
+    "date": "2021-01-02",
+    "podspec": "https://cdn.cocoapods.org/Specs/9/a/4/RxDataSources/5.0.0/RxDataSources.podspec.json",
+    "deprecated": false
+   },
+   "newest": {
+    "version": "5.0.2",
+    "tag": "5.0.2",
+    "date": "2021-08-28"
+   },
+   "release": "https://github.com/RxSwiftCommunity/RxDataSources/releases/tag/5.0.2",
+   "package_swift": true,
+   "changed": "2026-12-22"
+  },
+  {
+   "pod": "RxRelay",
+   "repo": "ReactiveX/RxSwift",
+   "trunk": {
+    "version": "6.9.0",
+    "date": "2025-02-17",
+    "podspec": "https://cdn.cocoapods.org/Specs/9/2/4/RxRelay/6.9.0/RxRelay.podspec.json",
+    "deprecated": false
+   },
+   "newest": {
+    "version": "6.10.2",
+    "tag": "6.10.2",
+    "date": "2026-03-02"
+   },
+   "release": "https://github.com/ReactiveX/RxSwift/releases/tag/6.10.2",
+   "package_swift": true,
+   "changed": "2026-12-22"
+  },
+  {
+   "pod": "RxSwift",
+   "repo": "ReactiveX/RxSwift",
+   "trunk": {
+    "version": "6.9.0",
+    "date": "2025-02-17",
+    "podspec": "https://cdn.cocoapods.org/Specs/2/e/c/RxSwift/6.9.0/RxSwift.podspec.json",
+    "deprecated": false
+   },
+   "newest": {
+    "version": "6.10.2",
+    "tag": "6.10.2",
+    "date": "2026-03-02"
+   },
+   "release": "https://github.com/ReactiveX/RxSwift/releases/tag/6.10.2",
+   "package_swift": true,
+   "changed": "2026-12-22"
+  },
+  {
+   "pod": "Sentry",
+   "repo": "getsentry/sentry-cocoa",
+   "trunk": {
+    "version": "9.19.1",
+    "date": "2026-07-01",
+    "podspec": "https://cdn.cocoapods.org/Specs/a/b/d/Sentry/9.19.1/Sentry.podspec.json",
+    "deprecated": false
+   },
+   "newest": {
+    "version": "9.38.0",
+    "tag": "9.38.0",
+    "date": "2026-12-22"
+   },
+   "release": "https://github.com/getsentry/sentry-cocoa/releases/tag/9.38.0",
+   "package_swift": true,
+   "changed": "2026-12-22"
+  },
+  {
+   "pod": "SkeletonView",
+   "repo": "Juanpe/SkeletonView",
+   "trunk": {
+    "version": "1.30.4",
+    "date": "2022-10-20",
+    "podspec": "https://cdn.cocoapods.org/Specs/c/c/f/SkeletonView/1.30.4/SkeletonView.podspec.json",
+    "deprecated": false
+   },
+   "newest": {
+    "version": "1.31.0",
+    "tag": "1.31.0",
+    "date": "2024-04-18"
+   },
+   "release": "https://github.com/Juanpe/SkeletonView/releases/tag/1.31.0",
+   "package_swift": true,
+   "changed": "2026-12-22"
+  },
+  {
+   "pod": "SnapKit",
+   "repo": "SnapKit/SnapKit",
+   "trunk": {
+    "version": "5.7.1",
+    "date": "2024-02-18",
+    "podspec": "https://cdn.cocoapods.org/Specs/1/f/6/SnapKit/5.7.1/SnapKit.podspec.json",
+    "deprecated": false
+   },
+   "newest": {
+    "version": "6.0.0",
+    "tag": "6.0.0",
+    "date": "2026-05-31"
+   },
+   "release": "https://github.com/SnapKit/SnapKit/releases/tag/6.0.0",
+   "package_swift": true,
+   "changed": "2026-12-22"
+  },
+  {
+   "pod": "SnapshotTesting",
+   "repo": "pointfreeco/swift-snapshot-testing",
+   "trunk": {
+    "version": "1.9.0",
+    "date": "2021-05-24",
+    "podspec": "https://cdn.cocoapods.org/Specs/5/6/8/SnapshotTesting/1.9.0/SnapshotTesting.podspec.json",
+    "deprecated": false
+   },
+   "newest": {
+    "version": "1.19.7",
+    "tag": "1.19.7",
+    "date": "2026-10-21"
+   },
+   "release": "https://github.com/pointfreeco/swift-snapshot-testing/releases/tag/1.19.7",
+   "package_swift": true,
+   "changed": "2026-12-22"
+  },
+  {
+   "pod": "Sodium",
+   "repo": "jedisct1/swift-sodium",
+   "trunk": {
+    "version": "0.9.1",
+    "date": "2020-12-12",
+    "podspec": "https://cdn.cocoapods.org/Specs/e/3/0/Sodium/0.9.1/Sodium.podspec.json",
+    "deprecated": false
+   },
+   "newest": {
+    "version": "0.12.0",
+    "tag": "0.12.0",
+    "date": "2026-11-23"
+   },
+   "release": "https://github.com/jedisct1/swift-sodium/releases/tag/0.12.0",
+   "package_swift": true,
+   "changed": "2026-12-22"
+  },
+  {
+   "pod": "SPPermissions",
+   "repo": "ivanvorobei/SPPermissions",
+   "trunk": {
+    "version": "7.1.5",
+    "date": "2022-02-04",
+    "podspec": "https://cdn.cocoapods.org/Specs/2/e/e/SPPermissions/7.1.5/SPPermissions.podspec.json",
+    "deprecated": false
+   },
+   "newest": {
+    "version": "12.0.0",
+    "tag": "12.0.0",
+    "date": "2026-09-12"
+   },
+   "release": "https://github.com/ivanvorobei/SPPermissions/releases/tag/12.0.0",
+   "package_swift": true,
+   "changed": "2026-12-22"
+  },
+  {
+   "pod": "SQLCipher",
+   "repo": "sqlcipher/sqlcipher",
+   "trunk": {
+    "version": "4.10.0",
+    "date": "2025-08-04",
+    "podspec": "https://cdn.cocoapods.org/Specs/1/2/7/SQLCipher/4.10.0/SQLCipher.podspec.json",
+    "deprecated": false
+   },
+   "newest": {
+    "version": "4.22.0",
+    "tag": "v4.22.0",
+    "date": "2026-12-15"
+   },
+   "release": "https://github.com/sqlcipher/sqlcipher/releases/tag/v4.22.0",
+   "package_swift": false,
+   "changed": "2026-12-22"
+  },
+  {
+   "pod": "Statsig",
+   "repo": "statsig-io/statsig-kit",
+   "trunk": {
+    "version": "1.62.9",
+    "date": "2026-10-22",
+    "podspec": "https://cdn.cocoapods.org/Specs/e/7/9/Statsig/1.62.9/Statsig.podspec.json",
+    "deprecated": false
+   },
+   "newest": {
+    "version": "1.62.10",
+    "tag": "1.62.10",
+    "date": "2026-11-17"
+   },
+   "release": "https://github.com/statsig-io/statsig-kit/releases/tag/1.62.10",
+   "package_swift": true,
+   "changed": "2026-12-22"
+  },
+  {
+   "pod": "SVGKit",
+   "repo": "SVGKit/SVGKit",
+   "trunk": {
+    "version": "3.0.0",
+    "date": "2021-04-16",
+    "podspec": "https://cdn.cocoapods.org/Specs/d/4/9/SVGKit/3.0.0/SVGKit.podspec.json",
+    "deprecated": false
+   },
+   "newest": {
+    "version": "3.0.2",
+    "tag": "3.0.2",
+    "date": "2026-10-24"
+   },
+   "release": "https://github.com/SVGKit/SVGKit/releases/tag/3.0.2",
+   "package_swift": true,
+   "changed": "2026-12-22"
+  },
+  {
+   "pod": "SwiftLintFramework",
+   "repo": "realm/SwiftLint",
+   "trunk": {
+    "version": "0.46.5",
+    "date": "2022-03-08",
+    "podspec": "https://cdn.cocoapods.org/Specs/e/d/e/SwiftLintFramework/0.46.5/SwiftLintFramework.podspec.json",
+    "deprecated": false
+   },
+   "newest": {
+    "version": "0.65.1",
+    "tag": "0.65.1",
+    "date": "2026-08-21"
+   },
+   "release": "https://github.com/realm/SwiftLint/releases/tag/0.65.1",
+   "package_swift": true,
+   "changed": "2026-12-22"
+  },
+  {
+   "pod": "SwiftNIO",
+   "repo": "apple/swift-nio",
+   "trunk": {
+    "version": "2.40.0",
+    "date": "2022-04-28",
+    "podspec": "https://cdn.cocoapods.org/Specs/e/8/6/SwiftNIO/2.40.0/SwiftNIO.podspec.json",
+    "deprecated": false
+   },
+   "newest": {
+    "version": "2.106.1",
+    "tag": "2.106.1",
+    "date": "2026-12-16"
+   },
+   "release": "https://github.com/apple/swift-nio/releases/tag/2.106.1",
+   "package_swift": true,
+   "changed": "2026-12-22"
+  },
+  {
+   "pod": "SwiftSoup",
+   "repo": "scinfu/SwiftSoup",
+   "trunk": {
+    "version": "2.11.3",
+    "date": "2025-12-09",
+    "podspec": "https://cdn.cocoapods.org/Specs/7/2/7/SwiftSoup/2.11.3/SwiftSoup.podspec.json",
+    "deprecated": false
+   },
+   "newest": {
+    "version": "2.15.1",
+    "tag": "2.15.1",
+    "date": "2026-12-20"
+   },
+   "release": "https://github.com/scinfu/SwiftSoup/releases/tag/2.15.1",
+   "package_swift": true,
+   "changed": "2026-12-22"
+  },
+  {
+   "pod": "SwiftyStoreKit",
+   "repo": "bizz84/SwiftyStoreKit",
+   "trunk": {
+    "version": "0.16.1",
+    "date": "2020-07-19",
+    "podspec": "https://cdn.cocoapods.org/Specs/8/8/b/SwiftyStoreKit/0.16.1/SwiftyStoreKit.podspec.json",
+    "deprecated": false
+   },
+   "newest": {
+    "version": "0.16.4",
+    "tag": "0.16.4",
+    "date": "2021-12-06"
+   },
+   "release": "https://github.com/bizz84/SwiftyStoreKit/releases/tag/0.16.4",
+   "package_swift": true,
+   "changed": "2026-12-22"
+  },
+  {
+   "pod": "Swinject",
+   "repo": "Swinject/Swinject",
+   "trunk": {
+    "version": "2.9.1",
+    "date": "2024-06-07",
+    "podspec": "https://cdn.cocoapods.org/Specs/3/0/d/Swinject/2.9.1/Swinject.podspec.json",
+    "deprecated": false
+   },
+   "newest": {
+    "version": "2.10.0",
+    "tag": "2.10.0",
+    "date": "2025-09-01"
+   },
+   "release": "https://github.com/Swinject/Swinject/releases/tag/2.10.0",
+   "package_swift": true,
+   "changed": "2026-12-22"
+  },
+  {
+   "pod": "TrustKit",
+   "repo": "datatheorem/TrustKit",
+   "trunk": {
+    "version": "3.0.8",
+    "date": "2026-10-15",
+    "podspec": "https://cdn.cocoapods.org/Specs/d/2/4/TrustKit/3.0.8/TrustKit.podspec.json",
+    "deprecated": false
+   },
+   "newest": {
+    "version": "4.0.0",
+    "tag": "4.0.0",
+    "date": "2026-11-03"
+   },
+   "release": "https://github.com/datatheorem/TrustKit/releases/tag/4.0.0",
+   "package_swift": true,
+   "changed": "2026-12-22"
+  },
+  {
+   "pod": "Valet",
+   "repo": "square/Valet",
+   "trunk": {
+    "version": "5.1.0",
+    "date": "2026-02-20",
+    "podspec": "https://cdn.cocoapods.org/Specs/d/6/f/Valet/5.1.0/Valet.podspec.json",
+    "deprecated": false
+   },
+   "newest": {
+    "version": "5.1.1",
+    "tag": "5.1.1",
+    "date": "2026-09-09"
+   },
+   "release": "https://github.com/square/Valet/releases/tag/5.1.1",
+   "package_swift": true,
+   "changed": "2026-12-22"
+  },
+  {
+   "pod": "Web3",
+   "repo": "Boilertalk/Web3.swift",
+   "trunk": {
+    "version": "0.4.2",
+    "date": "2020-01-20",
+    "podspec": "https://cdn.cocoapods.org/Specs/0/2/a/Web3/0.4.2/Web3.podspec.json",
+    "deprecated": false
+   },
+   "newest": {
+    "version": "0.8.8",
+    "tag": "0.8.8",
+    "date": "2024-05-02"
+   },
+   "release": "https://github.com/Boilertalk/Web3.swift/releases/tag/0.8.8",
+   "package_swift": true,
+   "changed": "2026-12-22"
+  },
+  {
+   "pod": "web3swift",
+   "repo": "web3swift-team/web3swift",
+   "trunk": {
+    "version": "3.1.2",
+    "date": "2023-03-06",
+    "podspec": "https://cdn.cocoapods.org/Specs/d/a/2/web3swift/3.1.2/web3swift.podspec.json",
+    "deprecated": false
+   },
+   "newest": {
+    "version": "3.4.2",
+    "tag": "3.4.2",
+    "date": "2026-12-13"
+   },
+   "release": "https://github.com/web3swift-team/web3swift/releases/tag/3.4.2",
+   "package_swift": true,
+   "changed": "2026-12-22"
+  },
+  {
+   "pod": "WonderPush",
+   "repo": "wonderpush/wonderpush-ios-sdk",
+   "trunk": {
+    "version": "4.4.3",
+    "date": "2026-03-27",
+    "podspec": "https://cdn.cocoapods.org/Specs/5/1/f/WonderPush/4.4.3/WonderPush.podspec.json",
+    "deprecated": false
+   },
+   "newest": {
+    "version": "4.5.3",
+    "tag": "v4.5.3",
+    "date": "2026-11-25"
+   },
+   "release": "https://github.com/wonderpush/wonderpush-ios-sdk/releases/tag/v4.5.3",
+   "package_swift": true,
+   "changed": "2026-12-22"
+  },
+  {
+   "pod": "Yams",
+   "repo": "jpsim/Yams",
+   "trunk": {
+    "version": "5.0.6",
+    "date": "2023-06-19",
+    "podspec": "https://cdn.cocoapods.org/Specs/9/9/1/Yams/5.0.6/Yams.podspec.json",
+    "deprecated": false
+   },
+   "newest": {
+    "version": "6.4.1",
+    "tag": "6.4.1",
+    "date": "2026-12-16"
+   },
+   "release": "https://github.com/jpsim/Yams/releases/tag/6.4.1",
+   "package_swift": true,
+   "changed": "2026-12-22"
+  }
+ ]
+}

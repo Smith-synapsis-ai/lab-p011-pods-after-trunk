@@ -57,6 +57,26 @@ class Collect(unittest.TestCase):
         with mock.patch.object(c, "quote_text", return_value="We publish to trunk."), self.assertRaises(SystemExit):
             c.check_quotes("v/a", v)
 
+    def test_left_early(self):
+        def rel(tag, day, **more):
+            return {"tagName": tag, "publishedAt": day + "T00:00:00Z", "isPrerelease": False, "isDraft": False, **more}
+        old, new = rel("v1.1.0", "2026-07-06"), rel("v1.2.0", "2026-12-22")
+        beta, other = rel("v2.0.0", "2026-08-01", isPrerelease=True), rel("tools-3.0.0", "2026-08-01")
+        self.assertEqual(c.early_newest("1.0.0", ["1.0.0"], [new, beta, other, old], False), {"version": "1.2.0", "tag": "v1.2.0", "date": "2026-12-22"})
+        self.assertIsNone(c.early_newest("1.0.0", ["1.0.0"], [new], False))      # behind only since the switch: not a pod for this list
+        self.assertTrue(c.early_newest("1.0.0", ["1.0.0"], [new], True))      # but one that is listed stays
+        self.assertIsNone(c.early_newest("1.2.0", ["1.0.0", "1.2.0"], [new, old], True))
+
+    def test_merge_left_early(self):
+        def row(pod, newest="1.2.0"):
+            return {"pod": pod, "trunk": {"version": "1.0.0"}, "newest": {"version": newest}}
+        before = [{**row(p), "changed": "2026-12-22"} for p in "ABC"]
+        self.assertEqual(c.merge_early({p: row(p) for p in "ABC"}, before, "2026-12-23"), (before, []))
+        rows, news = c.merge_early({"A": RuntimeError("no answer"), "B": row("B", "1.3.0"), "C": None}, before, "2026-12-23")
+        self.assertEqual((rows, len(news)), ([before[0], {**row("B", "1.3.0"), "changed": "2026-12-23"}], 2))
+        with self.assertRaises(SystemExit):
+            c.merge_early({"A": RuntimeError(), "B": RuntimeError(), "C": row("C")}, before, "2026-12-23")
+
     def test_route(self):
         spec = {"names_version": "2.0.0", "source": "git"}
         self.assertEqual(c.route_of({}, None, "v2.0.0"), "none")
