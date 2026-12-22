@@ -210,7 +210,7 @@ def pods_route(r) -> str:
         return head + f"<p>The repository has the file {link(spec['url'], spec['file'])} for {esc(v)}, but <code>pod install</code> with it did not finish in our test on {day(t['tested'])} (CocoaPods {esc(t['cocoapods'])}). We show no lines that did not work.</p>"
     if res == "ok":
         lines, src = t["route"]["lines"], t["route"]["source"]
-        proof = (f'<p><span class="v v-good">Tested</span> <code>pod install</code> with these lines put {esc(pod)} {esc(v)} in place on {day(t["tested"])}: CocoaPods {esc(t["cocoapods"])} on a macOS runner, iOS platform, <code>use_frameworks!</code>. We did not build an app with it.</p>')
+        proof = (f'<p><span class="v v-good">Tested</span> <code>pod install</code> with these lines put {esc(pod)} {esc(v)} in place on {day(t["tested"])}: CocoaPods {esc(t["cocoapods"])} on a macOS runner, iOS platform, <code>use_frameworks!</code> ({link(t["run"], "run log")}). We did not build an app with it.</p>')
     else:
         lines, src = ([f"pod '{pod}', '{v}'"], r["source_repo"]) if r["route"] == "vendor-source" else ([git_line(r)], None)
         proof = '<p><span class="v v-warn">Not tested</span> We have not run these lines.</p>'
