@@ -207,7 +207,7 @@ def pods_route(r) -> str:
         return head + (f"<p>We do not advise a <code>:git</code> line here. The repository still has the file {link(spec['url'], spec['file'])} at the tag of {esc(v)}, but it says version {esc(spec['names_version'])}. "
                        "CocoaPods would then record the wrong version, or download the old one.</p>")
     if res == "failed":
-        return head + f"<p>The repository has the file {link(spec['url'], spec['file'])} for {esc(v)}, but <code>pod install</code> with it did not finish in our test on {day(t['tested'])} (CocoaPods {esc(t['cocoapods'])}). We show no lines that did not work.</p>"
+        return head + f"<p>The repository has the file {link(spec['url'], spec['file'])} for {esc(v)}, but <code>pod install</code> with it did not finish in our test on {day(t['tested'])} (CocoaPods {esc(t['cocoapods'])}).</p>" + stopped(t) + "<p>We show no lines that did not work.</p>"
     if res == "ok":
         lines, src = t["route"]["lines"], t["route"]["source"]
         proof = (f'<p><span class="v v-good">Tested</span> <code>pod install</code> with these lines put {esc(pod)} {esc(v)} in place on {day(t["tested"])}: CocoaPods {esc(t["cocoapods"])} on a macOS runner, iOS platform, <code>use_frameworks!</code> ({link(t["run"], "run log")}). We did not build an app with it.</p>')
@@ -224,6 +224,13 @@ def pods_route(r) -> str:
         "<p>The vendor says that it no longer publishes for CocoaPods (see above). So do not expect this way to stay: the podspec can disappear in a later version.</p>" if r.get("quote") else
         "<p>We found no promise from the vendor that this way stays. The podspec can disappear in a later version.</p>")
     return head + f"<p>{intro}</p>{pre(code)}{more}{proof}{warn}"
+
+
+def stopped(t) -> str:
+    """Where a failed test stopped, in CocoaPods' own words."""
+    m = re.search(r"None of your spec sources contain a spec satisfying the dependenc(?:y|ies): `[^`]+`|\[!\] .+", t["route"]["log"])
+    more = " So the new version needs another pod that we could not find, on trunk or in the same repository." if m and m[0].startswith("None") else ""
+    return f"<p>It stopped with: <code>{esc(m[0])}</code>.{more}</p>" if m else ""
 
 
 def git_line(r) -> str:
