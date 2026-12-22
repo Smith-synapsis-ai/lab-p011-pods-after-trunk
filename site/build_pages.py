@@ -389,7 +389,7 @@ def index_page(data) -> str:
 <li>"Tested" means: <code>pod install</code> finished on a macOS runner and put the new version in place. {results} We did not build an app, so a pod can install and still not compile.</li>
 <li>We do not repeat the test every day. When a new version comes out, its page says "Not tested yet", and shows the lines that worked for the version before it.</li>
 <li>Podspecs and versions change. Check the linked source before you change your app.</li>
-<li>We do not run a replacement spec repo. Every option here comes from the vendor's own repositories.</li>
+<li>We do not run a replacement spec repo. Every line here takes the pod from its vendor's own repository.</li>
 </ul>
 <h2 id="visits">How we count visits</h2>
 <p>Each page loads one tiny stylesheet from jsDelivr, a public file server, so that the lab can count visits. The file changes nothing on the page. jsDelivr publishes only the number of downloads per file, and the lab sees no details about visitors. Browsers keep the file, so a second visit is usually not counted. Crawlers that load the whole page are counted too.</p>

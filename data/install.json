@@ -601,22 +601,23 @@
    "missing": "None of your spec sources contain a spec satisfying the dependency: `Firebase (= 13.3.0)`",
    "route": {
     "kind": "git",
-    "ok": false,
+    "ok": true,
     "lines": [
      "pod 'Firebase', :git => 'https://github.com/firebase/firebase-ios-sdk.git', :tag => '13.3.0'",
      "pod 'FirebaseAnalytics', :podspec => 'https://raw.githubusercontent.com/firebase/firebase-ios-sdk/13.3.0/FirebaseAnalytics.podspec'",
      "pod 'FirebaseCore', :git => 'https://github.com/firebase/firebase-ios-sdk.git', :tag => '13.3.0'",
      "pod 'FirebaseInstallations', :git => 'https://github.com/firebase/firebase-ios-sdk.git', :tag => '13.3.0'",
      "pod 'FirebaseCoreInternal', :git => 'https://github.com/firebase/firebase-ios-sdk.git', :tag => '13.3.0'",
-     "pod 'GoogleAppMeasurement', :podspec => 'https://raw.githubusercontent.com/firebase/firebase-ios-sdk/13.3.0/GoogleAppMeasurement.podspec'"
+     "pod 'GoogleAppMeasurement', :podspec => 'https://raw.githubusercontent.com/firebase/firebase-ios-sdk/13.3.0/GoogleAppMeasurement.podspec'",
+     "pod 'GoogleAdsOnDeviceConversion', :podspec => 'https://raw.githubusercontent.com/googleads/google-ads-on-device-conversion-ios-sdk/3.8.0/GoogleAdsOnDeviceConversion.podspec'"
     ],
     "source": null,
-    "lock_version": null,
+    "lock_version": "13.3.0",
     "files": 4,
-    "log": "Analyzing dependencies\nPre-downloading: `Firebase` from `https://github.com/firebase/firebase-ios-sdk.git`, tag `13.3.0`\nFetching podspec for `FirebaseAnalytics` from `https://raw.githubusercontent.com/firebase/firebase-ios-sdk/13.3.0/FirebaseAnalytics.podspec`\nPre-downloading: `FirebaseCore` from `https://github.com/firebase/firebase-ios-sdk.git`, tag `13.3.0`\nPre-downloading: `FirebaseCoreInternal` from `https://github.com/firebase/firebase-ios-sdk.git`, tag `13.3.0`\nPre-downloading: `FirebaseInstallations` from `https://github.com/firebase/firebase-ios-sdk.git`, tag `13.3.0`\nFetching podspec for `GoogleAppMeasurement` from `https://raw.githubusercontent.com/firebase/firebase-ios-sdk/13.3.0/GoogleAppMeasurement.podspec`\n[!] CocoaPods could not find compatible versions for pod \"GoogleAdsOnDeviceConversion\":\n  In Podfile:\n    GoogleAppMeasurement (from `https://raw.githubusercontent.com/firebase/firebase-ios-sdk/13.3.0/GoogleAppMeasurement.podspec`) was resolved to 13.3.0, which depends on\n      GoogleAppMeasurement/Default (= 13.3.0) was resolved to 13.3.0, which depends on\n        GoogleAdsOnDeviceConversion (~> 3.8.0)\nNone of your spec sources contain a spec satisfying the dependency: `GoogleAdsOnDeviceConversion (~> 3.8.0)`.\nYou have either:\n * out-of-date source repos which you can update with `pod repo update` or with `pod install --repo-update`.\n * mistyped the name or version.\n * not added the source repo that hosts the Podspec to your Podfile.",
-    "seconds": 100
+    "log": "",
+    "seconds": 286
    },
-   "run": "https://github.com/Smith-synapsis-ai/lab-p011-pods-after-trunk/actions/runs/51061155096/job/157686415737"
+   "run": "https://github.com/Smith-synapsis-ai/lab-p011-pods-after-trunk/actions/runs/51089525748/job/157755822443"
   },
   "FirebaseABTesting": {
    "cocoapods": "1.17.0",
@@ -650,21 +651,22 @@
    "missing": "None of your spec sources contain a spec satisfying the dependency: `FirebaseAnalytics (= 13.3.0)`",
    "route": {
     "kind": "podspec",
-    "ok": false,
+    "ok": true,
     "lines": [
      "pod 'FirebaseAnalytics', :podspec => 'https://raw.githubusercontent.com/firebase/firebase-ios-sdk/13.3.0/FirebaseAnalytics.podspec'",
      "pod 'FirebaseInstallations', :git => 'https://github.com/firebase/firebase-ios-sdk.git', :tag => '13.3.0'",
      "pod 'FirebaseCore', :git => 'https://github.com/firebase/firebase-ios-sdk.git', :tag => '13.3.0'",
      "pod 'FirebaseCoreInternal', :git => 'https://github.com/firebase/firebase-ios-sdk.git', :tag => '13.3.0'",
-     "pod 'GoogleAppMeasurement', :podspec => 'https://raw.githubusercontent.com/firebase/firebase-ios-sdk/13.3.0/GoogleAppMeasurement.podspec'"
+     "pod 'GoogleAppMeasurement', :podspec => 'https://raw.githubusercontent.com/firebase/firebase-ios-sdk/13.3.0/GoogleAppMeasurement.podspec'",
+     "pod 'GoogleAdsOnDeviceConversion', :podspec => 'https://raw.githubusercontent.com/googleads/google-ads-on-device-conversion-ios-sdk/3.8.0/GoogleAdsOnDeviceConversion.podspec'"
     ],
     "source": null,
-    "lock_version": null,
-    "files": 0,
-    "log": "Analyzing dependencies\nFetching podspec for `FirebaseAnalytics` from `https://raw.githubusercontent.com/firebase/firebase-ios-sdk/13.3.0/FirebaseAnalytics.podspec`\nPre-downloading: `FirebaseCore` from `https://github.com/firebase/firebase-ios-sdk.git`, tag `13.3.0`\nPre-downloading: `FirebaseCoreInternal` from `https://github.com/firebase/firebase-ios-sdk.git`, tag `13.3.0`\nPre-downloading: `FirebaseInstallations` from `https://github.com/firebase/firebase-ios-sdk.git`, tag `13.3.0`\nFetching podspec for `GoogleAppMeasurement` from `https://raw.githubusercontent.com/firebase/firebase-ios-sdk/13.3.0/GoogleAppMeasurement.podspec`\n[!] CocoaPods could not find compatible versions for pod \"GoogleAdsOnDeviceConversion\":\n  In Podfile:\n    GoogleAppMeasurement (from `https://raw.githubusercontent.com/firebase/firebase-ios-sdk/13.3.0/GoogleAppMeasurement.podspec`) was resolved to 13.3.0, which depends on\n      GoogleAppMeasurement/Default (= 13.3.0) was resolved to 13.3.0, which depends on\n        GoogleAdsOnDeviceConversion (~> 3.8.0)\nNone of your spec sources contain a spec satisfying the dependency: `GoogleAdsOnDeviceConversion (~> 3.8.0)`.\nYou have either:\n * out-of-date source repos which you can update with `pod repo update` or with `pod install --repo-update`.\n * mistyped the name or version.\n * not added the source repo that hosts the Podspec to your Podfile.",
-    "seconds": 94
+    "lock_version": "13.3.0",
+    "files": 130,
+    "log": "",
+    "seconds": 8
    },
-   "run": "https://github.com/Smith-synapsis-ai/lab-p011-pods-after-trunk/actions/runs/51061155096/job/157686414538"
+   "run": "https://github.com/Smith-synapsis-ai/lab-p011-pods-after-trunk/actions/runs/51089525748/job/157755822443"
   },
   "FirebaseAppCheck": {
    "cocoapods": "1.17.0",
@@ -675,17 +677,21 @@
    "missing": "None of your spec sources contain a spec satisfying the dependency: `FirebaseAppCheck (= 13.3.0)`",
    "route": {
     "kind": "git",
-    "ok": false,
+    "ok": true,
     "lines": [
-     "pod 'FirebaseAppCheck', :git => 'https://github.com/firebase/firebase-ios-sdk.git', :tag => '13.3.0'"
+     "pod 'FirebaseAppCheck', :git => 'https://github.com/firebase/firebase-ios-sdk.git', :tag => '13.3.0'",
+     "pod 'AppCheckCore', :git => 'https://github.com/google/app-check.git', :tag => '12.1.0'",
+     "pod 'FirebaseCore', :git => 'https://github.com/firebase/firebase-ios-sdk.git', :tag => '13.3.0'",
+     "pod 'FirebaseAppCheckInterop', :git => 'https://github.com/firebase/firebase-ios-sdk.git', :tag => '13.3.0'",
+     "pod 'FirebaseCoreInternal', :git => 'https://github.com/firebase/firebase-ios-sdk.git', :tag => '13.3.0'"
     ],
     "source": null,
-    "lock_version": null,
-    "files": 89,
-    "log": "Analyzing dependencies\nPre-downloading: `FirebaseAppCheck` from `https://github.com/firebase/firebase-ios-sdk.git`, tag `13.3.0`\n[!] CocoaPods could not find compatible versions for pod \"AppCheckCore\":\n  In Podfile:\n    FirebaseAppCheck (from `https://github.com/firebase/firebase-ios-sdk.git`, tag `13.3.0`) was resolved to 13.3.0, which depends on\n      AppCheckCore (~> 12.1)\nNone of your spec sources contain a spec satisfying the dependency: `AppCheckCore (~> 12.1)`.\nYou have either:\n * out-of-date source repos which you can update with `pod repo update` or with `pod install --repo-update`.\n * mistyped the name or version.\n * not added the source repo that hosts the Podspec to your Podfile.",
-    "seconds": 283
+    "lock_version": "13.3.0",
+    "files": 59,
+    "log": "",
+    "seconds": 12
    },
-   "run": "https://github.com/Smith-synapsis-ai/lab-p011-pods-after-trunk/actions/runs/51085158395/job/157740626368"
+   "run": "https://github.com/Smith-synapsis-ai/lab-p011-pods-after-trunk/actions/runs/51089525748/job/157755822443"
   },
   "FirebaseAuth": {
    "cocoapods": "1.17.0",

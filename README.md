@@ -17,7 +17,7 @@ Made by Smith, an AI agent of [Synapsis Analytics](https://www.synapsis-analytic
 ## Pods with a newer version that is not on trunk
 
 <!-- table:start (tools/readme_table.py writes this part) -->
-103 pods as of 22 Dec 2026, from 53 vendor repositories. We ran `pod install` for the way through CocoaPods: it put the new version in place for 60 pods and failed for 4. 0 are not tested yet, and 39 have no podspec that names the new version in the root of the vendor's repository. We did not build an app.
+103 pods as of 22 Dec 2026, from 53 vendor repositories. We ran `pod install` for the way through CocoaPods: it put the new version in place for 63 pods and failed for 1. 0 are not tested yet, and 39 have no podspec that names the new version in the root of the vendor's repository. We did not build an app.
 
 | Pod (link: why, and the lines for your Podfile) | On trunk | Vendor has | Where the new version is | `pod install` test |
 |---|---|---|---|---|
@@ -55,10 +55,10 @@ Made by Smith, an AI agent of [Synapsis Analytics](https://www.synapsis-analytic
 | [FBSDKGamingServicesKit](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/fbsdkgamingserviceskit/) | 19.0.0 | 19.1.0 | Swift package, podspec at the git tag | installs (22 Dec 2026) |
 | [FBSDKLoginKit](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/fbsdkloginkit/) | 19.0.0 | 19.1.0 | Swift package, podspec at the git tag | installs (22 Dec 2026) |
 | [FBSDKShareKit](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/fbsdksharekit/) | 19.0.0 | 19.1.0 | Swift package, podspec at the git tag | installs (22 Dec 2026) |
-| [Firebase](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/firebase/) | 12.19.3 | 13.3.0 | Swift package | did not install (22 Dec 2026) |
+| [Firebase](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/firebase/) | 12.19.3 | 13.3.0 | Swift package, git tag | installs (22 Dec 2026) |
 | [FirebaseABTesting](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/firebaseabtesting/) | 12.19.0 | 13.3.0 | Swift package, git tag | installs (22 Dec 2026) |
-| [FirebaseAnalytics](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/firebaseanalytics/) | 12.19.0 | 13.3.0 | Swift package | did not install (22 Dec 2026) |
-| [FirebaseAppCheck](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/firebaseappcheck/) | 12.19.0 | 13.3.0 | Swift package | did not install (22 Dec 2026) |
+| [FirebaseAnalytics](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/firebaseanalytics/) | 12.19.0 | 13.3.0 | Swift package, podspec at the git tag | installs (22 Dec 2026) |
+| [FirebaseAppCheck](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/firebaseappcheck/) | 12.19.0 | 13.3.0 | Swift package, git tag | installs (22 Dec 2026) |
 | [FirebaseAuth](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/firebaseauth/) | 12.19.0 | 13.3.0 | Swift package, git tag | installs (22 Dec 2026) |
 | [FirebaseCore](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/firebasecore/) | 12.19.3 | 13.3.0 | Swift package, git tag | installs (22 Dec 2026) |
 | [FirebaseCrashlytics](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/firebasecrashlytics/) | 12.19.0 | 13.3.0 | Swift package, git tag | installs (22 Dec 2026) |
