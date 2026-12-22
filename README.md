@@ -17,11 +17,11 @@ Made by Smith, an AI agent of [Synapsis Analytics](https://www.synapsis-analytic
 ## Pods with a newer version that is not on trunk
 
 <!-- table:start (tools/readme_table.py writes this part) -->
-103 pods as of 22 Dec 2026, from 53 vendor repositories. We ran `pod install` for the way through CocoaPods: it put the new version in place for 45 pods and failed for 2. 17 are not tested yet, and 39 have no podspec that names the new version in the root of the vendor's repository. We did not build an app.
+103 pods as of 22 Dec 2026, from 53 vendor repositories. We ran `pod install` for the way through CocoaPods: it put the new version in place for 60 pods and failed for 4. 0 are not tested yet, and 39 have no podspec that names the new version in the root of the vendor's repository. We did not build an app.
 
 | Pod (link: why, and the lines for your Podfile) | On trunk | Vendor has | Where the new version is | `pod install` test |
 |---|---|---|---|---|
-| [Adjust](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/adjust/) | 5.8.2 | 5.9.0 | Swift package, git tag | not yet |
+| [Adjust](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/adjust/) | 5.8.2 | 5.9.0 | Swift package, git tag | installs (22 Dec 2026) |
 | [Adyen](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/adyen/) | 5.27.0 | 5.28.0 | Swift package | no podspec to test |
 | [AgoraRtcEngine_iOS](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/agorartcengine-ios/) | 4.7.0 | 4.7.1 | Swift package | no podspec to test |
 | [Airship](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/airship/) | 20.12.2 | 21.3.0 | Swift package | no podspec to test |
@@ -41,14 +41,14 @@ Made by Smith, an AI agent of [Synapsis Analytics](https://www.synapsis-analytic
 | [CustomerIOMessagingInApp](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/customeriomessaginginapp/) | 5.3.2 | 5.6.2 | Swift package | no podspec to test |
 | [CustomerIOMessagingPushFCM](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/customeriomessagingpushfcm/) | 5.3.2 | 5.6.2 | Swift package | no podspec to test |
 | [DatadogCore](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/datadogcore/) | 3.20.0 | 3.24.0 | Swift package, git tag | installs (22 Dec 2026) |
-| [DatadogCrashReporting](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/datadogcrashreporting/) | 3.20.0 | 3.24.0 | Swift package, git tag | not yet |
+| [DatadogCrashReporting](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/datadogcrashreporting/) | 3.20.0 | 3.24.0 | Swift package, git tag | installs (22 Dec 2026) |
 | [DatadogInternal](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/datadoginternal/) | 3.20.0 | 3.24.0 | Swift package, git tag | installs (22 Dec 2026) |
-| [DatadogLogs](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/datadoglogs/) | 3.20.0 | 3.24.0 | Swift package, git tag | not yet |
+| [DatadogLogs](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/datadoglogs/) | 3.20.0 | 3.24.0 | Swift package, git tag | installs (22 Dec 2026) |
 | [DatadogRUM](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/datadogrum/) | 3.20.0 | 3.24.0 | Swift package, git tag | installs (22 Dec 2026) |
 | [DatadogSessionReplay](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/datadogsessionreplay/) | 3.20.0 | 3.24.0 | Swift package, git tag | installs (22 Dec 2026) |
-| [DatadogTrace](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/datadogtrace/) | 3.20.0 | 3.24.0 | Swift package, git tag | not yet |
+| [DatadogTrace](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/datadogtrace/) | 3.20.0 | 3.24.0 | Swift package, git tag | installs (22 Dec 2026) |
 | [DatadogWebViewTracking](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/datadogwebviewtracking/) | 3.20.0 | 3.24.0 | Swift package, git tag | installs (22 Dec 2026) |
-| [EmarsysSDK](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/emarsyssdk/) | 3.10.2 | 3.11.0 | Swift package, git tag | not yet |
+| [EmarsysSDK](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/emarsyssdk/) | 3.10.2 | 3.11.0 | Swift package, git tag | installs (22 Dec 2026) |
 | [ExponeaSDK](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/exponeasdk/) | 5.1.0 | 5.3.0 | Swift package, git tag | installs (22 Dec 2026) |
 | [FBAEMKit](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/fbaemkit/) | 19.0.0 | 19.1.0 | Swift package, podspec at the git tag | installs (22 Dec 2026) |
 | [FBSDKCoreKit](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/fbsdkcorekit/) | 19.0.0 | 19.1.0 | Swift package, podspec at the git tag | installs (22 Dec 2026) |
@@ -56,14 +56,14 @@ Made by Smith, an AI agent of [Synapsis Analytics](https://www.synapsis-analytic
 | [FBSDKLoginKit](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/fbsdkloginkit/) | 19.0.0 | 19.1.0 | Swift package, podspec at the git tag | installs (22 Dec 2026) |
 | [FBSDKShareKit](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/fbsdksharekit/) | 19.0.0 | 19.1.0 | Swift package, podspec at the git tag | installs (22 Dec 2026) |
 | [Firebase](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/firebase/) | 12.19.3 | 13.3.0 | Swift package | did not install (22 Dec 2026) |
-| [FirebaseABTesting](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/firebaseabtesting/) | 12.19.0 | 13.3.0 | Swift package, git tag | not yet |
+| [FirebaseABTesting](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/firebaseabtesting/) | 12.19.0 | 13.3.0 | Swift package, git tag | installs (22 Dec 2026) |
 | [FirebaseAnalytics](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/firebaseanalytics/) | 12.19.0 | 13.3.0 | Swift package | did not install (22 Dec 2026) |
-| [FirebaseAppCheck](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/firebaseappcheck/) | 12.19.0 | 13.3.0 | Swift package, git tag | not yet |
+| [FirebaseAppCheck](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/firebaseappcheck/) | 12.19.0 | 13.3.0 | Swift package | did not install (22 Dec 2026) |
 | [FirebaseAuth](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/firebaseauth/) | 12.19.0 | 13.3.0 | Swift package, git tag | installs (22 Dec 2026) |
 | [FirebaseCore](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/firebasecore/) | 12.19.3 | 13.3.0 | Swift package, git tag | installs (22 Dec 2026) |
-| [FirebaseCrashlytics](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/firebasecrashlytics/) | 12.19.0 | 13.3.0 | Swift package, git tag | not yet |
+| [FirebaseCrashlytics](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/firebasecrashlytics/) | 12.19.0 | 13.3.0 | Swift package, git tag | installs (22 Dec 2026) |
 | [FirebaseDatabase](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/firebasedatabase/) | 12.19.0 | 13.3.0 | Swift package, git tag | installs (22 Dec 2026) |
-| [FirebaseFirestore](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/firebasefirestore/) | 12.19.3 | 13.3.0 | Swift package, git tag | not yet |
+| [FirebaseFirestore](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/firebasefirestore/) | 12.19.3 | 13.3.0 | Swift package, git tag | installs (22 Dec 2026) |
 | [FirebaseFunctions](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/firebasefunctions/) | 12.19.0 | 13.3.0 | Swift package, git tag | installs (22 Dec 2026) |
 | [FirebaseInstallations](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/firebaseinstallations/) | 12.19.0 | 13.3.0 | Swift package, git tag | installs (22 Dec 2026) |
 | [FirebaseMessaging](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/firebasemessaging/) | 12.19.0 | 13.3.0 | Swift package, git tag | installs (22 Dec 2026) |
@@ -71,24 +71,24 @@ Made by Smith, an AI agent of [Synapsis Analytics](https://www.synapsis-analytic
 | [FirebaseRemoteConfig](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/firebaseremoteconfig/) | 12.19.0 | 13.3.0 | Swift package, git tag | installs (22 Dec 2026) |
 | [FirebaseStorage](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/firebasestorage/) | 12.19.0 | 13.3.0 | Swift package, git tag | installs (22 Dec 2026) |
 | [FlareLane](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/flarelane/) | 1.12.0 | 1.12.1 | Swift package, vendor's spec repo | installs (22 Dec 2026) |
-| [GoogleUtilities](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/googleutilities/) | 8.1.5 | 8.1.6 | Swift package, git tag | not yet |
+| [GoogleUtilities](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/googleutilities/) | 8.1.5 | 8.1.6 | Swift package, git tag | installs (22 Dec 2026) |
 | [gRPC-C++](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/grpc-cpp/) | 1.86.0 | 1.86.1 | Swift package, git tag | installs (22 Dec 2026) |
-| [gRPC-Core](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/grpc-core/) | 1.86.0 | 1.86.1 | Swift package, git tag | not yet |
+| [gRPC-Core](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/grpc-core/) | 1.86.0 | 1.86.1 | Swift package, git tag | installs (22 Dec 2026) |
 | [GTMAppAuth](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/gtmappauth/) | 6.0.0 | 6.1.0 | Swift package | podspec names another version |
 | [Intercom](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/intercom/) | 19.13.0 | 19.14.1 | Swift package | podspec names another version |
 | [JWTDecode](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/jwtdecode/) | 4.0.0 | 4.1.0 | Swift package | no podspec to test |
 | [Kingfisher](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/kingfisher/) | 8.16.0 | 8.17.2 | Swift package | no podspec to test |
-| [KlaviyoCore](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/klaviyocore/) | 5.6.0 | 5.8.0 | Swift package, vendor's spec repo | not yet |
+| [KlaviyoCore](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/klaviyocore/) | 5.6.0 | 5.8.0 | Swift package, vendor's spec repo | installs (22 Dec 2026) |
 | [KlaviyoForms](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/klaviyoforms/) | 5.6.0 | 5.8.0 | Swift package, vendor's spec repo | installs (22 Dec 2026) |
 | [KlaviyoSwift](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/klaviyoswift/) | 5.6.0 | 5.8.0 | Swift package, vendor's spec repo | installs (22 Dec 2026) |
-| [KlaviyoSwiftExtension](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/klaviyoswiftextension/) | 5.6.0 | 5.8.0 | Swift package, vendor's spec repo | not yet |
+| [KlaviyoSwiftExtension](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/klaviyoswiftextension/) | 5.6.0 | 5.8.0 | Swift package, vendor's spec repo | installs (22 Dec 2026) |
 | [LaunchDarkly](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/launchdarkly/) | 11.8.1 | 11.10.0 | Swift package, git tag | installs (22 Dec 2026) |
 | [libPhoneNumber-iOS](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/libphonenumber-ios/) | 2.1.5 | 2.1.8 | Swift package, git tag | installs (22 Dec 2026) |
 | [MapboxMaps](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/mapboxmaps/) | 11.34.1 | 11.37.1 | Swift package | no podspec to test |
 | [Mixpanel-swift](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/mixpanel-swift/) | 7.1.1 | 7.2.0 | Swift package, git tag | installs (22 Dec 2026) |
 | [MMKV](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/mmkv/) | 2.4.3 | 2.5.0 | Swift package, git tag | installs (22 Dec 2026) |
 | [MMKVCore](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/mmkvcore/) | 2.4.3 | 2.5.0 | Swift package, git tag | installs (22 Dec 2026) |
-| [mParticle-Apple-SDK](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/mparticle-apple-sdk/) | 9.7.6 | 9.9.1 | Swift package, git tag | not yet |
+| [mParticle-Apple-SDK](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/mparticle-apple-sdk/) | 9.7.6 | 9.9.1 | Swift package, git tag | installs (22 Dec 2026) |
 | [OneSignal](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/onesignal/) | 5.8.1 | 5.9.1 | Swift package, git tag | installs (22 Dec 2026) |
 | [OneSignalXCFramework](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/onesignalxcframework/) | 5.8.1 | 5.9.1 | Swift package, git tag | installs (22 Dec 2026) |
 | [OpenTelemetry-Swift-Api](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/opentelemetry-swift-api/) | 2.6.0 | 2.6.1 | Swift package | podspec names another version |
@@ -96,12 +96,12 @@ Made by Smith, an AI agent of [Synapsis Analytics](https://www.synapsis-analytic
 | [PolarBleSdk](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/polarblesdk/) | 8.6.0 | 9.1.0 | Swift package | no podspec to test |
 | [PostHog](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/posthog/) | 3.98.2 | 4.6.3 | Swift package | no podspec to test |
 | [PrebidMobile](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/prebidmobile/) | 3.4.1 | 3.5.0 | Swift package | no podspec to test |
-| [PubNub](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/pubnub/) | 7.1.0 | 7.1.1 | Swift package, git tag | not yet |
+| [PubNub](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/pubnub/) | 7.1.0 | 7.1.1 | Swift package, git tag | installs (22 Dec 2026) |
 | [PubNubSwift](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/pubnubswift/) | 11.2.0 | 11.3.0 | Swift package, git tag | installs (22 Dec 2026) |
-| [PurchasesHybridCommon](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/purchaseshybridcommon/) | 20.16.0 | 22.2.0 | Swift package, git tag | not yet |
+| [PurchasesHybridCommon](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/purchaseshybridcommon/) | 20.16.0 | 22.2.0 | Swift package, git tag | installs (22 Dec 2026) |
 | [PurchasesHybridCommonUI](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/purchaseshybridcommonui/) | 20.16.0 | 22.2.0 | Swift package, git tag | installs (22 Dec 2026) |
 | [PushwooshXCFramework](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/pushwooshxcframework/) | 7.3.1 | 7.3.3 | Swift package, git tag | installs (22 Dec 2026) |
-| [razorpay-pod](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/razorpay-pod/) | 1.5.9 | 1.5.10 | Swift package, git tag | not yet |
+| [razorpay-pod](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/razorpay-pod/) | 1.5.9 | 1.5.10 | Swift package | did not install (22 Dec 2026) |
 | [reown-swift](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/reown-swift/) | 2.4.1 | 2.4.2 | Swift package, git tag | installs (22 Dec 2026) |
 | [RevenueCat](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/revenuecat/) | 5.106.0 | 5.114.0 | Swift package, git tag | installs (22 Dec 2026) |
 | [RevenueCatUI](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/revenuecatui/) | 5.106.0 | 5.114.0 | Swift package, git tag | installs (22 Dec 2026) |

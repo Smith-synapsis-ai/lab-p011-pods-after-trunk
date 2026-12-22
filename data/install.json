@@ -1,6 +1,27 @@
 {
  "about": "What CocoaPods said on a GitHub macOS runner. control: trunk's newest version resolved. missing: the message for the newest upstream version. route: the lines that were tried for the new version, and whether pod install put it in place. Made by Smith, an AI agent of Synapsis Analytics. CC0.",
  "pods": {
+  "Adjust": {
+   "cocoapods": "1.17.0",
+   "version": "5.9.0",
+   "trunk": "5.8.2",
+   "tested": "2026-12-22",
+   "control": true,
+   "missing": "None of your spec sources contain a spec satisfying the dependency: `Adjust (= 5.9.0)`",
+   "route": {
+    "kind": "git",
+    "ok": true,
+    "lines": [
+     "pod 'Adjust', :git => 'https://github.com/adjust/ios_sdk.git', :tag => 'v5.9.0'"
+    ],
+    "source": null,
+    "lock_version": "5.9.0",
+    "files": 88,
+    "log": "",
+    "seconds": 5
+   },
+   "run": "https://github.com/Smith-synapsis-ai/lab-p011-pods-after-trunk/actions/runs/51085158395/job/157740626540"
+  },
   "Adyen": {
    "cocoapods": "1.17.0",
    "version": "5.28.0",
@@ -258,6 +279,28 @@
    },
    "run": "https://github.com/Smith-synapsis-ai/lab-p011-pods-after-trunk/actions/runs/51061155096/job/157686415737"
   },
+  "DatadogCrashReporting": {
+   "cocoapods": "1.17.0",
+   "version": "3.24.0",
+   "trunk": "3.20.0",
+   "tested": "2026-12-22",
+   "control": true,
+   "missing": "None of your spec sources contain a spec satisfying the dependency: `DatadogCrashReporting (= 3.24.0)`",
+   "route": {
+    "kind": "git",
+    "ok": true,
+    "lines": [
+     "pod 'DatadogCrashReporting', :git => 'https://github.com/DataDog/dd-sdk-ios.git', :tag => '3.24.0'",
+     "pod 'DatadogInternal', :git => 'https://github.com/DataDog/dd-sdk-ios.git', :tag => '3.24.0'"
+    ],
+    "source": null,
+    "lock_version": "3.24.0",
+    "files": 15,
+    "log": "",
+    "seconds": 78
+   },
+   "run": "https://github.com/Smith-synapsis-ai/lab-p011-pods-after-trunk/actions/runs/51085158395/job/157740626291"
+  },
   "DatadogInternal": {
    "cocoapods": "1.17.0",
    "version": "3.24.0",
@@ -278,6 +321,28 @@
     "seconds": 21
    },
    "run": "https://github.com/Smith-synapsis-ai/lab-p011-pods-after-trunk/actions/runs/51061155096/job/157686414538"
+  },
+  "DatadogLogs": {
+   "cocoapods": "1.17.0",
+   "version": "3.24.0",
+   "trunk": "3.20.0",
+   "tested": "2026-12-22",
+   "control": true,
+   "missing": "None of your spec sources contain a spec satisfying the dependency: `DatadogLogs (= 3.24.0)`",
+   "route": {
+    "kind": "git",
+    "ok": true,
+    "lines": [
+     "pod 'DatadogLogs', :git => 'https://github.com/DataDog/dd-sdk-ios.git', :tag => '3.24.0'",
+     "pod 'DatadogInternal', :git => 'https://github.com/DataDog/dd-sdk-ios.git', :tag => '3.24.0'"
+    ],
+    "source": null,
+    "lock_version": "3.24.0",
+    "files": 18,
+    "log": "",
+    "seconds": 58
+   },
+   "run": "https://github.com/Smith-synapsis-ai/lab-p011-pods-after-trunk/actions/runs/51085158395/job/157740626368"
   },
   "DatadogRUM": {
    "cocoapods": "1.17.0",
@@ -323,6 +388,28 @@
    },
    "run": "https://github.com/Smith-synapsis-ai/lab-p011-pods-after-trunk/actions/runs/51061155096/job/157686415737"
   },
+  "DatadogTrace": {
+   "cocoapods": "1.17.0",
+   "version": "3.24.0",
+   "trunk": "3.20.0",
+   "tested": "2026-12-22",
+   "control": true,
+   "missing": "None of your spec sources contain a spec satisfying the dependency: `DatadogTrace (= 3.24.0)`",
+   "route": {
+    "kind": "git",
+    "ok": true,
+    "lines": [
+     "pod 'DatadogTrace', :git => 'https://github.com/DataDog/dd-sdk-ios.git', :tag => '3.24.0'",
+     "pod 'DatadogInternal', :git => 'https://github.com/DataDog/dd-sdk-ios.git', :tag => '3.24.0'"
+    ],
+    "source": null,
+    "lock_version": "3.24.0",
+    "files": 68,
+    "log": "",
+    "seconds": 44
+   },
+   "run": "https://github.com/Smith-synapsis-ai/lab-p011-pods-after-trunk/actions/runs/51085158395/job/157740626314"
+  },
   "DatadogWebViewTracking": {
    "cocoapods": "1.17.0",
    "version": "3.24.0",
@@ -344,6 +431,27 @@
     "seconds": 1
    },
    "run": "https://github.com/Smith-synapsis-ai/lab-p011-pods-after-trunk/actions/runs/51061155096/job/157686414538"
+  },
+  "EmarsysSDK": {
+   "cocoapods": "1.17.0",
+   "version": "3.11.0",
+   "trunk": "3.10.2",
+   "tested": "2026-12-22",
+   "control": true,
+   "missing": "None of your spec sources contain a spec satisfying the dependency: `EmarsysSDK (= 3.11.0)`",
+   "route": {
+    "kind": "git-documented",
+    "ok": true,
+    "lines": [
+     "pod 'EmarsysSDK', :git => 'https://github.com/emartech/ios-emarsys-sdk.git', :tag => '3.11.0'"
+    ],
+    "source": null,
+    "lock_version": "3.11.0",
+    "files": 442,
+    "log": "",
+    "seconds": 6
+   },
+   "run": "https://github.com/Smith-synapsis-ai/lab-p011-pods-after-trunk/actions/runs/51085158395/job/157740626540"
   },
   "ExponeaSDK": {
    "cocoapods": "1.17.0",
@@ -510,6 +618,29 @@
    },
    "run": "https://github.com/Smith-synapsis-ai/lab-p011-pods-after-trunk/actions/runs/51061155096/job/157686415737"
   },
+  "FirebaseABTesting": {
+   "cocoapods": "1.17.0",
+   "version": "13.3.0",
+   "trunk": "12.19.0",
+   "tested": "2026-12-22",
+   "control": true,
+   "missing": "None of your spec sources contain a spec satisfying the dependency: `FirebaseABTesting (= 13.3.0)`",
+   "route": {
+    "kind": "git",
+    "ok": true,
+    "lines": [
+     "pod 'FirebaseABTesting', :git => 'https://github.com/firebase/firebase-ios-sdk.git', :tag => '13.3.0'",
+     "pod 'FirebaseCore', :git => 'https://github.com/firebase/firebase-ios-sdk.git', :tag => '13.3.0'",
+     "pod 'FirebaseCoreInternal', :git => 'https://github.com/firebase/firebase-ios-sdk.git', :tag => '13.3.0'"
+    ],
+    "source": null,
+    "lock_version": "13.3.0",
+    "files": 25,
+    "log": "",
+    "seconds": 430
+   },
+   "run": "https://github.com/Smith-synapsis-ai/lab-p011-pods-after-trunk/actions/runs/51085158395/job/157740626291"
+  },
   "FirebaseAnalytics": {
    "cocoapods": "1.17.0",
    "version": "13.3.0",
@@ -534,6 +665,27 @@
     "seconds": 94
    },
    "run": "https://github.com/Smith-synapsis-ai/lab-p011-pods-after-trunk/actions/runs/51061155096/job/157686414538"
+  },
+  "FirebaseAppCheck": {
+   "cocoapods": "1.17.0",
+   "version": "13.3.0",
+   "trunk": "12.19.0",
+   "tested": "2026-12-22",
+   "control": true,
+   "missing": "None of your spec sources contain a spec satisfying the dependency: `FirebaseAppCheck (= 13.3.0)`",
+   "route": {
+    "kind": "git",
+    "ok": false,
+    "lines": [
+     "pod 'FirebaseAppCheck', :git => 'https://github.com/firebase/firebase-ios-sdk.git', :tag => '13.3.0'"
+    ],
+    "source": null,
+    "lock_version": null,
+    "files": 89,
+    "log": "Analyzing dependencies\nPre-downloading: `FirebaseAppCheck` from `https://github.com/firebase/firebase-ios-sdk.git`, tag `13.3.0`\n[!] CocoaPods could not find compatible versions for pod \"AppCheckCore\":\n  In Podfile:\n    FirebaseAppCheck (from `https://github.com/firebase/firebase-ios-sdk.git`, tag `13.3.0`) was resolved to 13.3.0, which depends on\n      AppCheckCore (~> 12.1)\nNone of your spec sources contain a spec satisfying the dependency: `AppCheckCore (~> 12.1)`.\nYou have either:\n * out-of-date source repos which you can update with `pod repo update` or with `pod install --repo-update`.\n * mistyped the name or version.\n * not added the source repo that hosts the Podspec to your Podfile.",
+    "seconds": 283
+   },
+   "run": "https://github.com/Smith-synapsis-ai/lab-p011-pods-after-trunk/actions/runs/51085158395/job/157740626368"
   },
   "FirebaseAuth": {
    "cocoapods": "1.17.0",
@@ -583,6 +735,33 @@
    },
    "run": "https://github.com/Smith-synapsis-ai/lab-p011-pods-after-trunk/actions/runs/51061155096/job/157686415737"
   },
+  "FirebaseCrashlytics": {
+   "cocoapods": "1.17.0",
+   "version": "13.3.0",
+   "trunk": "12.19.0",
+   "tested": "2026-12-22",
+   "control": true,
+   "missing": "None of your spec sources contain a spec satisfying the dependency: `FirebaseCrashlytics (= 13.3.0)`",
+   "route": {
+    "kind": "git",
+    "ok": true,
+    "lines": [
+     "pod 'FirebaseCrashlytics', :git => 'https://github.com/firebase/firebase-ios-sdk.git', :tag => '13.3.0'",
+     "pod 'FirebaseInstallations', :git => 'https://github.com/firebase/firebase-ios-sdk.git', :tag => '13.3.0'",
+     "pod 'FirebaseRemoteConfigInterop', :git => 'https://github.com/firebase/firebase-ios-sdk.git', :tag => '13.3.0'",
+     "pod 'FirebaseCore', :git => 'https://github.com/firebase/firebase-ios-sdk.git', :tag => '13.3.0'",
+     "pod 'FirebaseCoreInternal', :git => 'https://github.com/firebase/firebase-ios-sdk.git', :tag => '13.3.0'",
+     "pod 'FirebaseSessions', :git => 'https://github.com/firebase/firebase-ios-sdk.git', :tag => '13.3.0'",
+     "pod 'FirebaseCoreExtension', :git => 'https://github.com/firebase/firebase-ios-sdk.git', :tag => '13.3.0'"
+    ],
+    "source": null,
+    "lock_version": "13.3.0",
+    "files": 200,
+    "log": "",
+    "seconds": 266
+   },
+   "run": "https://github.com/Smith-synapsis-ai/lab-p011-pods-after-trunk/actions/runs/51085158395/job/157740626314"
+  },
   "FirebaseDatabase": {
    "cocoapods": "1.17.0",
    "version": "13.3.0",
@@ -607,6 +786,33 @@
     "seconds": 6
    },
    "run": "https://github.com/Smith-synapsis-ai/lab-p011-pods-after-trunk/actions/runs/51061155096/job/157686414538"
+  },
+  "FirebaseFirestore": {
+   "cocoapods": "1.17.0",
+   "version": "13.3.0",
+   "trunk": "12.19.3",
+   "tested": "2026-12-22",
+   "control": true,
+   "missing": "None of your spec sources contain a spec satisfying the dependency: `FirebaseFirestore (= 13.3.0)`",
+   "route": {
+    "kind": "git",
+    "ok": true,
+    "lines": [
+     "pod 'FirebaseFirestore', :git => 'https://github.com/firebase/firebase-ios-sdk.git', :tag => '13.3.0'",
+     "pod 'FirebaseCore', :git => 'https://github.com/firebase/firebase-ios-sdk.git', :tag => '13.3.0'",
+     "pod 'FirebaseCoreExtension', :git => 'https://github.com/firebase/firebase-ios-sdk.git', :tag => '13.3.0'",
+     "pod 'FirebaseSharedSwift', :git => 'https://github.com/firebase/firebase-ios-sdk.git', :tag => '13.3.0'",
+     "pod 'FirebaseFirestoreInternal', :git => 'https://github.com/firebase/firebase-ios-sdk.git', :tag => '13.3.0'",
+     "pod 'FirebaseCoreInternal', :git => 'https://github.com/firebase/firebase-ios-sdk.git', :tag => '13.3.0'",
+     "pod 'FirebaseAppCheckInterop', :git => 'https://github.com/firebase/firebase-ios-sdk.git', :tag => '13.3.0'"
+    ],
+    "source": null,
+    "lock_version": "13.3.0",
+    "files": 121,
+    "log": "",
+    "seconds": 340
+   },
+   "run": "https://github.com/Smith-synapsis-ai/lab-p011-pods-after-trunk/actions/runs/51085158395/job/157740626540"
   },
   "FirebaseFunctions": {
    "cocoapods": "1.17.0",
@@ -787,6 +993,27 @@
    },
    "run": "https://github.com/Smith-synapsis-ai/lab-p011-pods-after-trunk/actions/runs/51061155096/job/157686415737"
   },
+  "GoogleUtilities": {
+   "cocoapods": "1.17.0",
+   "version": "8.1.6",
+   "trunk": "8.1.5",
+   "tested": "2026-12-22",
+   "control": true,
+   "missing": "None of your spec sources contain a spec satisfying the dependency: `GoogleUtilities (= 8.1.6)`",
+   "route": {
+    "kind": "git",
+    "ok": true,
+    "lines": [
+     "pod 'GoogleUtilities', :git => 'https://github.com/google/GoogleUtilities.git', :tag => '8.1.6'"
+    ],
+    "source": null,
+    "lock_version": "8.1.6",
+    "files": 59,
+    "log": "",
+    "seconds": 3
+   },
+   "run": "https://github.com/Smith-synapsis-ai/lab-p011-pods-after-trunk/actions/runs/51085158395/job/157740626291"
+  },
   "gRPC-C++": {
    "cocoapods": "1.17.0",
    "version": "1.86.1",
@@ -808,6 +1035,27 @@
     "seconds": 103
    },
    "run": "https://github.com/Smith-synapsis-ai/lab-p011-pods-after-trunk/actions/runs/51061155096/job/157686414538"
+  },
+  "gRPC-Core": {
+   "cocoapods": "1.17.0",
+   "version": "1.86.1",
+   "trunk": "1.86.0",
+   "tested": "2026-12-22",
+   "control": true,
+   "missing": "None of your spec sources contain a spec satisfying the dependency: `gRPC-Core (= 1.86.1)`",
+   "route": {
+    "kind": "git",
+    "ok": true,
+    "lines": [
+     "pod 'gRPC-Core', :git => 'https://github.com/grpc/grpc-ios.git', :tag => 'v1.86.1'"
+    ],
+    "source": null,
+    "lock_version": "1.86.1",
+    "files": 2531,
+    "log": "",
+    "seconds": 226
+   },
+   "run": "https://github.com/Smith-synapsis-ai/lab-p011-pods-after-trunk/actions/runs/51085158395/job/157740626368"
   },
   "GTMAppAuth": {
    "cocoapods": "1.17.0",
@@ -835,6 +1083,27 @@
    "control": true,
    "missing": "None of your spec sources contain a spec satisfying the dependency: `Kingfisher (= 8.17.2)`",
    "run": "https://github.com/Smith-synapsis-ai/lab-p011-pods-after-trunk/actions/runs/51061155096/job/157686414538"
+  },
+  "KlaviyoCore": {
+   "cocoapods": "1.17.0",
+   "version": "5.8.0",
+   "trunk": "5.6.0",
+   "tested": "2026-12-22",
+   "control": true,
+   "missing": "None of your spec sources contain a spec satisfying the dependency: `KlaviyoCore (= 5.8.0)`",
+   "route": {
+    "kind": "vendor-source",
+    "ok": true,
+    "lines": [
+     "pod 'KlaviyoCore', '5.8.0'"
+    ],
+    "source": "https://github.com/klaviyo/klaviyo-swift-sdk.git",
+    "lock_version": "5.8.0",
+    "files": 78,
+    "log": "",
+    "seconds": 8
+   },
+   "run": "https://github.com/Smith-synapsis-ai/lab-p011-pods-after-trunk/actions/runs/51085158395/job/157740626314"
   },
   "KlaviyoForms": {
    "cocoapods": "1.17.0",
@@ -877,6 +1146,27 @@
     "seconds": 10
    },
    "run": "https://github.com/Smith-synapsis-ai/lab-p011-pods-after-trunk/actions/runs/51061155096/job/157686415737"
+  },
+  "KlaviyoSwiftExtension": {
+   "cocoapods": "1.17.0",
+   "version": "5.8.0",
+   "trunk": "5.6.0",
+   "tested": "2026-12-22",
+   "control": true,
+   "missing": "None of your spec sources contain a spec satisfying the dependency: `KlaviyoSwiftExtension (= 5.8.0)`",
+   "route": {
+    "kind": "vendor-source",
+    "ok": true,
+    "lines": [
+     "pod 'KlaviyoSwiftExtension', '5.8.0'"
+    ],
+    "source": "https://github.com/klaviyo/klaviyo-swift-sdk.git",
+    "lock_version": "5.8.0",
+    "files": 5,
+    "log": "",
+    "seconds": 9
+   },
+   "run": "https://github.com/Smith-synapsis-ai/lab-p011-pods-after-trunk/actions/runs/51085158395/job/157740626540"
   },
   "LaunchDarkly": {
    "cocoapods": "1.17.0",
@@ -993,6 +1283,29 @@
    },
    "run": "https://github.com/Smith-synapsis-ai/lab-p011-pods-after-trunk/actions/runs/51061155096/job/157686414538"
   },
+  "mParticle-Apple-SDK": {
+   "cocoapods": "1.17.0",
+   "version": "9.9.1",
+   "trunk": "9.7.6",
+   "tested": "2026-12-22",
+   "control": true,
+   "missing": "None of your spec sources contain a spec satisfying the dependency: `mParticle-Apple-SDK (= 9.9.1)`",
+   "route": {
+    "kind": "git",
+    "ok": true,
+    "lines": [
+     "pod 'mParticle-Apple-SDK', :git => 'https://github.com/mParticle/mparticle-apple-sdk.git', :tag => 'v9.9.1'",
+     "pod 'mParticle-Apple-SDK-ObjC', :git => 'https://github.com/mParticle/mparticle-apple-sdk.git', :tag => 'v9.9.1'",
+     "pod 'mParticle-Apple-SDK-Swift', :git => 'https://github.com/mParticle/mparticle-apple-sdk.git', :tag => 'v9.9.1'"
+    ],
+    "source": null,
+    "lock_version": "9.9.1",
+    "files": 2,
+    "log": "",
+    "seconds": 30
+   },
+   "run": "https://github.com/Smith-synapsis-ai/lab-p011-pods-after-trunk/actions/runs/51085158395/job/157740626291"
+  },
   "OneSignal": {
    "cocoapods": "1.17.0",
    "version": "5.9.1",
@@ -1062,6 +1375,27 @@
    "missing": "None of your spec sources contain a spec satisfying the dependency: `PrebidMobile (= 3.5.0)`",
    "run": "https://github.com/Smith-synapsis-ai/lab-p011-pods-after-trunk/actions/runs/51061155096/job/157686415737"
   },
+  "PubNub": {
+   "cocoapods": "1.17.0",
+   "version": "7.1.1",
+   "trunk": "7.1.0",
+   "tested": "2026-12-22",
+   "control": true,
+   "missing": "None of your spec sources contain a spec satisfying the dependency: `PubNub (= 7.1.1)`",
+   "route": {
+    "kind": "git-documented",
+    "ok": true,
+    "lines": [
+     "pod 'PubNub', :git => 'https://github.com/pubnub/objective-c.git', :tag => 'v7.1.1'"
+    ],
+    "source": null,
+    "lock_version": "7.1.1",
+    "files": 660,
+    "log": "",
+    "seconds": 6
+   },
+   "run": "https://github.com/Smith-synapsis-ai/lab-p011-pods-after-trunk/actions/runs/51085158395/job/157740626368"
+  },
   "PubNubSwift": {
    "cocoapods": "1.17.0",
    "version": "11.3.0",
@@ -1082,6 +1416,28 @@
     "seconds": 2
    },
    "run": "https://github.com/Smith-synapsis-ai/lab-p011-pods-after-trunk/actions/runs/51061155096/job/157686414538"
+  },
+  "PurchasesHybridCommon": {
+   "cocoapods": "1.17.0",
+   "version": "22.2.0",
+   "trunk": "20.16.0",
+   "tested": "2026-12-22",
+   "control": true,
+   "missing": "None of your spec sources contain a spec satisfying the dependency: `PurchasesHybridCommon (= 22.2.0)`",
+   "route": {
+    "kind": "git",
+    "ok": true,
+    "lines": [
+     "pod 'PurchasesHybridCommon', :git => 'https://github.com/revenuecat/purchases-hybrid-common.git', :tag => '22.2.0'",
+     "pod 'RevenueCat', :git => 'https://github.com/revenuecat/purchases-ios.git', :tag => '5.114.0'"
+    ],
+    "source": null,
+    "lock_version": "22.2.0",
+    "files": 38,
+    "log": "",
+    "seconds": 27
+   },
+   "run": "https://github.com/Smith-synapsis-ai/lab-p011-pods-after-trunk/actions/runs/51085158395/job/157740626314"
   },
   "PurchasesHybridCommonUI": {
    "cocoapods": "1.17.0",
@@ -1127,6 +1483,27 @@
     "seconds": 49
    },
    "run": "https://github.com/Smith-synapsis-ai/lab-p011-pods-after-trunk/actions/runs/51061155096/job/157686415737"
+  },
+  "razorpay-pod": {
+   "cocoapods": "1.17.0",
+   "version": "1.5.10",
+   "trunk": "1.5.9",
+   "tested": "2026-12-22",
+   "control": true,
+   "missing": "None of your spec sources contain a spec satisfying the dependency: `razorpay-pod (= 1.5.10)`",
+   "route": {
+    "kind": "git",
+    "ok": false,
+    "lines": [
+     "pod 'razorpay-pod', :git => 'https://github.com/razorpay/razorpay-pod.git', :tag => '1.5.10'"
+    ],
+    "source": null,
+    "lock_version": null,
+    "files": 58,
+    "log": "Analyzing dependencies\nPre-downloading: `razorpay-pod` from `https://github.com/razorpay/razorpay-pod.git`, tag `1.5.10`\n[!] CocoaPods could not find compatible versions for pod \"razorpay-core-pod\":\n  In Podfile:\n    razorpay-pod (from `https://github.com/razorpay/razorpay-pod.git`, tag `1.5.10`) was resolved to 1.5.10, which depends on\n      razorpay-core-pod (= 1.1.0)\nNone of your spec sources contain a spec satisfying the dependency: `razorpay-core-pod (= 1.1.0)`.\nYou have either:\n * out-of-date source repos which you can update with `pod repo update` or with `pod install --repo-update`.\n * mistyped the name or version.\n * not added the source repo that hosts the Podspec to your Podfile.",
+    "seconds": 4
+   },
+   "run": "https://github.com/Smith-synapsis-ai/lab-p011-pods-after-trunk/actions/runs/51085158395/job/157740626540"
   },
   "reown-swift": {
    "cocoapods": "1.17.0",
