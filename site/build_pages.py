@@ -204,10 +204,10 @@ def pods_route(r) -> str:
     if r["route"] == "none":
         return head + f"<p>We know no way to install {esc(v)} with CocoaPods. The vendor's repository has no <code>{esc(pod)}.podspec</code> in its root at that tag, so a <code>:git</code> line has nothing to read.</p>"
     if r["route"] == "other-version":
-        return head + (f"<p>We do not advise a <code>:git</code> line here. The repository still has a {link(spec['url'], spec['file'])} at the tag of {esc(v)}, but that file says version {esc(spec['names_version'])}. "
+        return head + (f"<p>We do not advise a <code>:git</code> line here. The repository still has the file {link(spec['url'], spec['file'])} at the tag of {esc(v)}, but it says version {esc(spec['names_version'])}. "
                        "CocoaPods would then record the wrong version, or download the old one.</p>")
     if res == "failed":
-        return head + f"<p>The repository has a {link(spec['url'], spec['file'])} for {esc(v)}, but <code>pod install</code> with it did not finish in our test on {day(t['tested'])} (CocoaPods {esc(t['cocoapods'])}). We show no lines that did not work.</p>"
+        return head + f"<p>The repository has the file {link(spec['url'], spec['file'])} for {esc(v)}, but <code>pod install</code> with it did not finish in our test on {day(t['tested'])} (CocoaPods {esc(t['cocoapods'])}). We show no lines that did not work.</p>"
     if res == "ok":
         lines, src = t["route"]["lines"], t["route"]["source"]
         proof = (f'<p><span class="v v-good">Tested</span> <code>pod install</code> with these lines put {esc(pod)} {esc(v)} in place on {day(t["tested"])}: CocoaPods {esc(t["cocoapods"])} on a macOS runner, iOS platform, <code>use_frameworks!</code>. We did not build an app with it.</p>')
@@ -216,11 +216,13 @@ def pods_route(r) -> str:
         proof = '<p><span class="v v-warn">Not tested</span> We have not run these lines.</p>'
     intro = {"vendor-source": "The vendor has its own spec repo. Add both source lines at the top of the Podfile:",
              "git-documented": "The vendor's own instructions say to install from the git tag:",
-             "git": f"The vendor's repository still has a {link(spec['url'], spec['file'])} at the tag of {esc(v)}. So the pod can come from git:",
-             "podspec": f"The vendor's repository still has a {link(spec['url'], spec['file'])} at the tag of {esc(v)}. It downloads ready-made files, so point CocoaPods at the podspec, not at the git repository:"}[r["route"]]
+             "git": f"The vendor's repository still has the file {link(spec['url'], spec['file'])} at the tag of {esc(v)}. So the pod can come from git:",
+             "podspec": f"The vendor's repository still has the file {link(spec['url'], spec['file'])} at the tag of {esc(v)}. It downloads ready-made files, so point CocoaPods at the podspec, not at the git repository:"}[r["route"]]
     code = "\n".join([*(f"source '{s}'" for s in ([src, "https://cdn.cocoapods.org/"] if src else [])), *([""] if src else []), *lines])
     more = f"<p>The {'other line is' if len(lines) == 2 else 'other lines are'} needed because {esc(pod)} {esc(v)} asks for versions that are not on trunk either.</p>" if len(lines) > 1 else ""
-    warn = "" if r["route"] in ("vendor-source", "git-documented") else "<p>We found no promise from the vendor that this way stays. The podspec can disappear in a later version.</p>"
+    warn = "" if r["route"] in ("vendor-source", "git-documented") else (
+        "<p>The vendor says that it no longer publishes for CocoaPods (see above). So do not expect this way to stay: the podspec can disappear in a later version.</p>" if r.get("quote") else
+        "<p>We found no promise from the vendor that this way stays. The podspec can disappear in a later version.</p>")
     return head + f"<p>{intro}</p>{pre(code)}{more}{proof}{warn}"
 
 
@@ -235,7 +237,7 @@ def pod_page(data, r) -> str:
     path = f"pods/{slug(pod)}/"
     title = f"{ERROR} {pod} (= {v})"
     lead = f"CocoaPods trunk has {pod} {r['trunk']['version']}, from {day(r['trunk']['date'])}. The vendor's repository has {v}, from {day(r['newest']['date'])}. That version is not on trunk, so pod install cannot find it."
-    ways = [x for x, y in (("the Swift package", r["swift_package"]), ("the vendor's own spec repo" if r["route"] == "vendor-source" else "the vendor's git tag", route_result(r) in ("ok", "untested"))) if y]
+    ways = [x for x, y in (("the Swift package", r["swift_package"]), ("the vendor's own spec repo" if r["route"] == "vendor-source" else "the vendor's git tag", route_result(r) == "ok")) if y]
     lead2 = f" You can get it from {' or '.join(ways)}." if ways else ""
     newest_first = sorted(r["missing"], key=lambda m: [int(x) for x in m["version"].split(".")], reverse=True)
     shown = newest_first[:12]
