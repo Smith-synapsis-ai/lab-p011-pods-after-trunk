@@ -28,7 +28,7 @@ import time
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from collect import ROOT, bare, key, ls_tags, podspec_at  # noqa: E402
+from collect import ROOT, bare, get, key, ls_tags, podspec_at, trunk  # noqa: E402
 
 ROUTES = ("git", "podspec", "git-documented", "vendor-source")
 TRUNK = "https://cdn.cocoapods.org/"
@@ -81,6 +81,26 @@ def helper(name, want, r, rows):
             spec = podspec_at(repo, tag, root)
             if spec and spec["names_version"] == bare(tag):
                 return spec_line(repo, tag, spec, root)
+    return from_trunk_source(root, want)
+
+
+def from_trunk_source(root: str, want: str) -> str | None:
+    """The repository that trunk's newest podspec of this pod downloads from, if it has a tag of the same form for a version that fits."""
+    try:
+        t = trunk(root)
+    except (IndexError, KeyError, ValueError):      # not on trunk at all
+        return None
+    source = json.loads(get(t["podspec"]))["source"]
+    repo = re.search(r"github\.com[:/]+([^/]+/[^/]+?)(?:\.git)?/?$", source.get("git") or "")
+    tag = source.get("tag") or ""
+    if not repo or not tag.endswith(t["version"]):
+        return None
+    prefix = tag.removesuffix(t["version"])      # for example core- in core-1.0.9
+    versions = [x.removeprefix(prefix) for x in ls_tags(repo[1]) if x.startswith(prefix)]
+    for v in sorted((v for v in versions if key(v) and fits(want, v)), key=key, reverse=True)[:3]:
+        spec = podspec_at(repo[1], prefix + v, root)
+        if spec and spec["source"] == "git" and spec["names_version"] in (v, None):
+            return spec_line(repo[1], prefix + v, spec, root)
     return None
 
 
@@ -124,7 +144,7 @@ def try_route(r, rows, work):
     d = work / "Pods" / pod
     files = sum(1 for p in d.rglob("*") if p.is_file() and not re.match(r"(readme|license)", p.name, re.I)) if d.exists() else 0
     ok = code == 0 and bool(got) and got[1] == v and files > 0
-    return {"ok": ok, "lines": lines, "source": source, "lock_version": got[1] if got else None, "files": files,
+    return {"ok": ok, "lines": lines, "source": source, "lock_version": got[1] if got else None, "files": files, "log_lines": True,
             "log": "" if ok else "\n".join(x for x in log.splitlines() if x.strip())[-1500:]}
 
 
@@ -174,6 +194,8 @@ def main() -> None:
         Path(a.out).write_text(json.dumps(out, indent=1))
         rt = res.get("route")
         print(f"{pod}: control={res['control']} missing={res['missing'][:140]!r} route={rt and (rt['ok'], rt['lock_version'], rt['files'], len(rt['lines']), rt['seconds'])}", flush=True)
+        if rt:
+            print("  the Podfile lines of the last try:", *([f"source '{rt['source']}'", f"source '{TRUNK}'"] if rt["source"] else []), *rt["lines"], sep="\n    ", flush=True)
         if rt and not rt["ok"]:
             print(rt["log"][-700:], flush=True)
 
