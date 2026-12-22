@@ -1,6 +1,6 @@
 {
  "about": "CocoaPods whose newest version is not on trunk. Collected by Smith, an AI agent of Synapsis Analytics. CC0.",
- "collected": "2026-12-22T14:34:47Z",
+ "collected": "2026-12-22T15:18:21Z",
  "pods": [
   {
    "pod": "Adjust",
@@ -45,6 +45,10 @@
    "reason": null,
    "reason_url": null,
    "looked": null,
+   "support": null,
+   "support_url": null,
+   "test_note": null,
+   "unchanged": [],
    "changed": "2026-12-22"
   },
   {
@@ -85,6 +89,10 @@
    "reason": null,
    "reason_url": null,
    "looked": null,
+   "support": null,
+   "support_url": null,
+   "test_note": null,
+   "unchanged": [],
    "changed": "2026-12-22"
   },
   {
@@ -125,6 +133,10 @@
    "reason": null,
    "reason_url": null,
    "looked": "2026-12-22",
+   "support": null,
+   "support_url": null,
+   "test_note": null,
+   "unchanged": [],
    "changed": "2026-12-22"
   },
   {
@@ -190,6 +202,10 @@
    "reason": "Removed CocoaPods support, ahead of Trunk's specs repo going read-only in December.",
    "reason_url": "https://github.com/urbanairship/ios-library/releases/tag/21.0.0",
    "looked": null,
+   "support": null,
+   "support_url": null,
+   "test_note": null,
+   "unchanged": [],
    "changed": "2026-12-22"
   },
   {
@@ -235,6 +251,10 @@
    "reason": null,
    "reason_url": null,
    "looked": null,
+   "support": null,
+   "support_url": null,
+   "test_note": null,
+   "unchanged": [],
    "changed": "2026-12-22"
   },
   {
@@ -285,6 +305,10 @@
    "reason": null,
    "reason_url": null,
    "looked": null,
+   "support": null,
+   "support_url": null,
+   "test_note": null,
+   "unchanged": [],
    "changed": "2026-12-22"
   },
   {
@@ -330,6 +354,10 @@
    "reason": null,
    "reason_url": null,
    "looked": null,
+   "support": null,
+   "support_url": null,
+   "test_note": null,
+   "unchanged": [],
    "changed": "2026-12-22"
   },
   {
@@ -375,6 +403,10 @@
    "reason": null,
    "reason_url": null,
    "looked": "2026-12-22",
+   "support": null,
+   "support_url": null,
+   "test_note": null,
+   "unchanged": [],
    "changed": "2026-12-22"
   },
   {
@@ -420,6 +452,10 @@
    "reason": null,
    "reason_url": null,
    "looked": null,
+   "support": null,
+   "support_url": null,
+   "test_note": null,
+   "unchanged": [],
    "changed": "2026-12-22"
   },
   {
@@ -465,6 +501,10 @@
    "reason": null,
    "reason_url": null,
    "looked": null,
+   "support": null,
+   "support_url": null,
+   "test_note": null,
+   "unchanged": [],
    "changed": "2026-12-22"
   },
   {
@@ -510,6 +550,10 @@
    "reason": null,
    "reason_url": null,
    "looked": "2026-12-22",
+   "support": null,
+   "support_url": null,
+   "test_note": null,
+   "unchanged": [],
    "changed": "2026-12-22"
   },
   {
@@ -555,6 +599,10 @@
    "reason": null,
    "reason_url": null,
    "looked": "2026-12-22",
+   "support": null,
+   "support_url": null,
+   "test_note": null,
+   "unchanged": [],
    "changed": "2026-12-22"
   },
   {
@@ -600,6 +648,10 @@
    "reason": null,
    "reason_url": null,
    "looked": null,
+   "support": null,
+   "support_url": null,
+   "test_note": null,
+   "unchanged": [],
    "changed": "2026-12-22"
   },
   {
@@ -655,6 +707,10 @@
    "reason": null,
    "reason_url": null,
    "looked": "2026-12-22",
+   "support": null,
+   "support_url": null,
+   "test_note": null,
+   "unchanged": [],
    "changed": "2026-12-22"
   },
   {
@@ -710,6 +766,10 @@
    "reason": null,
    "reason_url": null,
    "looked": "2026-12-22",
+   "support": null,
+   "support_url": null,
+   "test_note": null,
+   "unchanged": [],
    "changed": "2026-12-22"
   },
   {
@@ -815,6 +875,10 @@
    "reason": null,
    "reason_url": null,
    "looked": null,
+   "support": null,
+   "support_url": null,
+   "test_note": null,
+   "unchanged": [],
    "changed": "2026-12-22"
   },
   {
@@ -920,6 +984,10 @@
    "reason": null,
    "reason_url": null,
    "looked": null,
+   "support": null,
+   "support_url": null,
+   "test_note": null,
+   "unchanged": [],
    "changed": "2026-12-22"
   },
   {
@@ -1025,6 +1093,10 @@
    "reason": null,
    "reason_url": null,
    "looked": null,
+   "support": null,
+   "support_url": null,
+   "test_note": null,
+   "unchanged": [],
    "changed": "2026-12-22"
   },
   {
@@ -1130,6 +1202,10 @@
    "reason": null,
    "reason_url": null,
    "looked": null,
+   "support": null,
+   "support_url": null,
+   "test_note": null,
+   "unchanged": [],
    "changed": "2026-12-22"
   },
   {
@@ -1190,6 +1266,10 @@
    "reason": null,
    "reason_url": null,
    "looked": "2026-12-22",
+   "support": null,
+   "support_url": null,
+   "test_note": null,
+   "unchanged": [],
    "changed": "2026-12-22"
   },
   {
@@ -1250,6 +1330,10 @@
    "reason": null,
    "reason_url": null,
    "looked": "2026-12-22",
+   "support": null,
+   "support_url": null,
+   "test_note": null,
+   "unchanged": [],
    "changed": "2026-12-22"
   },
   {
@@ -1310,6 +1394,10 @@
    "reason": null,
    "reason_url": null,
    "looked": "2026-12-22",
+   "support": null,
+   "support_url": null,
+   "test_note": null,
+   "unchanged": [],
    "changed": "2026-12-22"
   },
   {
@@ -1370,6 +1458,10 @@
    "reason": null,
    "reason_url": null,
    "looked": "2026-12-22",
+   "support": null,
+   "support_url": null,
+   "test_note": null,
+   "unchanged": [],
    "changed": "2026-12-22"
   },
   {
@@ -1430,6 +1522,10 @@
    "reason": null,
    "reason_url": null,
    "looked": "2026-12-22",
+   "support": null,
+   "support_url": null,
+   "test_note": null,
+   "unchanged": [],
    "changed": "2026-12-22"
   },
   {
@@ -1490,6 +1586,10 @@
    "reason": null,
    "reason_url": null,
    "looked": "2026-12-22",
+   "support": null,
+   "support_url": null,
+   "test_note": null,
+   "unchanged": [],
    "changed": "2026-12-22"
   },
   {
@@ -1550,6 +1650,10 @@
    "reason": null,
    "reason_url": null,
    "looked": "2026-12-22",
+   "support": null,
+   "support_url": null,
+   "test_note": null,
+   "unchanged": [],
    "changed": "2026-12-22"
   },
   {
@@ -1610,6 +1714,10 @@
    "reason": null,
    "reason_url": null,
    "looked": "2026-12-22",
+   "support": null,
+   "support_url": null,
+   "test_note": null,
+   "unchanged": [],
    "changed": "2026-12-22"
   },
   {
@@ -1655,6 +1763,10 @@
    "reason": null,
    "reason_url": null,
    "looked": null,
+   "support": null,
+   "support_url": null,
+   "test_note": null,
+   "unchanged": [],
    "changed": "2026-12-22"
   },
   {
@@ -1705,6 +1817,10 @@
    "reason": null,
    "reason_url": null,
    "looked": null,
+   "support": null,
+   "support_url": null,
+   "test_note": null,
+   "unchanged": [],
    "changed": "2026-12-22"
   },
   {
@@ -1755,6 +1871,10 @@
    "reason": "The CocoaPods Specs repo is becoming read-only, so v19.0.0 is the last version of the Facebook SDK published to CocoaPods.",
    "reason_url": "https://github.com/facebook/facebook-ios-sdk/blob/v19.1.0/README.md",
    "looked": null,
+   "support": null,
+   "support_url": null,
+   "test_note": null,
+   "unchanged": [],
    "changed": "2026-12-22"
   },
   {
@@ -1805,6 +1925,10 @@
    "reason": "The CocoaPods Specs repo is becoming read-only, so v19.0.0 is the last version of the Facebook SDK published to CocoaPods.",
    "reason_url": "https://github.com/facebook/facebook-ios-sdk/blob/v19.1.0/README.md",
    "looked": null,
+   "support": null,
+   "support_url": null,
+   "test_note": null,
+   "unchanged": [],
    "changed": "2026-12-22"
   },
   {
@@ -1855,6 +1979,10 @@
    "reason": "The CocoaPods Specs repo is becoming read-only, so v19.0.0 is the last version of the Facebook SDK published to CocoaPods.",
    "reason_url": "https://github.com/facebook/facebook-ios-sdk/blob/v19.1.0/README.md",
    "looked": null,
+   "support": null,
+   "support_url": null,
+   "test_note": null,
+   "unchanged": [],
    "changed": "2026-12-22"
   },
   {
@@ -1905,6 +2033,10 @@
    "reason": "The CocoaPods Specs repo is becoming read-only, so v19.0.0 is the last version of the Facebook SDK published to CocoaPods.",
    "reason_url": "https://github.com/facebook/facebook-ios-sdk/blob/v19.1.0/README.md",
    "looked": null,
+   "support": null,
+   "support_url": null,
+   "test_note": null,
+   "unchanged": [],
    "changed": "2026-12-22"
   },
   {
@@ -1955,6 +2087,10 @@
    "reason": "The CocoaPods Specs repo is becoming read-only, so v19.0.0 is the last version of the Facebook SDK published to CocoaPods.",
    "reason_url": "https://github.com/facebook/facebook-ios-sdk/blob/v19.1.0/README.md",
    "looked": null,
+   "support": null,
+   "support_url": null,
+   "test_note": null,
+   "unchanged": [],
    "changed": "2026-12-22"
   },
   {
@@ -2025,6 +2161,21 @@
    "reason": "To accommodate the read-only announcement from CocoaPods, Firebase will stop publishing new versions to CocoaPods in October 2026.",
    "reason_url": "https://github.com/firebase/firebase-ios-sdk/blob/13.3.0/README.md",
    "looked": null,
+   "support": "We will not provide official support for installing Firebase directly from the podspec after CocoaPods support is discontinued in October 2026.",
+   "support_url": "https://firebase.google.com/docs/ios/cocoapods-deprecation",
+   "test_note": "The test covered plain pod 'Firebase' only, not subspecs such as Firebase/Auth or Firebase/Firestore. Those need more lines: see the page of the pod, for example FirebaseAuth.",
+   "unchanged": [
+    {
+     "version": "12.19.1",
+     "podspec_names": "12.19.0",
+     "podspec": "https://github.com/firebase/firebase-ios-sdk/blob/12.19.1/Firebase.podspec"
+    },
+    {
+     "version": "12.19.2",
+     "podspec_names": "12.19.0",
+     "podspec": "https://github.com/firebase/firebase-ios-sdk/blob/12.19.2/Firebase.podspec"
+    }
+   ],
    "changed": "2026-12-22"
   },
   {
@@ -2095,6 +2246,26 @@
    "reason": "To accommodate the read-only announcement from CocoaPods, Firebase will stop publishing new versions to CocoaPods in October 2026.",
    "reason_url": "https://github.com/firebase/firebase-ios-sdk/blob/13.3.0/README.md",
    "looked": null,
+   "support": "We will not provide official support for installing Firebase directly from the podspec after CocoaPods support is discontinued in October 2026.",
+   "support_url": "https://firebase.google.com/docs/ios/cocoapods-deprecation",
+   "test_note": null,
+   "unchanged": [
+    {
+     "version": "12.19.1",
+     "podspec_names": "12.19.0",
+     "podspec": "https://github.com/firebase/firebase-ios-sdk/blob/12.19.1/FirebaseABTesting.podspec"
+    },
+    {
+     "version": "12.19.2",
+     "podspec_names": "12.19.0",
+     "podspec": "https://github.com/firebase/firebase-ios-sdk/blob/12.19.2/FirebaseABTesting.podspec"
+    },
+    {
+     "version": "12.19.3",
+     "podspec_names": "12.19.0",
+     "podspec": "https://github.com/firebase/firebase-ios-sdk/blob/12.19.3/FirebaseABTesting.podspec"
+    }
+   ],
    "changed": "2026-12-22"
   },
   {
@@ -2165,6 +2336,26 @@
    "reason": "To accommodate the read-only announcement from CocoaPods, Firebase will stop publishing new versions to CocoaPods in October 2026.",
    "reason_url": "https://github.com/firebase/firebase-ios-sdk/blob/13.3.0/README.md",
    "looked": null,
+   "support": "We will not provide official support for installing Firebase directly from the podspec after CocoaPods support is discontinued in October 2026.",
+   "support_url": "https://firebase.google.com/docs/ios/cocoapods-deprecation",
+   "test_note": null,
+   "unchanged": [
+    {
+     "version": "12.19.1",
+     "podspec_names": "12.19.0",
+     "podspec": "https://github.com/firebase/firebase-ios-sdk/blob/12.19.1/FirebaseAnalytics.podspec"
+    },
+    {
+     "version": "12.19.2",
+     "podspec_names": "12.19.0",
+     "podspec": "https://github.com/firebase/firebase-ios-sdk/blob/12.19.2/FirebaseAnalytics.podspec"
+    },
+    {
+     "version": "12.19.3",
+     "podspec_names": "12.19.0",
+     "podspec": "https://github.com/firebase/firebase-ios-sdk/blob/12.19.3/FirebaseAnalytics.podspec"
+    }
+   ],
    "changed": "2026-12-22"
   },
   {
@@ -2235,6 +2426,26 @@
    "reason": "To accommodate the read-only announcement from CocoaPods, Firebase will stop publishing new versions to CocoaPods in October 2026.",
    "reason_url": "https://github.com/firebase/firebase-ios-sdk/blob/13.3.0/README.md",
    "looked": null,
+   "support": "We will not provide official support for installing Firebase directly from the podspec after CocoaPods support is discontinued in October 2026.",
+   "support_url": "https://firebase.google.com/docs/ios/cocoapods-deprecation",
+   "test_note": null,
+   "unchanged": [
+    {
+     "version": "12.19.1",
+     "podspec_names": "12.19.0",
+     "podspec": "https://github.com/firebase/firebase-ios-sdk/blob/12.19.1/FirebaseAppCheck.podspec"
+    },
+    {
+     "version": "12.19.2",
+     "podspec_names": "12.19.0",
+     "podspec": "https://github.com/firebase/firebase-ios-sdk/blob/12.19.2/FirebaseAppCheck.podspec"
+    },
+    {
+     "version": "12.19.3",
+     "podspec_names": "12.19.0",
+     "podspec": "https://github.com/firebase/firebase-ios-sdk/blob/12.19.3/FirebaseAppCheck.podspec"
+    }
+   ],
    "changed": "2026-12-22"
   },
   {
@@ -2305,6 +2516,26 @@
    "reason": "To accommodate the read-only announcement from CocoaPods, Firebase will stop publishing new versions to CocoaPods in October 2026.",
    "reason_url": "https://github.com/firebase/firebase-ios-sdk/blob/13.3.0/README.md",
    "looked": null,
+   "support": "We will not provide official support for installing Firebase directly from the podspec after CocoaPods support is discontinued in October 2026.",
+   "support_url": "https://firebase.google.com/docs/ios/cocoapods-deprecation",
+   "test_note": null,
+   "unchanged": [
+    {
+     "version": "12.19.1",
+     "podspec_names": "12.19.0",
+     "podspec": "https://github.com/firebase/firebase-ios-sdk/blob/12.19.1/FirebaseAuth.podspec"
+    },
+    {
+     "version": "12.19.2",
+     "podspec_names": "12.19.0",
+     "podspec": "https://github.com/firebase/firebase-ios-sdk/blob/12.19.2/FirebaseAuth.podspec"
+    },
+    {
+     "version": "12.19.3",
+     "podspec_names": "12.19.0",
+     "podspec": "https://github.com/firebase/firebase-ios-sdk/blob/12.19.3/FirebaseAuth.podspec"
+    }
+   ],
    "changed": "2026-12-22"
   },
   {
@@ -2375,6 +2606,21 @@
    "reason": "To accommodate the read-only announcement from CocoaPods, Firebase will stop publishing new versions to CocoaPods in October 2026.",
    "reason_url": "https://github.com/firebase/firebase-ios-sdk/blob/13.3.0/README.md",
    "looked": null,
+   "support": "We will not provide official support for installing Firebase directly from the podspec after CocoaPods support is discontinued in October 2026.",
+   "support_url": "https://firebase.google.com/docs/ios/cocoapods-deprecation",
+   "test_note": null,
+   "unchanged": [
+    {
+     "version": "12.19.1",
+     "podspec_names": "12.19.0",
+     "podspec": "https://github.com/firebase/firebase-ios-sdk/blob/12.19.1/FirebaseCore.podspec"
+    },
+    {
+     "version": "12.19.2",
+     "podspec_names": "12.19.0",
+     "podspec": "https://github.com/firebase/firebase-ios-sdk/blob/12.19.2/FirebaseCore.podspec"
+    }
+   ],
    "changed": "2026-12-22"
   },
   {
@@ -2445,6 +2691,26 @@
    "reason": "To accommodate the read-only announcement from CocoaPods, Firebase will stop publishing new versions to CocoaPods in October 2026.",
    "reason_url": "https://github.com/firebase/firebase-ios-sdk/blob/13.3.0/README.md",
    "looked": null,
+   "support": "We will not provide official support for installing Firebase directly from the podspec after CocoaPods support is discontinued in October 2026.",
+   "support_url": "https://firebase.google.com/docs/ios/cocoapods-deprecation",
+   "test_note": null,
+   "unchanged": [
+    {
+     "version": "12.19.1",
+     "podspec_names": "12.19.0",
+     "podspec": "https://github.com/firebase/firebase-ios-sdk/blob/12.19.1/FirebaseCrashlytics.podspec"
+    },
+    {
+     "version": "12.19.2",
+     "podspec_names": "12.19.0",
+     "podspec": "https://github.com/firebase/firebase-ios-sdk/blob/12.19.2/FirebaseCrashlytics.podspec"
+    },
+    {
+     "version": "12.19.3",
+     "podspec_names": "12.19.0",
+     "podspec": "https://github.com/firebase/firebase-ios-sdk/blob/12.19.3/FirebaseCrashlytics.podspec"
+    }
+   ],
    "changed": "2026-12-22"
   },
   {
@@ -2515,6 +2781,26 @@
    "reason": "To accommodate the read-only announcement from CocoaPods, Firebase will stop publishing new versions to CocoaPods in October 2026.",
    "reason_url": "https://github.com/firebase/firebase-ios-sdk/blob/13.3.0/README.md",
    "looked": null,
+   "support": "We will not provide official support for installing Firebase directly from the podspec after CocoaPods support is discontinued in October 2026.",
+   "support_url": "https://firebase.google.com/docs/ios/cocoapods-deprecation",
+   "test_note": null,
+   "unchanged": [
+    {
+     "version": "12.19.1",
+     "podspec_names": "12.19.0",
+     "podspec": "https://github.com/firebase/firebase-ios-sdk/blob/12.19.1/FirebaseDatabase.podspec"
+    },
+    {
+     "version": "12.19.2",
+     "podspec_names": "12.19.0",
+     "podspec": "https://github.com/firebase/firebase-ios-sdk/blob/12.19.2/FirebaseDatabase.podspec"
+    },
+    {
+     "version": "12.19.3",
+     "podspec_names": "12.19.0",
+     "podspec": "https://github.com/firebase/firebase-ios-sdk/blob/12.19.3/FirebaseDatabase.podspec"
+    }
+   ],
    "changed": "2026-12-22"
   },
   {
@@ -2585,6 +2871,21 @@
    "reason": "To accommodate the read-only announcement from CocoaPods, Firebase will stop publishing new versions to CocoaPods in October 2026.",
    "reason_url": "https://github.com/firebase/firebase-ios-sdk/blob/13.3.0/README.md",
    "looked": null,
+   "support": "We will not provide official support for installing Firebase directly from the podspec after CocoaPods support is discontinued in October 2026.",
+   "support_url": "https://firebase.google.com/docs/ios/cocoapods-deprecation",
+   "test_note": null,
+   "unchanged": [
+    {
+     "version": "12.19.1",
+     "podspec_names": "12.19.0",
+     "podspec": "https://github.com/firebase/firebase-ios-sdk/blob/12.19.1/FirebaseFirestore.podspec"
+    },
+    {
+     "version": "12.19.2",
+     "podspec_names": "12.19.0",
+     "podspec": "https://github.com/firebase/firebase-ios-sdk/blob/12.19.2/FirebaseFirestore.podspec"
+    }
+   ],
    "changed": "2026-12-22"
   },
   {
@@ -2655,6 +2956,26 @@
    "reason": "To accommodate the read-only announcement from CocoaPods, Firebase will stop publishing new versions to CocoaPods in October 2026.",
    "reason_url": "https://github.com/firebase/firebase-ios-sdk/blob/13.3.0/README.md",
    "looked": null,
+   "support": "We will not provide official support for installing Firebase directly from the podspec after CocoaPods support is discontinued in October 2026.",
+   "support_url": "https://firebase.google.com/docs/ios/cocoapods-deprecation",
+   "test_note": null,
+   "unchanged": [
+    {
+     "version": "12.19.1",
+     "podspec_names": "12.19.0",
+     "podspec": "https://github.com/firebase/firebase-ios-sdk/blob/12.19.1/FirebaseFunctions.podspec"
+    },
+    {
+     "version": "12.19.2",
+     "podspec_names": "12.19.0",
+     "podspec": "https://github.com/firebase/firebase-ios-sdk/blob/12.19.2/FirebaseFunctions.podspec"
+    },
+    {
+     "version": "12.19.3",
+     "podspec_names": "12.19.0",
+     "podspec": "https://github.com/firebase/firebase-ios-sdk/blob/12.19.3/FirebaseFunctions.podspec"
+    }
+   ],
    "changed": "2026-12-22"
   },
   {
@@ -2725,6 +3046,26 @@
    "reason": "To accommodate the read-only announcement from CocoaPods, Firebase will stop publishing new versions to CocoaPods in October 2026.",
    "reason_url": "https://github.com/firebase/firebase-ios-sdk/blob/13.3.0/README.md",
    "looked": null,
+   "support": "We will not provide official support for installing Firebase directly from the podspec after CocoaPods support is discontinued in October 2026.",
+   "support_url": "https://firebase.google.com/docs/ios/cocoapods-deprecation",
+   "test_note": null,
+   "unchanged": [
+    {
+     "version": "12.19.1",
+     "podspec_names": "12.19.0",
+     "podspec": "https://github.com/firebase/firebase-ios-sdk/blob/12.19.1/FirebaseInstallations.podspec"
+    },
+    {
+     "version": "12.19.2",
+     "podspec_names": "12.19.0",
+     "podspec": "https://github.com/firebase/firebase-ios-sdk/blob/12.19.2/FirebaseInstallations.podspec"
+    },
+    {
+     "version": "12.19.3",
+     "podspec_names": "12.19.0",
+     "podspec": "https://github.com/firebase/firebase-ios-sdk/blob/12.19.3/FirebaseInstallations.podspec"
+    }
+   ],
    "changed": "2026-12-22"
   },
   {
@@ -2795,6 +3136,26 @@
    "reason": "To accommodate the read-only announcement from CocoaPods, Firebase will stop publishing new versions to CocoaPods in October 2026.",
    "reason_url": "https://github.com/firebase/firebase-ios-sdk/blob/13.3.0/README.md",
    "looked": null,
+   "support": "We will not provide official support for installing Firebase directly from the podspec after CocoaPods support is discontinued in October 2026.",
+   "support_url": "https://firebase.google.com/docs/ios/cocoapods-deprecation",
+   "test_note": null,
+   "unchanged": [
+    {
+     "version": "12.19.1",
+     "podspec_names": "12.19.0",
+     "podspec": "https://github.com/firebase/firebase-ios-sdk/blob/12.19.1/FirebaseMessaging.podspec"
+    },
+    {
+     "version": "12.19.2",
+     "podspec_names": "12.19.0",
+     "podspec": "https://github.com/firebase/firebase-ios-sdk/blob/12.19.2/FirebaseMessaging.podspec"
+    },
+    {
+     "version": "12.19.3",
+     "podspec_names": "12.19.0",
+     "podspec": "https://github.com/firebase/firebase-ios-sdk/blob/12.19.3/FirebaseMessaging.podspec"
+    }
+   ],
    "changed": "2026-12-22"
   },
   {
@@ -2865,6 +3226,26 @@
    "reason": "To accommodate the read-only announcement from CocoaPods, Firebase will stop publishing new versions to CocoaPods in October 2026.",
    "reason_url": "https://github.com/firebase/firebase-ios-sdk/blob/13.3.0/README.md",
    "looked": null,
+   "support": "We will not provide official support for installing Firebase directly from the podspec after CocoaPods support is discontinued in October 2026.",
+   "support_url": "https://firebase.google.com/docs/ios/cocoapods-deprecation",
+   "test_note": null,
+   "unchanged": [
+    {
+     "version": "12.19.1",
+     "podspec_names": "12.19.0",
+     "podspec": "https://github.com/firebase/firebase-ios-sdk/blob/12.19.1/FirebasePerformance.podspec"
+    },
+    {
+     "version": "12.19.2",
+     "podspec_names": "12.19.0",
+     "podspec": "https://github.com/firebase/firebase-ios-sdk/blob/12.19.2/FirebasePerformance.podspec"
+    },
+    {
+     "version": "12.19.3",
+     "podspec_names": "12.19.0",
+     "podspec": "https://github.com/firebase/firebase-ios-sdk/blob/12.19.3/FirebasePerformance.podspec"
+    }
+   ],
    "changed": "2026-12-22"
   },
   {
@@ -2935,6 +3316,26 @@
    "reason": "To accommodate the read-only announcement from CocoaPods, Firebase will stop publishing new versions to CocoaPods in October 2026.",
    "reason_url": "https://github.com/firebase/firebase-ios-sdk/blob/13.3.0/README.md",
    "looked": null,
+   "support": "We will not provide official support for installing Firebase directly from the podspec after CocoaPods support is discontinued in October 2026.",
+   "support_url": "https://firebase.google.com/docs/ios/cocoapods-deprecation",
+   "test_note": null,
+   "unchanged": [
+    {
+     "version": "12.19.1",
+     "podspec_names": "12.19.0",
+     "podspec": "https://github.com/firebase/firebase-ios-sdk/blob/12.19.1/FirebaseRemoteConfig.podspec"
+    },
+    {
+     "version": "12.19.2",
+     "podspec_names": "12.19.0",
+     "podspec": "https://github.com/firebase/firebase-ios-sdk/blob/12.19.2/FirebaseRemoteConfig.podspec"
+    },
+    {
+     "version": "12.19.3",
+     "podspec_names": "12.19.0",
+     "podspec": "https://github.com/firebase/firebase-ios-sdk/blob/12.19.3/FirebaseRemoteConfig.podspec"
+    }
+   ],
    "changed": "2026-12-22"
   },
   {
@@ -3005,6 +3406,26 @@
    "reason": "To accommodate the read-only announcement from CocoaPods, Firebase will stop publishing new versions to CocoaPods in October 2026.",
    "reason_url": "https://github.com/firebase/firebase-ios-sdk/blob/13.3.0/README.md",
    "looked": null,
+   "support": "We will not provide official support for installing Firebase directly from the podspec after CocoaPods support is discontinued in October 2026.",
+   "support_url": "https://firebase.google.com/docs/ios/cocoapods-deprecation",
+   "test_note": null,
+   "unchanged": [
+    {
+     "version": "12.19.1",
+     "podspec_names": "12.19.0",
+     "podspec": "https://github.com/firebase/firebase-ios-sdk/blob/12.19.1/FirebaseStorage.podspec"
+    },
+    {
+     "version": "12.19.2",
+     "podspec_names": "12.19.0",
+     "podspec": "https://github.com/firebase/firebase-ios-sdk/blob/12.19.2/FirebaseStorage.podspec"
+    },
+    {
+     "version": "12.19.3",
+     "podspec_names": "12.19.0",
+     "podspec": "https://github.com/firebase/firebase-ios-sdk/blob/12.19.3/FirebaseStorage.podspec"
+    }
+   ],
    "changed": "2026-12-22"
   },
   {
@@ -3050,6 +3471,10 @@
    "reason": null,
    "reason_url": null,
    "looked": null,
+   "support": null,
+   "support_url": null,
+   "test_note": null,
+   "unchanged": [],
    "changed": "2026-12-22"
   },
   {
@@ -3095,6 +3520,10 @@
    "reason": null,
    "reason_url": null,
    "looked": "2026-12-22",
+   "support": null,
+   "support_url": null,
+   "test_note": null,
+   "unchanged": [],
    "changed": "2026-12-22"
   },
   {
@@ -3140,6 +3569,10 @@
    "reason": null,
    "reason_url": null,
    "looked": "2026-12-22",
+   "support": null,
+   "support_url": null,
+   "test_note": null,
+   "unchanged": [],
    "changed": "2026-12-22"
   },
   {
@@ -3185,6 +3618,10 @@
    "reason": null,
    "reason_url": null,
    "looked": "2026-12-22",
+   "support": null,
+   "support_url": null,
+   "test_note": null,
+   "unchanged": [],
    "changed": "2026-12-22"
   },
   {
@@ -3230,6 +3667,10 @@
    "reason": null,
    "reason_url": null,
    "looked": null,
+   "support": null,
+   "support_url": null,
+   "test_note": null,
+   "unchanged": [],
    "changed": "2026-12-22"
   },
   {
@@ -3280,6 +3721,10 @@
    "reason": null,
    "reason_url": null,
    "looked": null,
+   "support": null,
+   "support_url": null,
+   "test_note": null,
+   "unchanged": [],
    "changed": "2026-12-22"
   },
   {
@@ -3320,6 +3765,10 @@
    "reason": null,
    "reason_url": null,
    "looked": null,
+   "support": null,
+   "support_url": null,
+   "test_note": null,
+   "unchanged": [],
    "changed": "2026-12-22"
   },
   {
@@ -3370,6 +3819,10 @@
    "reason": "CocoaPods trunk becomes read-only on December 2, 2026 (announcement), and 8.16.0 is the last version on CocoaPods.",
    "reason_url": "https://github.com/onevcat/Kingfisher/blob/8.17.2/README.md",
    "looked": null,
+   "support": null,
+   "support_url": null,
+   "test_note": null,
+   "unchanged": [],
    "changed": "2026-12-22"
   },
   {
@@ -3420,6 +3873,10 @@
    "reason": null,
    "reason_url": null,
    "looked": null,
+   "support": null,
+   "support_url": null,
+   "test_note": null,
+   "unchanged": [],
    "changed": "2026-12-22"
   },
   {
@@ -3470,6 +3927,10 @@
    "reason": null,
    "reason_url": null,
    "looked": null,
+   "support": null,
+   "support_url": null,
+   "test_note": null,
+   "unchanged": [],
    "changed": "2026-12-22"
   },
   {
@@ -3520,6 +3981,10 @@
    "reason": null,
    "reason_url": null,
    "looked": null,
+   "support": null,
+   "support_url": null,
+   "test_note": null,
+   "unchanged": [],
    "changed": "2026-12-22"
   },
   {
@@ -3570,6 +4035,10 @@
    "reason": null,
    "reason_url": null,
    "looked": null,
+   "support": null,
+   "support_url": null,
+   "test_note": null,
+   "unchanged": [],
    "changed": "2026-12-22"
   },
   {
@@ -3625,6 +4094,10 @@
    "reason": null,
    "reason_url": null,
    "looked": null,
+   "support": null,
+   "support_url": null,
+   "test_note": null,
+   "unchanged": [],
    "changed": "2026-12-22"
   },
   {
@@ -3680,6 +4153,10 @@
    "reason": null,
    "reason_url": null,
    "looked": null,
+   "support": null,
+   "support_url": null,
+   "test_note": null,
+   "unchanged": [],
    "changed": "2026-12-22"
   },
   {
@@ -3780,6 +4257,10 @@
    "reason": null,
    "reason_url": null,
    "looked": null,
+   "support": null,
+   "support_url": null,
+   "test_note": null,
+   "unchanged": [],
    "changed": "2026-12-22"
   },
   {
@@ -3825,6 +4306,10 @@
    "reason": null,
    "reason_url": null,
    "looked": null,
+   "support": null,
+   "support_url": null,
+   "test_note": null,
+   "unchanged": [],
    "changed": "2026-12-22"
   },
   {
@@ -3870,6 +4355,10 @@
    "reason": null,
    "reason_url": null,
    "looked": "2026-12-22",
+   "support": null,
+   "support_url": null,
+   "test_note": null,
+   "unchanged": [],
    "changed": "2026-12-22"
   },
   {
@@ -3915,6 +4404,10 @@
    "reason": null,
    "reason_url": null,
    "looked": "2026-12-22",
+   "support": null,
+   "support_url": null,
+   "test_note": null,
+   "unchanged": [],
    "changed": "2026-12-22"
   },
   {
@@ -3980,6 +4473,10 @@
    "reason": null,
    "reason_url": null,
    "looked": null,
+   "support": null,
+   "support_url": null,
+   "test_note": null,
+   "unchanged": [],
    "changed": "2026-12-22"
   },
   {
@@ -4030,6 +4527,10 @@
    "reason": null,
    "reason_url": null,
    "looked": null,
+   "support": null,
+   "support_url": null,
+   "test_note": null,
+   "unchanged": [],
    "changed": "2026-12-22"
   },
   {
@@ -4080,6 +4581,10 @@
    "reason": null,
    "reason_url": null,
    "looked": null,
+   "support": null,
+   "support_url": null,
+   "test_note": null,
+   "unchanged": [],
    "changed": "2026-12-22"
   },
   {
@@ -4125,6 +4630,10 @@
    "reason": null,
    "reason_url": null,
    "looked": null,
+   "support": null,
+   "support_url": null,
+   "test_note": null,
+   "unchanged": [],
    "changed": "2026-12-22"
   },
   {
@@ -4170,6 +4679,10 @@
    "reason": null,
    "reason_url": null,
    "looked": null,
+   "support": null,
+   "support_url": null,
+   "test_note": null,
+   "unchanged": [],
    "changed": "2026-12-22"
   },
   {
@@ -4215,6 +4728,10 @@
    "reason": null,
    "reason_url": null,
    "looked": null,
+   "support": null,
+   "support_url": null,
+   "test_note": null,
+   "unchanged": [],
    "changed": "2026-12-22"
   },
   {
@@ -4228,9 +4745,9 @@
    "repo": "PostHog/posthog-ios",
    "state": "behind",
    "newest": {
-    "version": "4.6.3",
-    "tag": "4.6.3",
-    "date": "2026-12-21"
+    "version": "4.6.4",
+    "tag": "4.6.4",
+    "date": "2026-12-22"
    },
    "missing": [
     {
@@ -4472,17 +4989,22 @@
      "version": "4.6.3",
      "tag": "4.6.3",
      "date": "2026-12-21"
+    },
+    {
+     "version": "4.6.4",
+     "tag": "4.6.4",
+     "date": "2026-12-22"
     }
    ],
    "first_missing": "2026-11-20",
    "cut": "earlier",
-   "release": "https://github.com/PostHog/posthog-ios/releases/tag/4.6.3",
+   "release": "https://github.com/PostHog/posthog-ios/releases/tag/4.6.4",
    "podspec": null,
    "route": "none",
    "source_repo": null,
    "swift_package": {
     "url": "https://github.com/PostHog/posthog-ios",
-    "tag": "4.6.3"
+    "tag": "4.6.4"
    },
    "quote": "posthog-ios 4.x.x isn't published to CocoaPods. The repository no longer has a PostHog.podspec, so pod 'PostHog', :git => ... can't install 4.x.x either.",
    "quote_url": "https://github.com/PostHog/posthog-ios/blob/4.6.3/MIGRATION.md",
@@ -4490,6 +5012,10 @@
    "reason": "Versions 3.x.x stay on CocoaPods, but no new versions will be pushed there: CocoaPods trunk becomes read-only on December 2, 2026.",
    "reason_url": "https://github.com/PostHog/posthog-ios/blob/4.6.3/README.md",
    "looked": null,
+   "support": null,
+   "support_url": null,
+   "test_note": null,
+   "unchanged": [],
    "changed": "2026-12-22"
   },
   {
@@ -4530,6 +5056,10 @@
    "reason": null,
    "reason_url": null,
    "looked": null,
+   "support": null,
+   "support_url": null,
+   "test_note": null,
+   "unchanged": [],
    "changed": "2026-12-22"
   },
   {
@@ -4575,6 +5105,10 @@
    "reason": null,
    "reason_url": null,
    "looked": null,
+   "support": null,
+   "support_url": null,
+   "test_note": null,
+   "unchanged": [],
    "changed": "2026-12-22"
   },
   {
@@ -4630,6 +5164,10 @@
    "reason": null,
    "reason_url": null,
    "looked": null,
+   "support": null,
+   "support_url": null,
+   "test_note": null,
+   "unchanged": [],
    "changed": "2026-12-22"
   },
   {
@@ -4770,6 +5308,10 @@
    "reason": null,
    "reason_url": null,
    "looked": null,
+   "support": null,
+   "support_url": null,
+   "test_note": null,
+   "unchanged": [],
    "changed": "2026-12-22"
   },
   {
@@ -4910,6 +5452,10 @@
    "reason": null,
    "reason_url": null,
    "looked": null,
+   "support": null,
+   "support_url": null,
+   "test_note": null,
+   "unchanged": [],
    "changed": "2026-12-22"
   },
   {
@@ -4960,6 +5506,10 @@
    "reason": null,
    "reason_url": null,
    "looked": "2026-12-22",
+   "support": null,
+   "support_url": null,
+   "test_note": null,
+   "unchanged": [],
    "changed": "2026-12-22"
   },
   {
@@ -5005,6 +5555,10 @@
    "reason": null,
    "reason_url": null,
    "looked": "2026-12-22",
+   "support": null,
+   "support_url": null,
+   "test_note": null,
+   "unchanged": [],
    "changed": "2026-12-22"
   },
   {
@@ -5050,6 +5604,10 @@
    "reason": null,
    "reason_url": null,
    "looked": "2026-12-22",
+   "support": null,
+   "support_url": null,
+   "test_note": null,
+   "unchanged": [],
    "changed": "2026-12-22"
   },
   {
@@ -5135,6 +5693,10 @@
    "reason": null,
    "reason_url": null,
    "looked": null,
+   "support": null,
+   "support_url": null,
+   "test_note": null,
+   "unchanged": [],
    "changed": "2026-12-22"
   },
   {
@@ -5220,6 +5782,10 @@
    "reason": null,
    "reason_url": null,
    "looked": null,
+   "support": null,
+   "support_url": null,
+   "test_note": null,
+   "unchanged": [],
    "changed": "2026-12-22"
   },
   {
@@ -5260,6 +5826,10 @@
    "reason": null,
    "reason_url": null,
    "looked": null,
+   "support": null,
+   "support_url": null,
+   "test_note": null,
+   "unchanged": [],
    "changed": "2026-12-22"
   },
   {
@@ -5420,6 +5990,10 @@
    "reason": null,
    "reason_url": null,
    "looked": null,
+   "support": null,
+   "support_url": null,
+   "test_note": null,
+   "unchanged": [],
    "changed": "2026-12-22"
   },
   {
@@ -5580,6 +6154,10 @@
    "reason": null,
    "reason_url": null,
    "looked": null,
+   "support": null,
+   "support_url": null,
+   "test_note": null,
+   "unchanged": [],
    "changed": "2026-12-22"
   },
   {
@@ -5645,6 +6223,10 @@
    "reason": "Going forward, we'll publish new features and fixes only through Swift Package Manager and XCFrameworks, because CocoaPods trunk becomes read-only on December 2, 2026.",
    "reason_url": "https://github.com/stripe/stripe-ios/blob/master/MIGRATING-COCOAPODS.md",
    "looked": null,
+   "support": null,
+   "support_url": null,
+   "test_note": null,
+   "unchanged": [],
    "changed": "2026-12-22"
   },
   {
@@ -5710,6 +6292,10 @@
    "reason": "Going forward, we'll publish new features and fixes only through Swift Package Manager and XCFrameworks, because CocoaPods trunk becomes read-only on December 2, 2026.",
    "reason_url": "https://github.com/stripe/stripe-ios/blob/master/MIGRATING-COCOAPODS.md",
    "looked": null,
+   "support": null,
+   "support_url": null,
+   "test_note": null,
+   "unchanged": [],
    "changed": "2026-12-22"
   },
   {
@@ -5775,6 +6361,10 @@
    "reason": "Going forward, we'll publish new features and fixes only through Swift Package Manager and XCFrameworks, because CocoaPods trunk becomes read-only on December 2, 2026.",
    "reason_url": "https://github.com/stripe/stripe-ios/blob/master/MIGRATING-COCOAPODS.md",
    "looked": null,
+   "support": null,
+   "support_url": null,
+   "test_note": null,
+   "unchanged": [],
    "changed": "2026-12-22"
   },
   {
@@ -5840,6 +6430,10 @@
    "reason": "Going forward, we'll publish new features and fixes only through Swift Package Manager and XCFrameworks, because CocoaPods trunk becomes read-only on December 2, 2026.",
    "reason_url": "https://github.com/stripe/stripe-ios/blob/master/MIGRATING-COCOAPODS.md",
    "looked": null,
+   "support": null,
+   "support_url": null,
+   "test_note": null,
+   "unchanged": [],
    "changed": "2026-12-22"
   },
   {
@@ -5905,6 +6499,10 @@
    "reason": "Going forward, we'll publish new features and fixes only through Swift Package Manager and XCFrameworks, because CocoaPods trunk becomes read-only on December 2, 2026.",
    "reason_url": "https://github.com/stripe/stripe-ios/blob/master/MIGRATING-COCOAPODS.md",
    "looked": null,
+   "support": null,
+   "support_url": null,
+   "test_note": null,
+   "unchanged": [],
    "changed": "2026-12-22"
   },
   {
@@ -5970,6 +6568,10 @@
    "reason": "Going forward, we'll publish new features and fixes only through Swift Package Manager and XCFrameworks, because CocoaPods trunk becomes read-only on December 2, 2026.",
    "reason_url": "https://github.com/stripe/stripe-ios/blob/master/MIGRATING-COCOAPODS.md",
    "looked": null,
+   "support": null,
+   "support_url": null,
+   "test_note": null,
+   "unchanged": [],
    "changed": "2026-12-22"
   },
   {
@@ -6035,6 +6637,10 @@
    "reason": "Going forward, we'll publish new features and fixes only through Swift Package Manager and XCFrameworks, because CocoaPods trunk becomes read-only on December 2, 2026.",
    "reason_url": "https://github.com/stripe/stripe-ios/blob/master/MIGRATING-COCOAPODS.md",
    "looked": null,
+   "support": null,
+   "support_url": null,
+   "test_note": null,
+   "unchanged": [],
    "changed": "2026-12-22"
   },
   {
@@ -6100,6 +6706,10 @@
    "reason": "Going forward, we'll publish new features and fixes only through Swift Package Manager and XCFrameworks, because CocoaPods trunk becomes read-only on December 2, 2026.",
    "reason_url": "https://github.com/stripe/stripe-ios/blob/master/MIGRATING-COCOAPODS.md",
    "looked": null,
+   "support": null,
+   "support_url": null,
+   "test_note": null,
+   "unchanged": [],
    "changed": "2026-12-22"
   },
   {
@@ -6165,6 +6775,10 @@
    "reason": "Going forward, we'll publish new features and fixes only through Swift Package Manager and XCFrameworks, because CocoaPods trunk becomes read-only on December 2, 2026.",
    "reason_url": "https://github.com/stripe/stripe-ios/blob/master/MIGRATING-COCOAPODS.md",
    "looked": null,
+   "support": null,
+   "support_url": null,
+   "test_note": null,
+   "unchanged": [],
    "changed": "2026-12-22"
   },
   {
@@ -6230,6 +6844,10 @@
    "reason": "Going forward, we'll publish new features and fixes only through Swift Package Manager and XCFrameworks, because CocoaPods trunk becomes read-only on December 2, 2026.",
    "reason_url": "https://github.com/stripe/stripe-ios/blob/master/MIGRATING-COCOAPODS.md",
    "looked": null,
+   "support": null,
+   "support_url": null,
+   "test_note": null,
+   "unchanged": [],
    "changed": "2026-12-22"
   },
   {
@@ -6295,6 +6913,10 @@
    "reason": "Going forward, we'll publish new features and fixes only through Swift Package Manager and XCFrameworks, because CocoaPods trunk becomes read-only on December 2, 2026.",
    "reason_url": "https://github.com/stripe/stripe-ios/blob/master/MIGRATING-COCOAPODS.md",
    "looked": null,
+   "support": null,
+   "support_url": null,
+   "test_note": null,
+   "unchanged": [],
    "changed": "2026-12-22"
   },
   {
@@ -6355,6 +6977,10 @@
    "reason": "Removes CocoaPods support, since CocoaPods no longer accepts new versions.",
    "reason_url": "https://github.com/superwall/Superwall-iOS/releases/tag/4.20.0",
    "looked": null,
+   "support": null,
+   "support_url": null,
+   "test_note": null,
+   "unchanged": [],
    "changed": "2026-12-22"
   },
   {
@@ -6435,6 +7061,10 @@
    "reason": null,
    "reason_url": null,
    "looked": null,
+   "support": null,
+   "support_url": null,
+   "test_note": null,
+   "unchanged": [],
    "changed": "2026-12-22"
   },
   {
@@ -6490,6 +7120,10 @@
    "reason": null,
    "reason_url": null,
    "looked": null,
+   "support": null,
+   "support_url": null,
+   "test_note": null,
+   "unchanged": [],
    "changed": "2026-12-22"
   },
   {
@@ -6535,6 +7169,10 @@
    "reason": null,
    "reason_url": null,
    "looked": null,
+   "support": null,
+   "support_url": null,
+   "test_note": null,
+   "unchanged": [],
    "changed": "2026-12-22"
   },
   {
@@ -6590,6 +7228,10 @@
    "reason": null,
    "reason_url": null,
    "looked": null,
+   "support": null,
+   "support_url": null,
+   "test_note": null,
+   "unchanged": [],
    "changed": "2026-12-22"
   }
  ]

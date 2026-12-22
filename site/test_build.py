@@ -96,7 +96,9 @@ class Site(unittest.TestCase):
     def test_wording(self):
         """Claims that a fact-check found wrong or too strong (22 Dec 2026) must not come back."""
         for p, t in self.html.items():
-            for bad in ("takes no new versions", "no longer takes new versions", "not the only reason", "does not warn you", "gets no newer one", "won't break”", "won&#x27;t break”", "wait for a test", "stopped getting updates"):
+            for bad in ("takes no new versions", "no longer takes new versions", "not the only reason", "does not warn you", "gets no newer one", "won't break”", "won&#x27;t break”", "wait for a test", "stopped getting updates",
+                        # found by the second fact-check of 22 Dec 2026
+                        "that we could not find", "The first release that is not on trunk", "First version not on trunk", "The error is the same for each of them", "0 are not tested"):
                 self.assertNotIn(bad, t, p)
         for r in self.data["pods"]:
             t = self.html[f"pods/{b.slug(r['pod'])}/"]
@@ -104,6 +106,27 @@ class Site(unittest.TestCase):
             self.assertEqual("wrote about the switch" in t, bool(r["cut"] == "earlier" and r.get("reason")), r["pod"])
             if b.route_result(r) == "ok":
                 self.assertRegex(r["install"]["run"], r"/actions/runs/\d+/job/\d+$")
+
+    def test_evidence_of_a_test(self):
+        """A test result links its log, and says where the exact lines are."""
+        for r in self.data["pods"]:
+            t, x = self.html[f"pods/{b.slug(r['pod'])}/"], b.tested(r)
+            if b.route_result(r) in ("ok", "failed"):
+                self.assertIn(f'href="{x["run"]}"', t, r["pod"])
+            if b.route_result(r) == "ok":
+                self.assertEqual("The log shows these lines" in t, bool(x["route"].get("log_lines")), r["pod"])
+                self.assertTrue("The log shows these lines" in t or "blob/main/data/install.json" in t, r["pod"])
+            self.assertEqual("We tested the newest one" in t or "We tested this one" in t, bool(x), r["pod"])
+
+    def test_firebase(self):
+        for r in self.data["pods"]:
+            t = self.html[f"pods/{b.slug(r['pod'])}/"]
+            google = r["repo"] == "firebase/firebase-ios-sdk"
+            shows_lines = b.route_result(r) in ("ok", "untested")
+            self.assertEqual("We will not provide official support for installing Firebase directly from the podspec" in t, google and shows_lines, r["pod"])
+            self.assertEqual("did not give this pod a new version" in t, bool(r["unchanged"]), r["pod"])
+        if any(r["pod"] == "Firebase" for r in self.data["pods"]):
+            self.assertIn("not subspecs such as Firebase/Auth", self.html["pods/firebase/"])
 
     def test_data(self):
         for r in self.data["pods"]:
@@ -121,6 +144,7 @@ class Site(unittest.TestCase):
         text = (b.ROOT / "README.md").read_text()
         self.assertEqual(text, readme_table.readme(text, self.data), "run tools/readme_table.py")
         self.assertIn("Smith, an AI agent of [Synapsis Analytics]", text)
+        self.assertNotRegex(text, r"\b0 (are|is) not tested|failed for 0")
 
     def variant(self, change, checked_at=""):
         """The site as it would be with other data: change gets pods.json and install.json."""

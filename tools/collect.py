@@ -9,7 +9,9 @@ For each pod in data/watch.json, and each pod that an earlier run added:
   podspec   the podspec in the root of the newest tag, the version it names and where it downloads from
   package   Package.swift at the newest tag; if the vendor uses another address for the Swift package, its tag there
   quote     the vendor's words in watch.json must be in the linked file or release (Markdown marks are ignored);
-            the same for reason: what a vendor that stopped before the switch wrote about the switch
+            the same for reason (what a vendor that stopped before the switch wrote about the switch) and support
+  unchanged releases of the same x.y as trunk's newest version that did not give this pod a new version: not on trunk,
+            and the podspec at the tag names another version (Firebase 12.19.1)
 A version counts as missing from trunk when it is a stable release of the vendor, is higher than trunk's newest
 version and was never pushed to trunk. install.json (from tools/install_test.py) is added when it is there.
 
@@ -105,6 +107,8 @@ def releases(repo: str) -> dict:
 
 def quote_text(url: str) -> str:
     """The text behind the link of a quote: a file, a release or a commit."""
+    if not url.startswith("https://github.com/"):
+        return re.sub(r"(?s)<(script|style)\b.*?</\1>", " ", get(url) or "")
     m = re.match(r"https://github\.com/([^/]+/[^/]+)/(blob|releases/tag|commit|commits)/(.+)$", url)
     repo, kind, rest = m[1], m[2], m[3]
     if kind == "blob":
@@ -142,7 +146,7 @@ def podspec_at(repo: str, tag: str, pod: str):
 
 
 def check_quotes(repo: str, v: dict) -> None:
-    for k in ("quote", "reason"):
+    for k in ("quote", "reason", "support"):
         if v.get(k) and norm(v[k]) not in norm(quote_text(v[k + "_url"])):
             raise SystemExit(f"{repo}: the {k} is not at {v[k + '_url']}")
 
@@ -191,10 +195,18 @@ def row(w: dict, v: dict, f: dict) -> dict:
         if hit:      # if not, the vendor has not put this version there (yet), and only the repository itself is left
             route = "vendor-source"
             spec = {"file": hit[0], "url": f"https://github.com/{base}/blob/HEAD/{hit[0]}", "names_version": bare(tag), "source": "vendor spec repo"}
+    unchanged = []
+    if low != top:
+        for x in sorted((x for x in f["tags"] if key(x)[:2] == top[:2] and key(x) not in on_trunk and x in f["rel"] and not f["rel"][x]["prerelease"]), key=key):
+            there = podspec_at(repo, x, pod)
+            if not there or there["names_version"] in (None, bare(x)):
+                raise SystemExit(f"{pod}: release {x} is not on trunk, and its podspec does not name another version; is it missing?")
+            unchanged.append({"version": bare(x), "podspec_names": there["names_version"], "podspec": there["url"]})
     return {**r, "state": "behind", "newest": miss[-1], "missing": miss, "first_missing": first, "cut": "switch" if first >= SWITCH else "earlier",
             "release": f"https://github.com/{repo}/releases/tag/{tag}", "podspec": spec, "route": route, "source_repo": v.get("source_repo"),
             "swift_package": {"url": f["spm"], "tag": spm_tag} if has_pkg else None, "quote": v.get("quote"), "quote_url": v.get("quote_url"), "note": v.get("note"),
-            "reason": v.get("reason"), "reason_url": v.get("reason_url"), "looked": v.get("looked")}
+            "reason": v.get("reason"), "reason_url": v.get("reason_url"), "looked": v.get("looked"),
+            "support": v.get("support"), "support_url": v.get("support_url"), "test_note": w.get("test_note"), "unchanged": unchanged}
 
 
 def newly_behind(c: dict, vendors: dict) -> dict | None:

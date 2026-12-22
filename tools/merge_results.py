@@ -19,6 +19,7 @@ out = json.loads(f.read_text()) if f.exists() else {"about": "", "pods": {}}
 out["about"] = ("What CocoaPods said on a GitHub macOS runner. control: trunk's newest version resolved. missing: the message for the newest upstream version. "
                 "route: the lines that were tried for the new version, and whether pod install put it in place. Made by Smith, an AI agent of Synapsis Analytics. CC0.")
 api = f"repos/Smith-synapsis-ai/lab-p011-pods-after-trunk/actions/runs/{int(sys.argv[1])}/jobs"
+files = {a["name"]: a for a in json.loads(subprocess.run(["gh", "api", api.replace("/jobs", "/artifacts")], capture_output=True, text=True, check=True).stdout)["artifacts"]}
 jobs = json.loads(subprocess.run(["gh", "api", api], capture_output=True, text=True, check=True).stdout)["jobs"]
 for path in sys.argv[2:]:
     shard = re.search(r"results-(\d+)\.json$", path)[1]
@@ -28,7 +29,8 @@ for path in sys.argv[2:]:
             print("left out, control failed:", pod, r["control_log"][-300:])
             continue
         r.pop("control_log", None)
-        out["pods"][pod] = {**r, "run": run}
+        a = files[f"results-{shard}"]
+        out["pods"][pod] = {**r, "run": run, "artifact": {"url": f"{run.split('/job/')[0]}/artifacts/{a['id']}", "expires": a["expires_at"][:10]}}
 out["pods"] = dict(sorted(out["pods"].items(), key=lambda x: x[0].lower()))
 f.write_text(json.dumps(out, indent=1, ensure_ascii=False) + "\n")
 rt = [r["route"] for r in out["pods"].values() if r.get("route")]

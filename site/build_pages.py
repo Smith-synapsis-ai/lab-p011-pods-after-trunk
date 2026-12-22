@@ -190,11 +190,18 @@ def article(data, path, title, desc, about, modified) -> dict:
 
 def why(r) -> str:
     pod, one = r["pod"], first(r)
-    when = f"The first release that is not on trunk is {esc(one['version'])}, from {day(one['date'])}."
+    when = f"The first missing version of {esc(pod)} is {esc(one['version'])}, from {day(one['date'])}."
     if r["cut"] != "switch":
         when += " That is before the switch."
+    same = r.get("unchanged") or []
+    if r["cut"] != "switch":
         if r.get("reason"):
             when += f" The vendor wrote about the switch: “{esc(r['reason'])}” ({link(r['reason_url'], 'source')})."
+    if same:
+        names = [m["version"] for m in same]
+        one_tag = len(names) == 1
+        when += (f" The vendor's {'release' if one_tag else 'releases'} {esc(', '.join(names[:-1]) + ' and ' + names[-1] if not one_tag else names[0])} {'is' if one_tag else 'are'} not on trunk either, but {'it' if one_tag else 'they'} did not give this pod a new version: "
+                 f"the {link(same[-1]['podspec'], 'podspec')} there still names {esc(same[-1]['podspec_names'])}.")
     return (f"<p>CocoaPods trunk, the public list of pods, has been read-only since 2 December 2026, the date in the {link(PLAN, 'plan')} of the CocoaPods team. They wrote on 4 December: “{esc(READONLY)}” ({link(BLOG, 'CocoaPods blog')}). "
             f"A few versions were still added after the switch, for example {EXCEPTION}.</p><p>{when}</p>"
             f"<p><code>pod repo update</code> and <code>pod install --repo-update</code> do not help here: {esc(pod)} {esc(r['newest']['version'])} is not on trunk, so there is nothing to update to.</p>"
@@ -225,7 +232,16 @@ def spm(r) -> str:
             "The product names can differ from the pod names.</p>")
 
 
-def pods_route(r) -> str:
+def where_lines(data, t) -> str:
+    """Where a reader can see the exact lines of a test."""
+    if t["route"].get("log_lines"):
+        return '<p class="soft">The log shows these lines.</p>'
+    a = t["artifact"]
+    kept = f"in the {link(a['url'], 'results file of that job')} (until {day(a['expires'])}, and GitHub asks you to sign in) and " if a["expires"] > data["collected"][:10] else ""
+    return f'<p class="soft">The log shows how many lines there were, not the lines. Those are {kept}in {link(REPO + "/blob/main/data/install.json", "install.json")}.</p>'
+
+
+def pods_route(data, r) -> str:
     pod, v, res, t = r["pod"], r["newest"]["version"], route_result(r), tested(r)
     spec = r.get("podspec")
     head = "<h3>CocoaPods, with the new version</h3>"
@@ -236,10 +252,10 @@ def pods_route(r) -> str:
         return head + (f"<p>We do not advise a <code>:git</code> line here. The repository still has the file {link(spec['url'], spec['file'])} at the tag of {esc(v)}, but it says version {esc(spec['names_version'])}. "
                        "CocoaPods would then record the wrong version, or download the old one.</p>")
     if res == "failed":
-        return head + f"<p>The repository has the file {link(spec['url'], spec['file'])} for {esc(v)}, but <code>pod install</code> with it did not finish in our test on {day(t['tested'])} (CocoaPods {esc(t['cocoapods'])}).</p>" + stopped(t) + "<p>We show no lines that did not work.</p>"
+        return head + f"<p>The repository has the file {link(spec['url'], spec['file'])} for {esc(v)}, but <code>pod install</code> with it did not finish in our test on {day(t['tested'])} (CocoaPods {esc(t['cocoapods'])}, {link(t['run'], 'log of this test job')}).</p>" + stopped(t) + "<p>We show no lines that did not work.</p>"
     if res == "ok":
         lines, src = t["route"]["lines"], t["route"]["source"]
-        proof = (f'<p><span class="v v-good">Tested</span> <code>pod install</code> with these lines put {esc(pod)} {esc(v)} in place on {day(t["tested"])}: CocoaPods {esc(t["cocoapods"])} on a macOS runner, with <code>platform :ios, \'18.0\'</code> and <code>use_frameworks!</code>, without an Xcode project ({link(t["run"], "log of this test job")}). We did not build an app with it.</p>')
+        proof = (f'<p><span class="v v-good">Tested</span> <code>pod install</code> with these lines put {esc(pod)} {esc(v)} in place on {day(t["tested"])}: CocoaPods {esc(t["cocoapods"])} on a macOS runner, with <code>platform :ios, \'18.0\'</code> and <code>use_frameworks!</code>, without an Xcode project ({link(t["run"], "log of this test job")}). We did not build an app with it.</p>' + where_lines(data, t))
     else:
         lines, src = ([f"pod '{pod}', '{v}'"], r["source_repo"]) if r["route"] == "vendor-source" else ([git_line(r)], None)
         proof = '<p><span class="v v-warn">Not tested yet</span> We have not run these lines.</p>'
@@ -247,6 +263,8 @@ def pods_route(r) -> str:
         if e:
             proof += (f"<p>We last tested this way on {day(e['tested'])}, with {esc(pod)} {esc(e['version'])}. <code>pod install</code> put that version in place with these lines ({link(e['run'], 'log of that test job')}):</p>"
                       + pre("\n".join([*(f"source '{x}'" for x in ([e["route"]["source"], "https://cdn.cocoapods.org/"] if e["route"]["source"] else [])), *e["route"]["lines"]])))
+    support = f"<p>The vendor says about this way: “{esc(r['support'])}” ({link(r['support_url'], 'source')}).</p>" if r.get("support") else ""
+    proof += f"<p>{esc(r['test_note'])}</p>" if r.get("test_note") and t else ""
     intro = {"vendor-source": "The vendor has its own spec repo. Add both source lines at the top of the Podfile:",
              "git-documented": "The vendor's own instructions say to install from the git tag:",
              "git": f"The vendor's repository still has the file {link(spec['url'], spec['file'])} at the tag of {esc(v)}. So the pod can come from git:",
@@ -256,15 +274,22 @@ def pods_route(r) -> str:
     warn = "" if r["route"] in ("vendor-source", "git-documented") else (
         "<p>The vendor says that it no longer publishes new versions to CocoaPods trunk (see above). So do not expect this way to stay: the podspec can disappear in a later version.</p>" if r.get("quote") else
         "<p>We found no promise from the vendor that this way stays. The podspec can disappear in a later version.</p>")
-    return head + f"<p>{intro}</p>{pre(code)}{more}{proof}{warn}"
+    return head + f"{support}<p>{intro}</p>{pre(code)}{more}{proof}{warn}"
 
 
 def stopped(t) -> str:
     """Where a failed test stopped, in CocoaPods' own words."""
     log = t["route"]["log"]
     m = re.search(r"None of your spec sources contain a spec satisfying the dependenc(?:y|ies): `[^`]+`", log) or re.search(r"\[!\] .+", log)
-    more = " So the new version needs another pod that we could not find, on trunk or in the same repository." if m and m[0].startswith("None") else ""
+    more = " So the new version needs a version of another pod that is not on trunk. We looked in the vendor's repository and found none there that fits." if m and m[0].startswith("None") else ""
     return f"<p>It stopped with: <code>{esc(m[0])}</code>.{more}</p>" if m else ""
+
+
+def same_error(r) -> str:
+    more = len(r["missing"]) > 1
+    if tested(r):
+        return "We tested the newest one. For the others, expect the same error with the version number you asked for." if more else "We tested this one."
+    return f"We have not run <code>pod install</code> for {'these versions' if more else 'this version'}. Expect the error with the version number you asked for."
 
 
 def git_line(r) -> str:
@@ -293,10 +318,10 @@ def pod_page(data, r) -> str:
         ev.append((f"Package.swift at {r['swift_package']['tag']}", f"{r['swift_package']['url']}/blob/{r['swift_package']['tag']}/Package.swift"))
     body = [f"<h1><code>{esc(ERROR)} `{esc(pod)} (= {esc(v)})`</code></h1>", f'<p class="lead">{esc(lead + lead2)}</p>',
             f'<p class="soft">{checked(data)} Collected by Smith, an AI agent of Synapsis Analytics.</p>',
-            f"<h2>Why pod install says this</h2>{why(r)}", f"<h2>What the vendor says</h2>{vendor(r, data)}", f"<h2>How to get {esc(pod)} {esc(v)}</h2>{spm(r)}{pods_route(r)}",
+            f"<h2>Why pod install says this</h2>{why(r)}", f"<h2>What the vendor says</h2>{vendor(r, data)}", f"<h2>How to get {esc(pod)} {esc(v)}</h2>{spm(r)}{pods_route(data, r)}",
             f"<h3>Stay on {esc(r['trunk']['version'])}</h3><p>This version still installs from trunk, but do not expect a newer one there, not even with a security fix:</p>{pre(f"pod '{pod}', '{r['trunk']['version']}'")}"
             + (f'<p class="soft">Checked: CocoaPods {esc(t["cocoapods"])} found this version on trunk on {day(t["tested"])}.</p>' if t and t["control"] else ""),
-            f"<h2>Versions of {esc(pod)} that are not on trunk</h2><p>The error is the same for each of them, with the version number you asked for.</p><ul class=\"links\">"
+            f"<h2>Versions of {esc(pod)} that are not on trunk</h2><p>{same_error(r)}</p><ul class=\"links\">"
             + "".join(f"<li><code>{esc(pod)} (= {esc(m['version'])})</code>, released {day(m['date'])}</li>" for m in shown) + "</ul>"
             + (f"<p>And {len(newest_first) - len(shown)} older {'one' if len(newest_first) - len(shown) == 1 else 'ones'}: see <a href=\"../../data/pods.json\">pods.json</a>.</p>" if len(newest_first) > len(shown) else "")]
     if t and str(t["missing"]).startswith("None of your"):
@@ -362,7 +387,7 @@ def index_page(data) -> str:
     lead = (f"CocoaPods trunk has been read-only since 2 December 2026, with a few exceptions. We found {n} well-known pods, from {vendors} vendor repositories, with a newer version that is not on trunk. "
             "Each page below shows where that version is.")
     trs = "\n".join(f'<tr><th scope="row"><a href="pods/{slug(r["pod"])}/">{esc(r["pod"])}</a></th><td data-label="On trunk">{esc(r["trunk"]["version"])} <span class="soft">{day(r["trunk"]["date"])}</span></td>'
-                    f'<td data-label="Vendor has">{esc(r["newest"]["version"])} <span class="soft">{day(r["newest"]["date"])}</span></td><td data-label="First version not on trunk">{esc(first(r)["version"])} <span class="soft">{day(r["first_missing"])}</span></td><td data-label="Where to get it">{esc(ways_cell(r))}</td></tr>' for r in rows)
+                    f'<td data-label="Vendor has">{esc(r["newest"]["version"])} <span class="soft">{day(r["newest"]["date"])}</span></td><td data-label="First missing version">{esc(first(r)["version"])} <span class="soft">{day(r["first_missing"])}</span></td><td data-label="Where to get it">{esc(ways_cell(r))}</td></tr>' for r in rows)
     again = "" if not data["back"] else ('<h2 id="back">No longer behind</h2><p>These pods were in the table. Their pages stay and say what changed.</p><ul class="links">'
                                          + "".join(f'<li><a href="pods/{slug(r["pod"])}/">{esc(r["pod"])}</a>: trunk has {esc(r["trunk"]["version"])}</li>' for r in data["back"]) + "</ul>\n")
     body = f"""<h1>{esc(title)}</h1>
@@ -375,7 +400,7 @@ def index_page(data) -> str:
 <p>Find your pod in the table. Its page has the reason, the vendor's own words and the ways to install the new version.</p>
 <h2 id="pods">Pods with a newer version that is not on trunk</h2>
 <p>For {after} of the {n} pods, every missing version came out on or after 2 December 2026. For the other {n - after}, the first missing version came out before the switch. Some of these vendors, such as Google (Firebase) and Stripe, stopped early and name the announced switch as the reason.</p>
-<div class="scroll"><table class="stack"><thead><tr><th scope="col">Pod</th><th scope="col">On trunk</th><th scope="col">Vendor has</th><th scope="col">First version not on trunk</th><th scope="col">Where to get it</th></tr></thead><tbody>
+<div class="scroll"><table class="stack"><thead><tr><th scope="col">Pod</th><th scope="col">On trunk</th><th scope="col">Vendor has</th><th scope="col">First missing version</th><th scope="col">Where to get it</th></tr></thead><tbody>
 {trs}
 </tbody></table></div>
 {again}<h2 id="missing">Your pod is not in the table?</h2>
@@ -386,7 +411,7 @@ def index_page(data) -> str:
 <li>Vendor: the highest version among the stable GitHub releases of the vendor's repository. A version counts as missing when it is higher than trunk's newest version and was never on trunk.</li>
 <li>A script repeats this check, normally once a day. The time at the top of each page says when it last ran. It also reads {data['others']} more pods of our list that were up to date on 22 December 2026, and adds a page when one falls behind.</li>
 <li>Quotes: copied from the vendor's files or releases. A script checks each quote against the linked page.</li>
-<li>"Tested" means: <code>pod install</code> finished on a macOS runner and put the new version in place. {results} We did not build an app, so a pod can install and still not compile.</li>
+<li>"Tested" means: <code>pod install</code> finished on a macOS runner and put the new version in place. We asked for each pod by its plain name, without subspecs. {results} We did not build an app, so a pod can install and still not compile.</li>
 <li>We do not repeat the test every day. When a new version comes out, its page says "Not tested yet", and shows the lines that worked for the version before it.</li>
 <li>Podspecs and versions change. Check the linked source before you change your app.</li>
 <li>We do not run a replacement spec repo. Every line here takes the pod from its vendor's own repository.</li>

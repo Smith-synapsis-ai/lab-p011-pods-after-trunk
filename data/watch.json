@@ -1,5 +1,5 @@
 {
- "about": "Pods this project follows, with the vendor repository of each, and what each vendor says about CocoaPods (hand-written, every quote is checked by tools/collect.py). looked: the day we searched the README, the changelog and the last releases of a vendor and found no statement. CC0. dependencies: pods that others need and trunk no longer gets, with the repository of their vendor (tools/install_test.py takes a line from there).",
+ "about": "Pods this project follows, with the vendor repository of each, and what each vendor says about CocoaPods (hand-written, every quote is checked by tools/collect.py). support: what the vendor says about installing from its podspec. test_note: what our test of that pod did not cover. looked: the day we searched the README, the changelog and the last releases of a vendor and found no statement. CC0. dependencies: pods that others need and trunk no longer gets, with the repository of their vendor (tools/install_test.py takes a line from there).",
  "dependencies": {
   "AppCheckCore": "google/app-check",
   "GoogleAdsOnDeviceConversion": "googleads/google-ads-on-device-conversion-ios-sdk"
@@ -87,7 +87,9 @@
    "note": "Google's guide for leaving CocoaPods: https://firebase.google.com/docs/ios/cocoapods-deprecation",
    "count_from": "13.0.0",
    "reason": "To accommodate the read-only announcement from CocoaPods, Firebase will stop publishing new versions to CocoaPods in October 2026.",
-   "reason_url": "https://github.com/firebase/firebase-ios-sdk/blob/13.3.0/README.md"
+   "reason_url": "https://github.com/firebase/firebase-ios-sdk/blob/13.3.0/README.md",
+   "support": "We will not provide official support for installing Firebase directly from the podspec after CocoaPods support is discontinued in October 2026.",
+   "support_url": "https://firebase.google.com/docs/ios/cocoapods-deprecation"
   },
   "flarelane/FlareLane-iOS-SDK": {
    "quote": "CocoaPods trunk stopped accepting new versions on 2026-12-02, so FlareLane 1.12.1 and later are published here.",
@@ -382,7 +384,8 @@
   },
   {
    "pod": "Firebase",
-   "repo": "firebase/firebase-ios-sdk"
+   "repo": "firebase/firebase-ios-sdk",
+   "test_note": "The test covered plain pod 'Firebase' only, not subspecs such as Firebase/Auth or Firebase/Firestore. Those need more lines: see the page of the pod, for example FirebaseAuth."
   },
   {
    "pod": "FirebaseABTesting",
