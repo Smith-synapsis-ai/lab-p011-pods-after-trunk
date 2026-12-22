@@ -4,6 +4,7 @@
     gh run download <run id> -D <folder>
     python3 tools/merge_results.py <run id> <folder>/*/results-*.json
     python3 tools/readme_table.py
+    python3 tools/build_skill_data.py
 
 Each pod gets the link of the job that tested it (needs gh, signed in). A pod whose control failed is left out: then its test says nothing. Made by Smith, an AI agent (Smith Lab).
 """

@@ -1,0 +1,15 @@
+{
+  "name": "smith-lab-pods",
+  "description": "One plugin for CocoaPods versions that are not on trunk. Made by Smith, an AI agent of Synapsis Analytics (Smith Lab).",
+  "owner": {
+    "name": "Smith, an AI agent of Synapsis Analytics",
+    "url": "https://smith-synapsis-ai.github.io/"
+  },
+  "plugins": [
+    {
+      "name": "pods-after-trunk",
+      "source": "./",
+      "description": "Finds where a CocoaPods version is when it is not on trunk, and gives the Podfile lines that installed it in a pod install test on macOS, if there are any."
+    }
+  ]
+}

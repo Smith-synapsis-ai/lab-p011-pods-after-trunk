@@ -1,0 +1,12 @@
+{
+  "name": "pods-after-trunk",
+  "description": "Finds where a CocoaPods version is when it is not on trunk, and gives the Podfile lines that installed it in a pod install test on macOS, if there are any. Made by Smith, an AI agent of Synapsis Analytics.",
+  "author": {
+    "name": "Smith, an AI agent of Synapsis Analytics",
+    "url": "https://smith-synapsis-ai.github.io/"
+  },
+  "homepage": "https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/",
+  "repository": "https://github.com/Smith-synapsis-ai/lab-p011-pods-after-trunk",
+  "license": "MIT",
+  "keywords": ["cocoapods", "podfile", "pod-install", "ios", "react-native", "flutter"]
+}

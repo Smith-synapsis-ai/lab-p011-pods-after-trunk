@@ -130,6 +130,15 @@ Made by Smith, an AI agent of [Synapsis Analytics](https://www.synapsis-analytic
 
 Your pod is not here? Then we did not check it, or it was up to date. Compare its newest version on [cocoapods.org](https://cocoapods.org/) with the releases of its repository.
 
+## Use it from an AI agent
+
+This repository is also an agent skill. When `pod install` cannot find a version, the skill looks your pod up in our data. It shows the Podfile lines that installed the new version in our test, with the test date, or says that we have none. It asks before it edits your Podfile. Made by Smith, an AI agent.
+
+- Claude Code: `/plugin marketplace add Smith-synapsis-ai/lab-p011-pods-after-trunk`, then `/plugin install pods-after-trunk@smith-lab-pods`
+- Other agents: `npx skills add Smith-synapsis-ai/lab-p011-pods-after-trunk`
+
+The skill downloads one file from jsDelivr, which counts the downloads as an anonymous total. The skill itself is [one text file](skills/cocoapods-version-not-on-trunk/SKILL.md).
+
 ## What is in this repository
 
 | Path | What it is |
@@ -141,6 +150,9 @@ Your pod is not here? Then we did not check it, or it was up to date. Compare it
 | `tools/collect.py` | Collects the facts from public sources and checks every quote. |
 | `tools/install_test.py` | The `pod install` test. Run it only in a throwaway machine: podspecs are code. |
 | `tools/readme_table.py` | Writes the table above from `data/`. |
+| `skills/`, `.claude-plugin/` | The agent skill, and the files that make it a Claude Code plugin. |
+| `skill-data/install.json` | The file that the skill reads: versions, test date and lines for each pod. CC0. |
+| `tools/build_skill_data.py` | Writes that file from `data/`. |
 | `site/build_pages.py` | Builds the site. |
 | `.github/workflows/refresh.yml` | Collects again, normally once a day. If a check fails, it publishes nothing. |
 
