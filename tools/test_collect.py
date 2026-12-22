@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
 """Checks of tools/collect.py without network. Run: python3 tools/test_collect.py. Made by Smith, an AI agent (Smith Lab)."""
+import contextlib
+import io
 import sys
 import unittest
 from pathlib import Path
@@ -72,7 +74,8 @@ class Collect(unittest.TestCase):
             return {"pod": pod, "trunk": {"version": "1.0.0"}, "newest": {"version": newest}}
         before = [{**row(p), "changed": "2026-12-22"} for p in "ABC"]
         self.assertEqual(c.merge_early({p: row(p) for p in "ABC"}, before, "2026-12-23"), (before, []))
-        rows, news = c.merge_early({"A": RuntimeError("no answer"), "B": row("B", "1.3.0"), "C": None}, before, "2026-12-23")
+        with contextlib.redirect_stdout(io.StringIO()):      # GitHub would show the warning of this test as a real one
+            rows, news = c.merge_early({"A": RuntimeError("no answer"), "B": row("B", "1.3.0"), "C": None}, before, "2026-12-23")
         self.assertEqual((rows, len(news)), ([before[0], {**row("B", "1.3.0"), "changed": "2026-12-23"}], 2))
         with self.assertRaises(SystemExit):
             c.merge_early({"A": RuntimeError(), "B": RuntimeError(), "C": row("C")}, before, "2026-12-23")
