@@ -91,6 +91,18 @@ class Site(unittest.TestCase):
             if b.route_result(r) in ("none", "failed"):
                 self.assertNotIn(":git =&gt; ", t.split("<h2>Evidence")[0].split("CocoaPods, with the new version")[1], r["pod"])
 
+    def test_wording(self):
+        """Claims that a fact-check found wrong or too strong (22 Dec 2026) must not come back."""
+        for p, t in self.html.items():
+            for bad in ("takes no new versions", "no longer takes new versions", "not the only reason", "does not warn you", "gets no newer one", "won't break”", "won&#x27;t break”", "wait for a test", "stopped getting updates"):
+                self.assertNotIn(bad, t, p)
+        for r in self.data["pods"]:
+            t = self.html[f"pods/{b.slug(r['pod'])}/"]
+            self.assertEqual("but we have not tested that yet" in t, b.route_result(r) == "untested", r["pod"])
+            self.assertEqual("wrote about the switch" in t, bool(r["cut"] == "earlier" and r.get("reason")), r["pod"])
+            if b.route_result(r) == "ok":
+                self.assertRegex(r["install"]["run"], r"/actions/runs/\d+/job/\d+$")
+
     def test_data(self):
         for r in self.data["pods"]:
             self.assertRegex(r["release"], r"^https://github\.com/")

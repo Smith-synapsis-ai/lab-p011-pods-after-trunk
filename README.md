@@ -1,6 +1,6 @@
 # Pods after trunk
 
-CocoaPods trunk is read-only since 2 December 2026. New versions of a pod no longer arrive there. If you ask for one, `pod install` says:
+CocoaPods trunk has been read-only since 2 December 2026. The CocoaPods team [allowed a few exceptions](https://blog.cocoapods.org/Future-of-Xcodeproj/), but many vendors now release new versions that are not on trunk. If you ask for one of those, `pod install` says:
 
 ```
 None of your spec sources contain a spec satisfying the dependency: `Stripe (= 27.2.0)`.

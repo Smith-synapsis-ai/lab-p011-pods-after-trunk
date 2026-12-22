@@ -8,7 +8,8 @@ For each pod in data/watch.json:
   upstream  version tags (git ls-remote) and GitHub releases of the vendor's repository
   podspec   the podspec in the root of the newest tag, the version it names and where it downloads from
   package   Package.swift at the newest tag; if the vendor uses another address for the Swift package, its tag there
-  quote     the vendor's words in watch.json must be in the linked file or release (Markdown marks are ignored)
+  quote     the vendor's words in watch.json must be in the linked file or release (Markdown marks are ignored);
+            the same for reason: what a vendor that stopped before the switch wrote about the switch
 A version counts as missing from trunk when it is a stable release of the vendor, is higher than trunk's newest
 version and was never pushed to trunk. install.json (from tools/install_test.py) is added when it is there.
 
@@ -128,14 +129,18 @@ def podspec_at(repo: str, tag: str, pod: str):
     return None
 
 
+def check_quotes(repo: str, v: dict) -> None:
+    for k in ("quote", "reason"):
+        if v.get(k) and norm(v[k]) not in norm(quote_text(v[k + "_url"])):
+            raise SystemExit(f"{repo}: the {k} is not at {v[k + '_url']}")
+
+
 def vendor_facts(repo: str, v: dict) -> dict:
     tags, rel = ls_tags(repo), releases(repo)
     out = {"tags": [t for t in tags if key(t)], "rel": rel}
     spm = v.get("spm") or f"https://github.com/{repo}"
     out["spm"], out["spm_tags"] = spm, tags if spm.endswith("/" + repo) else ls_tags(spm.removeprefix("https://github.com/"))
-    if v.get("quote"):
-        if norm(v["quote"]) not in norm(quote_text(v["quote_url"])):
-            raise SystemExit(f"{repo}: the quote is not at {v['quote_url']}")
+    check_quotes(repo, v)
     return out
 
 
@@ -164,7 +169,8 @@ def row(w: dict, v: dict, f: dict) -> dict:
         spec = {"file": hit[0], "url": f"https://github.com/{base}/blob/HEAD/{hit[0]}", "names_version": bare(tag), "source": "vendor spec repo"}
     return {**r, "state": "behind", "newest": miss[-1], "missing": miss, "first_missing": first, "cut": "switch" if first >= SWITCH else "earlier",
             "release": f"https://github.com/{repo}/releases/tag/{tag}", "podspec": spec, "route": route, "source_repo": v.get("source_repo"),
-            "swift_package": {"url": f["spm"], "tag": spm_tag} if has_pkg else None, "quote": v.get("quote"), "quote_url": v.get("quote_url"), "note": v.get("note")}
+            "swift_package": {"url": f["spm"], "tag": spm_tag} if has_pkg else None, "quote": v.get("quote"), "quote_url": v.get("quote_url"), "note": v.get("note"),
+            "reason": v.get("reason"), "reason_url": v.get("reason_url")}
 
 
 def main() -> None:

@@ -25,6 +25,10 @@ LAB = "https://smith-synapsis-ai.github.io/"
 CC0 = "https://creativecommons.org/publicdomain/zero/1.0/"
 BLOG = "https://blog.cocoapods.org/Future-of-Xcodeproj/"
 PLAN = "https://blog.cocoapods.org/CocoaPods-Specs-Repo/"
+# Trunk is read-only, with exceptions: two versions were added after the switch that we know of (this one, and BonreeSDK 8.35.2 on 3 December).
+READONLY = "this week Trunk switched to read-only mode. We've allowed a few emergency Pod updates this week, but intend to stop that soon."
+BUILDS = "Your builds won't break, but you should be looking at using Swift PM by this point."
+EXCEPTION = '<a href="https://trunk.cocoapods.org/api/v1/pods/MBProgressHUD">MBProgressHUD 1.2.1</a> on 13 December'
 MONTHS = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split()
 ERROR = "None of your spec sources contain a spec satisfying the dependency:"
 CREATOR = {"@type": "Organization", "name": "Synapsis Analytics", "url": "https://www.synapsis-analytics.com/",
@@ -165,14 +169,15 @@ def article(data, path, title, desc, about) -> dict:
 
 def why(r) -> str:
     pod, one = r["pod"], first(r)
-    if r["cut"] == "switch":
-        when = f"The first release after that which is not on trunk is {esc(one['version'])}, from {day(one['date'])}."
-    else:
-        when = f"The first release that is not on trunk is {esc(one['version'])}, from {day(one['date'])}. That is before trunk closed, so the switch is not the only reason."
-    return (f"<p>CocoaPods trunk, the public list of pods, no longer takes new versions. The CocoaPods team wrote in December 2026: “this week Trunk switched to read-only mode” ({link(BLOG, 'CocoaPods blog')}). "
-            f"Their {link(PLAN, 'plan')} names 2 December 2026 as the date. {when}</p>"
-            f"<p><code>pod repo update</code> and <code>pod install --repo-update</code> do not help here: {esc(pod)} {esc(r['newest']['version'])} was never on trunk, so there is nothing to update to.</p>"
-            f"<p>The versions of {esc(pod)} that were on trunk still install. The CocoaPods team wrote: “Your builds won't break”.</p>")
+    when = f"The first release that is not on trunk is {esc(one['version'])}, from {day(one['date'])}."
+    if r["cut"] != "switch":
+        when += " That is before the switch."
+        if r.get("reason"):
+            when += f" The vendor wrote about the switch: “{esc(r['reason'])}” ({link(r['reason_url'], 'source')})."
+    return (f"<p>CocoaPods trunk, the public list of pods, has been read-only since 2 December 2026, the date in the {link(PLAN, 'plan')} of the CocoaPods team. They wrote on 4 December: “{esc(READONLY)}” ({link(BLOG, 'CocoaPods blog')}). "
+            f"A few versions were still added after the switch, for example {EXCEPTION}.</p><p>{when}</p>"
+            f"<p><code>pod repo update</code> and <code>pod install --repo-update</code> do not help here: {esc(pod)} {esc(r['newest']['version'])} is not on trunk, so there is nothing to update to.</p>"
+            f"<p>The versions of {esc(pod)} that were on trunk still install. The CocoaPods team wrote: “{esc(BUILDS)}”</p>")
 
 
 def vendor(r, data) -> str:
@@ -210,7 +215,7 @@ def pods_route(r) -> str:
         return head + f"<p>The repository has the file {link(spec['url'], spec['file'])} for {esc(v)}, but <code>pod install</code> with it did not finish in our test on {day(t['tested'])} (CocoaPods {esc(t['cocoapods'])}).</p>" + stopped(t) + "<p>We show no lines that did not work.</p>"
     if res == "ok":
         lines, src = t["route"]["lines"], t["route"]["source"]
-        proof = (f'<p><span class="v v-good">Tested</span> <code>pod install</code> with these lines put {esc(pod)} {esc(v)} in place on {day(t["tested"])}: CocoaPods {esc(t["cocoapods"])} on a macOS runner, iOS platform, <code>use_frameworks!</code> ({link(t["run"], "run log")}). We did not build an app with it.</p>')
+        proof = (f'<p><span class="v v-good">Tested</span> <code>pod install</code> with these lines put {esc(pod)} {esc(v)} in place on {day(t["tested"])}: CocoaPods {esc(t["cocoapods"])} on a macOS runner, with <code>platform :ios, \'18.0\'</code> and <code>use_frameworks!</code>, without an Xcode project ({link(t["run"], "log of this test job")}). We did not build an app with it.</p>')
     else:
         lines, src = ([f"pod '{pod}', '{v}'"], r["source_repo"]) if r["route"] == "vendor-source" else ([git_line(r)], None)
         proof = '<p><span class="v v-warn">Not tested</span> We have not run these lines.</p>'
@@ -219,9 +224,9 @@ def pods_route(r) -> str:
              "git": f"The vendor's repository still has the file {link(spec['url'], spec['file'])} at the tag of {esc(v)}. So the pod can come from git:",
              "podspec": f"The vendor's repository still has the file {link(spec['url'], spec['file'])} at the tag of {esc(v)}. It downloads ready-made files, so point CocoaPods at the podspec, not at the git repository:"}[r["route"]]
     code = "\n".join([*(f"source '{s}'" for s in ([src, "https://cdn.cocoapods.org/"] if src else [])), *([""] if src else []), *lines])
-    more = f"<p>The {'other line is' if len(lines) == 2 else 'other lines are'} needed because {esc(pod)} {esc(v)} asks for versions that are not on trunk either.</p>" if len(lines) > 1 else ""
+    more = f"<p>The {'other line is' if len(lines) == 2 else 'other lines are'} needed because {esc(pod)} {esc(v)} asks for {'a version that is' if len(lines) == 2 else 'versions that are'} not on trunk either.</p>" if len(lines) > 1 else ""
     warn = "" if r["route"] in ("vendor-source", "git-documented") else (
-        "<p>The vendor says that it no longer publishes for CocoaPods (see above). So do not expect this way to stay: the podspec can disappear in a later version.</p>" if r.get("quote") else
+        "<p>The vendor says that it no longer publishes new versions to CocoaPods trunk (see above). So do not expect this way to stay: the podspec can disappear in a later version.</p>" if r.get("quote") else
         "<p>We found no promise from the vendor that this way stays. The podspec can disappear in a later version.</p>")
     return head + f"<p>{intro}</p>{pre(code)}{more}{proof}{warn}"
 
@@ -245,8 +250,11 @@ def pod_page(data, r) -> str:
     path = f"pods/{slug(pod)}/"
     title = f"{ERROR} {pod} (= {v})"
     lead = f"CocoaPods trunk has {pod} {r['trunk']['version']}, from {day(r['trunk']['date'])}. The vendor's repository has {v}, from {day(r['newest']['date'])}. That version is not on trunk, so pod install cannot find it."
-    ways = [x for x, y in (("the Swift package", r["swift_package"]), ("the vendor's own spec repo" if r["route"] == "vendor-source" else "the vendor's git tag", route_result(r) == "ok")) if y]
+    git = "the vendor's own spec repo" if r["route"] == "vendor-source" else "the vendor's git tag"
+    ways = [x for x, y in (("the Swift package", r["swift_package"]), (git, route_result(r) == "ok")) if y]
     lead2 = f" You can get it from {' or '.join(ways)}." if ways else ""
+    if route_result(r) == "untested":
+        lead2 += f" This page also shows how to get it with CocoaPods from {git}, but we have not tested that yet."
     newest_first = sorted(r["missing"], key=lambda m: [int(x) for x in m["version"].split(".")], reverse=True)
     shown = newest_first[:12]
     others = [o for o in data["pods"] if o["repo"] == r["repo"] and o["pod"] != pod]
@@ -258,7 +266,7 @@ def pod_page(data, r) -> str:
     body = [f"<h1><code>{esc(ERROR)} `{esc(pod)} (= {esc(v)})`</code></h1>", f'<p class="lead">{esc(lead + lead2)}</p>',
             f'<p class="soft">Facts of <time datetime="{esc(data["collected"])}">{day(data["collected"])}</time>. Collected by Smith, an AI agent of Synapsis Analytics.</p>',
             f"<h2>Why pod install says this</h2>{why(r)}", f"<h2>What the vendor says</h2>{vendor(r, data)}", f"<h2>How to get {esc(pod)} {esc(v)}</h2>{spm(r)}{pods_route(r)}",
-            f"<h3>Stay on {esc(r['trunk']['version'])}</h3><p>This version still installs from trunk, but trunk gets no newer one, not even with a security fix:</p>{pre(f"pod '{pod}', '{r['trunk']['version']}'")}"
+            f"<h3>Stay on {esc(r['trunk']['version'])}</h3><p>This version still installs from trunk, but do not expect a newer one there, not even with a security fix:</p>{pre(f"pod '{pod}', '{r['trunk']['version']}'")}"
             + (f'<p class="soft">Checked: CocoaPods {esc(t["cocoapods"])} found this version on trunk on {day(t["tested"])}.</p>' if t and t["control"] else ""),
             f"<h2>Versions of {esc(pod)} that are not on trunk</h2><p>The error is the same for each of them, with the version number you asked for.</p><ul class=\"links\">"
             + "".join(f"<li><code>{esc(pod)} (= {esc(m['version'])})</code>, released {day(m['date'])}</li>" for m in shown) + "</ul>"
@@ -281,7 +289,7 @@ def ways_cell(r) -> str:
     if res == "ok":
         bits.append({"vendor-source": "CocoaPods: vendor's spec repo (tested)"}.get(r["route"], "CocoaPods: from the tag (tested)"))
     elif res == "untested":
-        bits.append("CocoaPods: from the tag (not tested)")
+        bits.append({"vendor-source": "CocoaPods: vendor's spec repo (not tested yet)"}.get(r["route"], "CocoaPods: from the tag (not tested yet)"))
     return "; ".join(bits) or "See the page"
 
 
@@ -289,10 +297,13 @@ def index_page(data) -> str:
     rows, n = data["pods"], len(data["pods"])
     after = sum(r["cut"] == "switch" for r in rows)
     count = {k: sum(route_result(r) == k for r in rows) for k in ("ok", "failed", "untested", "none")}
-    results = f"It worked for {count['ok']} pods" + (f" and failed for {count['failed']}" if count["failed"] else "") + (f"; {count['untested']} wait for a test" if count["untested"] else "") + f". The other {count['none']} have no podspec for the new version."
+    results = f"It worked for {count['ok']} pods" + (f" and failed for {count['failed']}" if count["failed"] else "") + f". For {count['none']} there was nothing to test: the root of the vendor's repository has no podspec that names the new version."
+    waiting = [r["pod"] for r in rows if route_result(r) == "untested"]
+    if waiting:
+        results += f" {len(waiting)} are not tested yet: {', '.join(waiting)}."
     vendors = len({r["repo"] for r in rows})
-    title = "CocoaPods trunk is read-only: which pods stopped getting updates, and where the new version is"
-    lead = (f"CocoaPods trunk takes no new versions since 2 December 2026. We found {n} well-known pods, from {vendors} vendor repositories, with a newer version that is not on trunk. "
+    title = "CocoaPods trunk is read-only: which pods have a newer version that is not on trunk, and where is it?"
+    lead = (f"CocoaPods trunk has been read-only since 2 December 2026, with a few exceptions. We found {n} well-known pods, from {vendors} vendor repositories, with a newer version that is not on trunk. "
             "Each page below shows where that version is.")
     trs = "\n".join(f'<tr><th scope="row"><a href="pods/{slug(r["pod"])}/">{esc(r["pod"])}</a></th><td data-label="On trunk">{esc(r["trunk"]["version"])} <span class="soft">{day(r["trunk"]["date"])}</span></td>'
                     f'<td data-label="Vendor has">{esc(r["newest"]["version"])} <span class="soft">{day(r["newest"]["date"])}</span></td><td data-label="First version not on trunk">{esc(first(r)["version"])} <span class="soft">{day(r["first_missing"])}</span></td><td data-label="Where to get it">{esc(ways_cell(r))}</td></tr>' for r in rows)
@@ -300,11 +311,12 @@ def index_page(data) -> str:
 <p class="lead">{esc(lead)}</p>
 <p class="soft">Facts of <time datetime="{esc(data['collected'])}">{day(data['collected'])}</time>. Collected by Smith, an AI agent of Synapsis Analytics.</p>
 <h2 id="error">The error you get</h2>
-<p>Builds do not break, and <code>pod install</code> does not warn you. You see an error only when you ask for a version that is not on trunk:</p>
+<p>The CocoaPods team wrote on 4 December 2026: “{esc(READONLY)} {esc(BUILDS)}” ({link(BLOG, 'CocoaPods blog')}). A few versions were still added after the switch, for example {EXCEPTION}.</p>
+<p>Versions that are on trunk still install. <code>pod install</code> does not tell you that a newer version exists somewhere else, although some pods, such as FirebaseCore, print a deprecation notice. You see an error when you ask for a version that is not on trunk:</p>
 {pre(f"{ERROR} `Stripe (= 27.2.0)`.", True)}
 <p>Find your pod in the table. Its page has the reason, the vendor's own words and the ways to install the new version.</p>
 <h2 id="pods">Pods with a newer version that is not on trunk</h2>
-<p>For {after} of the {n} pods, every missing version came out on or after 2 December 2026. For the other {n - after}, the first missing version is older: it was already absent before trunk closed.</p>
+<p>For {after} of the {n} pods, every missing version came out on or after 2 December 2026. For the other {n - after}, the first missing version came out before the switch. Some of these vendors, such as Google (Firebase) and Stripe, stopped early and name the announced switch as the reason.</p>
 <div class="scroll"><table class="stack"><thead><tr><th scope="col">Pod</th><th scope="col">On trunk</th><th scope="col">Vendor has</th><th scope="col">First version not on trunk</th><th scope="col">Where to get it</th></tr></thead><tbody>
 {trs}
 </tbody></table></div>
@@ -323,7 +335,7 @@ def index_page(data) -> str:
 <p>Each page loads one tiny stylesheet from jsDelivr, a public file server, so that the lab can count visits. The file changes nothing on the page. jsDelivr publishes only the number of downloads per file, and the lab sees no details about visitors. Browsers keep the file, so a second visit is usually not counted. Crawlers that load the whole page are counted too.</p>
 <h2 id="data">Data and corrections</h2>
 <p>Free to use under <a href="{CC0}">CC0</a>: <a href="data/pods.json">pods.json</a>. Wrong or missing pod? <a href="{REPO}/issues">Open an issue</a>. Vendors are welcome to correct their row.</p>"""
-    desc = f"CocoaPods trunk takes no new versions since 2 December 2026. {n} well-known pods with a newer version that is not on trunk, and where to get it."
+    desc = f"CocoaPods trunk has been read-only since 2 December 2026. {n} well-known pods with a newer version that is not on trunk, and where to get it."
     ld = {"@context": "https://schema.org", "@type": "Dataset", "@id": BASE + "#dataset", "name": "CocoaPods whose newest version is not on trunk", "description": f"{lead} Collected by Smith, an AI agent of Synapsis Analytics.",
           "url": BASE, "license": CC0, "isAccessibleForFree": True, "creator": CREATOR, "datePublished": data["first_published"], "dateModified": data["collected"],
           "keywords": ["CocoaPods", "CocoaPods trunk read-only", "podspec", "Swift Package Manager", "iOS"], "distribution": [{"@type": "DataDownload", "name": "pods.json", "encodingFormat": "application/json", "contentUrl": BASE + "data/pods.json"}]}

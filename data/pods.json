@@ -41,7 +41,9 @@
    },
    "quote": "CocoaPods trunk is read-only since 2nd December 2026, so this version is not published there. Use Swift Package Manager (recommended) or Carthage.",
    "quote_url": "https://github.com/adjust/ios_sdk/releases/tag/v5.9.0",
-   "note": null
+   "note": null,
+   "reason": null,
+   "reason_url": null
   },
   {
    "pod": "Adyen",
@@ -77,7 +79,9 @@
    },
    "quote": "CocoaPods is no longer supported. 5.27.0 is the last version available on CocoaPods.",
    "quote_url": "https://github.com/Adyen/adyen-ios/blob/5.28.0/README.md",
-   "note": null
+   "note": null,
+   "reason": null,
+   "reason_url": null
   },
   {
    "pod": "AgoraRtcEngine_iOS",
@@ -113,7 +117,9 @@
    },
    "quote": null,
    "quote_url": null,
-   "note": null
+   "note": null,
+   "reason": null,
+   "reason_url": null
   },
   {
    "pod": "Airship",
@@ -174,7 +180,9 @@
    },
    "quote": "CocoaPods is no longer supported as of SDK 21.0.",
    "quote_url": "https://github.com/urbanairship/ios-library/blob/21.3.0/README.md",
-   "note": null
+   "note": null,
+   "reason": "Removed CocoaPods support, ahead of Trunk's specs repo going read-only in December.",
+   "reason_url": "https://github.com/urbanairship/ios-library/releases/tag/21.0.0"
   },
   {
    "pod": "AmplitudeSessionReplay",
@@ -215,7 +223,9 @@
    },
    "quote": "build: retire CocoaPods distribution (#125)",
    "quote_url": "https://github.com/amplitude/AmplitudeSessionReplay-iOS/commits/main/AmplitudeSessionReplay.podspec",
-   "note": null
+   "note": null,
+   "reason": null,
+   "reason_url": null
   },
   {
    "pod": "AmplitudeSwift",
@@ -261,7 +271,9 @@
    },
    "quote": "build: retire CocoaPods distribution (#476)",
    "quote_url": "https://github.com/amplitude/Amplitude-Swift/commit/158a1cc83d",
-   "note": null
+   "note": null,
+   "reason": null,
+   "reason_url": null
   },
   {
    "pod": "AppAuth",
@@ -302,7 +314,9 @@
    },
    "quote": "AppAuth 3.0.0 is the last version published to CocoaPods; future releases are distributed through Swift Package Manager and Carthage.",
    "quote_url": "https://github.com/openid/AppAuth-iOS/blob/3.1.0/README.md",
-   "note": null
+   "note": null,
+   "reason": null,
+   "reason_url": null
   },
   {
    "pod": "Appcues",
@@ -343,7 +357,9 @@
    },
    "quote": null,
    "quote_url": null,
-   "note": null
+   "note": null,
+   "reason": null,
+   "reason_url": null
   },
   {
    "pod": "AppMetricaAnalytics",
@@ -384,7 +400,9 @@
    },
    "quote": "Starting with version 7.1.0, we no longer publish the AppMetrica SDK to the public CocoaPods Trunk. Use Swift Package Manager to install these versions.",
    "quote_url": "https://github.com/appmetrica/appmetrica-sdk-ios/blob/7.1.0/README.md",
-   "note": null
+   "note": null,
+   "reason": null,
+   "reason_url": null
   },
   {
    "pod": "AppMetricaCore",
@@ -425,7 +443,9 @@
    },
    "quote": "Starting with version 7.1.0, we no longer publish the AppMetrica SDK to the public CocoaPods Trunk. Use Swift Package Manager to install these versions.",
    "quote_url": "https://github.com/appmetrica/appmetrica-sdk-ios/blob/7.1.0/README.md",
-   "note": null
+   "note": null,
+   "reason": null,
+   "reason_url": null
   },
   {
    "pod": "AppsFlyerFramework",
@@ -466,7 +486,9 @@
    },
    "quote": null,
    "quote_url": null,
-   "note": null
+   "note": null,
+   "reason": null,
+   "reason_url": null
   },
   {
    "pod": "BranchSDK",
@@ -507,7 +529,9 @@
    },
    "quote": null,
    "quote_url": null,
-   "note": null
+   "note": null,
+   "reason": null,
+   "reason_url": null
   },
   {
    "pod": "BrazeKit",
@@ -548,7 +572,9 @@
    },
    "quote": "Discontinues support for CocoaPods. New releases, including this one, are no longer published to the CocoaPods trunk registry.",
    "quote_url": "https://github.com/braze-inc/braze-swift-sdk/releases/tag/20.0.0",
-   "note": null
+   "note": null,
+   "reason": null,
+   "reason_url": null
   },
   {
    "pod": "Bugsnag",
@@ -599,7 +625,9 @@
    },
    "quote": null,
    "quote_url": null,
-   "note": null
+   "note": null,
+   "reason": null,
+   "reason_url": null
   },
   {
    "pod": "BugsnagNetworkRequestPlugin",
@@ -650,7 +678,9 @@
    },
    "quote": null,
    "quote_url": null,
-   "note": null
+   "note": null,
+   "reason": null,
+   "reason_url": null
   },
   {
    "pod": "CustomerIO",
@@ -751,7 +781,9 @@
    },
    "quote": "CocoaPods support ended with 5.3.2. Later versions are released only as a Swift package",
    "quote_url": "https://github.com/customerio/customerio-ios/blob/5.6.2/README.md",
-   "note": null
+   "note": null,
+   "reason": null,
+   "reason_url": null
   },
   {
    "pod": "CustomerIODataPipelines",
@@ -852,7 +884,9 @@
    },
    "quote": "CocoaPods support ended with 5.3.2. Later versions are released only as a Swift package",
    "quote_url": "https://github.com/customerio/customerio-ios/blob/5.6.2/README.md",
-   "note": null
+   "note": null,
+   "reason": null,
+   "reason_url": null
   },
   {
    "pod": "CustomerIOMessagingInApp",
@@ -953,7 +987,9 @@
    },
    "quote": "CocoaPods support ended with 5.3.2. Later versions are released only as a Swift package",
    "quote_url": "https://github.com/customerio/customerio-ios/blob/5.6.2/README.md",
-   "note": null
+   "note": null,
+   "reason": null,
+   "reason_url": null
   },
   {
    "pod": "CustomerIOMessagingPushFCM",
@@ -1054,7 +1090,9 @@
    },
    "quote": "CocoaPods support ended with 5.3.2. Later versions are released only as a Swift package",
    "quote_url": "https://github.com/customerio/customerio-ios/blob/5.6.2/README.md",
-   "note": null
+   "note": null,
+   "reason": null,
+   "reason_url": null
   },
   {
    "pod": "DatadogCore",
@@ -1110,7 +1148,9 @@
    },
    "quote": null,
    "quote_url": null,
-   "note": null
+   "note": null,
+   "reason": null,
+   "reason_url": null
   },
   {
    "pod": "DatadogCrashReporting",
@@ -1166,7 +1206,9 @@
    },
    "quote": null,
    "quote_url": null,
-   "note": null
+   "note": null,
+   "reason": null,
+   "reason_url": null
   },
   {
    "pod": "DatadogInternal",
@@ -1222,7 +1264,9 @@
    },
    "quote": null,
    "quote_url": null,
-   "note": null
+   "note": null,
+   "reason": null,
+   "reason_url": null
   },
   {
    "pod": "DatadogLogs",
@@ -1278,7 +1322,9 @@
    },
    "quote": null,
    "quote_url": null,
-   "note": null
+   "note": null,
+   "reason": null,
+   "reason_url": null
   },
   {
    "pod": "DatadogRUM",
@@ -1334,7 +1380,9 @@
    },
    "quote": null,
    "quote_url": null,
-   "note": null
+   "note": null,
+   "reason": null,
+   "reason_url": null
   },
   {
    "pod": "DatadogSessionReplay",
@@ -1390,7 +1438,9 @@
    },
    "quote": null,
    "quote_url": null,
-   "note": null
+   "note": null,
+   "reason": null,
+   "reason_url": null
   },
   {
    "pod": "DatadogTrace",
@@ -1446,7 +1496,9 @@
    },
    "quote": null,
    "quote_url": null,
-   "note": null
+   "note": null,
+   "reason": null,
+   "reason_url": null
   },
   {
    "pod": "DatadogWebViewTracking",
@@ -1502,7 +1554,9 @@
    },
    "quote": null,
    "quote_url": null,
-   "note": null
+   "note": null,
+   "reason": null,
+   "reason_url": null
   },
   {
    "pod": "EmarsysSDK",
@@ -1543,7 +1597,9 @@
    },
    "quote": "CocoaPods trunk has become read-only, so new versions of the Emarsys SDK are no longer published there. The last version available on CocoaPods trunk will not receive any updates.",
    "quote_url": "https://github.com/emartech/ios-emarsys-sdk/blob/3.11.0/README.md",
-   "note": "Emarsys says that CocoaPods support through git is only kept temporarily."
+   "note": "Emarsys says that CocoaPods support through git is only kept temporarily.",
+   "reason": null,
+   "reason_url": null
   },
   {
    "pod": "ExponeaSDK",
@@ -1589,7 +1645,9 @@
    },
    "quote": "5.1.0 is the last SDK version on CocoaPods. CocoaPods trunk became read-only on December 2, 2026. Later versions, including bug fixes and security fixes, are available only through Swift Package Manager.",
    "quote_url": "https://github.com/exponea/exponea-ios-sdk/blob/5.3.0/README.md",
-   "note": null
+   "note": "Exponea supports only Swift Package Manager for 5.2.0 and later. Its setup guide also says that, with CocoaPods, Xcode 27 and later fail to build dependencies such as SwiftSoup unless a post_install block sets their deployment target to iOS 15.0: https://github.com/exponea/exponea-ios-sdk/blob/5.3.0/Documentation/setup.md",
+   "reason": null,
+   "reason_url": null
   },
   {
    "pod": "FBAEMKit",
@@ -1635,7 +1693,9 @@
    },
    "quote": "CocoaPods is no longer supported, starting with v19.0.1.",
    "quote_url": "https://github.com/facebook/facebook-ios-sdk/blob/v19.1.0/README.md",
-   "note": null
+   "note": null,
+   "reason": "The CocoaPods Specs repo is becoming read-only, so v19.0.0 is the last version of the Facebook SDK published to CocoaPods.",
+   "reason_url": "https://github.com/facebook/facebook-ios-sdk/blob/v19.1.0/README.md"
   },
   {
    "pod": "FBSDKCoreKit",
@@ -1681,7 +1741,9 @@
    },
    "quote": "CocoaPods is no longer supported, starting with v19.0.1.",
    "quote_url": "https://github.com/facebook/facebook-ios-sdk/blob/v19.1.0/README.md",
-   "note": null
+   "note": null,
+   "reason": "The CocoaPods Specs repo is becoming read-only, so v19.0.0 is the last version of the Facebook SDK published to CocoaPods.",
+   "reason_url": "https://github.com/facebook/facebook-ios-sdk/blob/v19.1.0/README.md"
   },
   {
    "pod": "FBSDKGamingServicesKit",
@@ -1727,7 +1789,9 @@
    },
    "quote": "CocoaPods is no longer supported, starting with v19.0.1.",
    "quote_url": "https://github.com/facebook/facebook-ios-sdk/blob/v19.1.0/README.md",
-   "note": null
+   "note": null,
+   "reason": "The CocoaPods Specs repo is becoming read-only, so v19.0.0 is the last version of the Facebook SDK published to CocoaPods.",
+   "reason_url": "https://github.com/facebook/facebook-ios-sdk/blob/v19.1.0/README.md"
   },
   {
    "pod": "FBSDKLoginKit",
@@ -1773,7 +1837,9 @@
    },
    "quote": "CocoaPods is no longer supported, starting with v19.0.1.",
    "quote_url": "https://github.com/facebook/facebook-ios-sdk/blob/v19.1.0/README.md",
-   "note": null
+   "note": null,
+   "reason": "The CocoaPods Specs repo is becoming read-only, so v19.0.0 is the last version of the Facebook SDK published to CocoaPods.",
+   "reason_url": "https://github.com/facebook/facebook-ios-sdk/blob/v19.1.0/README.md"
   },
   {
    "pod": "FBSDKShareKit",
@@ -1819,7 +1885,9 @@
    },
    "quote": "CocoaPods is no longer supported, starting with v19.0.1.",
    "quote_url": "https://github.com/facebook/facebook-ios-sdk/blob/v19.1.0/README.md",
-   "note": null
+   "note": null,
+   "reason": "The CocoaPods Specs repo is becoming read-only, so v19.0.0 is the last version of the Facebook SDK published to CocoaPods.",
+   "reason_url": "https://github.com/facebook/facebook-ios-sdk/blob/v19.1.0/README.md"
   },
   {
    "pod": "Firebase",
@@ -1885,7 +1953,9 @@
    },
    "quote": "New versions of the Firebase Apple SDK will no longer be published to CocoaPods after October 2026.",
    "quote_url": "https://github.com/firebase/firebase-ios-sdk/blob/13.3.0/README.md",
-   "note": "Google's guide for leaving CocoaPods: https://firebase.google.com/docs/ios/cocoapods-deprecation"
+   "note": "Google's guide for leaving CocoaPods: https://firebase.google.com/docs/ios/cocoapods-deprecation",
+   "reason": "To accommodate the read-only announcement from CocoaPods, Firebase will stop publishing new versions to CocoaPods in October 2026.",
+   "reason_url": "https://github.com/firebase/firebase-ios-sdk/blob/13.3.0/README.md"
   },
   {
    "pod": "FirebaseABTesting",
@@ -1951,7 +2021,9 @@
    },
    "quote": "New versions of the Firebase Apple SDK will no longer be published to CocoaPods after October 2026.",
    "quote_url": "https://github.com/firebase/firebase-ios-sdk/blob/13.3.0/README.md",
-   "note": "Google's guide for leaving CocoaPods: https://firebase.google.com/docs/ios/cocoapods-deprecation"
+   "note": "Google's guide for leaving CocoaPods: https://firebase.google.com/docs/ios/cocoapods-deprecation",
+   "reason": "To accommodate the read-only announcement from CocoaPods, Firebase will stop publishing new versions to CocoaPods in October 2026.",
+   "reason_url": "https://github.com/firebase/firebase-ios-sdk/blob/13.3.0/README.md"
   },
   {
    "pod": "FirebaseAnalytics",
@@ -2017,7 +2089,9 @@
    },
    "quote": "New versions of the Firebase Apple SDK will no longer be published to CocoaPods after October 2026.",
    "quote_url": "https://github.com/firebase/firebase-ios-sdk/blob/13.3.0/README.md",
-   "note": "Google's guide for leaving CocoaPods: https://firebase.google.com/docs/ios/cocoapods-deprecation"
+   "note": "Google's guide for leaving CocoaPods: https://firebase.google.com/docs/ios/cocoapods-deprecation",
+   "reason": "To accommodate the read-only announcement from CocoaPods, Firebase will stop publishing new versions to CocoaPods in October 2026.",
+   "reason_url": "https://github.com/firebase/firebase-ios-sdk/blob/13.3.0/README.md"
   },
   {
    "pod": "FirebaseAppCheck",
@@ -2083,7 +2157,9 @@
    },
    "quote": "New versions of the Firebase Apple SDK will no longer be published to CocoaPods after October 2026.",
    "quote_url": "https://github.com/firebase/firebase-ios-sdk/blob/13.3.0/README.md",
-   "note": "Google's guide for leaving CocoaPods: https://firebase.google.com/docs/ios/cocoapods-deprecation"
+   "note": "Google's guide for leaving CocoaPods: https://firebase.google.com/docs/ios/cocoapods-deprecation",
+   "reason": "To accommodate the read-only announcement from CocoaPods, Firebase will stop publishing new versions to CocoaPods in October 2026.",
+   "reason_url": "https://github.com/firebase/firebase-ios-sdk/blob/13.3.0/README.md"
   },
   {
    "pod": "FirebaseAuth",
@@ -2149,7 +2225,9 @@
    },
    "quote": "New versions of the Firebase Apple SDK will no longer be published to CocoaPods after October 2026.",
    "quote_url": "https://github.com/firebase/firebase-ios-sdk/blob/13.3.0/README.md",
-   "note": "Google's guide for leaving CocoaPods: https://firebase.google.com/docs/ios/cocoapods-deprecation"
+   "note": "Google's guide for leaving CocoaPods: https://firebase.google.com/docs/ios/cocoapods-deprecation",
+   "reason": "To accommodate the read-only announcement from CocoaPods, Firebase will stop publishing new versions to CocoaPods in October 2026.",
+   "reason_url": "https://github.com/firebase/firebase-ios-sdk/blob/13.3.0/README.md"
   },
   {
    "pod": "FirebaseCore",
@@ -2215,7 +2293,9 @@
    },
    "quote": "New versions of the Firebase Apple SDK will no longer be published to CocoaPods after October 2026.",
    "quote_url": "https://github.com/firebase/firebase-ios-sdk/blob/13.3.0/README.md",
-   "note": "Google's guide for leaving CocoaPods: https://firebase.google.com/docs/ios/cocoapods-deprecation"
+   "note": "Google's guide for leaving CocoaPods: https://firebase.google.com/docs/ios/cocoapods-deprecation",
+   "reason": "To accommodate the read-only announcement from CocoaPods, Firebase will stop publishing new versions to CocoaPods in October 2026.",
+   "reason_url": "https://github.com/firebase/firebase-ios-sdk/blob/13.3.0/README.md"
   },
   {
    "pod": "FirebaseCrashlytics",
@@ -2281,7 +2361,9 @@
    },
    "quote": "New versions of the Firebase Apple SDK will no longer be published to CocoaPods after October 2026.",
    "quote_url": "https://github.com/firebase/firebase-ios-sdk/blob/13.3.0/README.md",
-   "note": "Google's guide for leaving CocoaPods: https://firebase.google.com/docs/ios/cocoapods-deprecation"
+   "note": "Google's guide for leaving CocoaPods: https://firebase.google.com/docs/ios/cocoapods-deprecation",
+   "reason": "To accommodate the read-only announcement from CocoaPods, Firebase will stop publishing new versions to CocoaPods in October 2026.",
+   "reason_url": "https://github.com/firebase/firebase-ios-sdk/blob/13.3.0/README.md"
   },
   {
    "pod": "FirebaseDatabase",
@@ -2347,7 +2429,9 @@
    },
    "quote": "New versions of the Firebase Apple SDK will no longer be published to CocoaPods after October 2026.",
    "quote_url": "https://github.com/firebase/firebase-ios-sdk/blob/13.3.0/README.md",
-   "note": "Google's guide for leaving CocoaPods: https://firebase.google.com/docs/ios/cocoapods-deprecation"
+   "note": "Google's guide for leaving CocoaPods: https://firebase.google.com/docs/ios/cocoapods-deprecation",
+   "reason": "To accommodate the read-only announcement from CocoaPods, Firebase will stop publishing new versions to CocoaPods in October 2026.",
+   "reason_url": "https://github.com/firebase/firebase-ios-sdk/blob/13.3.0/README.md"
   },
   {
    "pod": "FirebaseFirestore",
@@ -2413,7 +2497,9 @@
    },
    "quote": "New versions of the Firebase Apple SDK will no longer be published to CocoaPods after October 2026.",
    "quote_url": "https://github.com/firebase/firebase-ios-sdk/blob/13.3.0/README.md",
-   "note": "Google's guide for leaving CocoaPods: https://firebase.google.com/docs/ios/cocoapods-deprecation"
+   "note": "Google's guide for leaving CocoaPods: https://firebase.google.com/docs/ios/cocoapods-deprecation",
+   "reason": "To accommodate the read-only announcement from CocoaPods, Firebase will stop publishing new versions to CocoaPods in October 2026.",
+   "reason_url": "https://github.com/firebase/firebase-ios-sdk/blob/13.3.0/README.md"
   },
   {
    "pod": "FirebaseFunctions",
@@ -2479,7 +2565,9 @@
    },
    "quote": "New versions of the Firebase Apple SDK will no longer be published to CocoaPods after October 2026.",
    "quote_url": "https://github.com/firebase/firebase-ios-sdk/blob/13.3.0/README.md",
-   "note": "Google's guide for leaving CocoaPods: https://firebase.google.com/docs/ios/cocoapods-deprecation"
+   "note": "Google's guide for leaving CocoaPods: https://firebase.google.com/docs/ios/cocoapods-deprecation",
+   "reason": "To accommodate the read-only announcement from CocoaPods, Firebase will stop publishing new versions to CocoaPods in October 2026.",
+   "reason_url": "https://github.com/firebase/firebase-ios-sdk/blob/13.3.0/README.md"
   },
   {
    "pod": "FirebaseInstallations",
@@ -2545,7 +2633,9 @@
    },
    "quote": "New versions of the Firebase Apple SDK will no longer be published to CocoaPods after October 2026.",
    "quote_url": "https://github.com/firebase/firebase-ios-sdk/blob/13.3.0/README.md",
-   "note": "Google's guide for leaving CocoaPods: https://firebase.google.com/docs/ios/cocoapods-deprecation"
+   "note": "Google's guide for leaving CocoaPods: https://firebase.google.com/docs/ios/cocoapods-deprecation",
+   "reason": "To accommodate the read-only announcement from CocoaPods, Firebase will stop publishing new versions to CocoaPods in October 2026.",
+   "reason_url": "https://github.com/firebase/firebase-ios-sdk/blob/13.3.0/README.md"
   },
   {
    "pod": "FirebaseMessaging",
@@ -2611,7 +2701,9 @@
    },
    "quote": "New versions of the Firebase Apple SDK will no longer be published to CocoaPods after October 2026.",
    "quote_url": "https://github.com/firebase/firebase-ios-sdk/blob/13.3.0/README.md",
-   "note": "Google's guide for leaving CocoaPods: https://firebase.google.com/docs/ios/cocoapods-deprecation"
+   "note": "Google's guide for leaving CocoaPods: https://firebase.google.com/docs/ios/cocoapods-deprecation",
+   "reason": "To accommodate the read-only announcement from CocoaPods, Firebase will stop publishing new versions to CocoaPods in October 2026.",
+   "reason_url": "https://github.com/firebase/firebase-ios-sdk/blob/13.3.0/README.md"
   },
   {
    "pod": "FirebasePerformance",
@@ -2677,7 +2769,9 @@
    },
    "quote": "New versions of the Firebase Apple SDK will no longer be published to CocoaPods after October 2026.",
    "quote_url": "https://github.com/firebase/firebase-ios-sdk/blob/13.3.0/README.md",
-   "note": "Google's guide for leaving CocoaPods: https://firebase.google.com/docs/ios/cocoapods-deprecation"
+   "note": "Google's guide for leaving CocoaPods: https://firebase.google.com/docs/ios/cocoapods-deprecation",
+   "reason": "To accommodate the read-only announcement from CocoaPods, Firebase will stop publishing new versions to CocoaPods in October 2026.",
+   "reason_url": "https://github.com/firebase/firebase-ios-sdk/blob/13.3.0/README.md"
   },
   {
    "pod": "FirebaseRemoteConfig",
@@ -2743,7 +2837,9 @@
    },
    "quote": "New versions of the Firebase Apple SDK will no longer be published to CocoaPods after October 2026.",
    "quote_url": "https://github.com/firebase/firebase-ios-sdk/blob/13.3.0/README.md",
-   "note": "Google's guide for leaving CocoaPods: https://firebase.google.com/docs/ios/cocoapods-deprecation"
+   "note": "Google's guide for leaving CocoaPods: https://firebase.google.com/docs/ios/cocoapods-deprecation",
+   "reason": "To accommodate the read-only announcement from CocoaPods, Firebase will stop publishing new versions to CocoaPods in October 2026.",
+   "reason_url": "https://github.com/firebase/firebase-ios-sdk/blob/13.3.0/README.md"
   },
   {
    "pod": "FirebaseStorage",
@@ -2809,7 +2905,9 @@
    },
    "quote": "New versions of the Firebase Apple SDK will no longer be published to CocoaPods after October 2026.",
    "quote_url": "https://github.com/firebase/firebase-ios-sdk/blob/13.3.0/README.md",
-   "note": "Google's guide for leaving CocoaPods: https://firebase.google.com/docs/ios/cocoapods-deprecation"
+   "note": "Google's guide for leaving CocoaPods: https://firebase.google.com/docs/ios/cocoapods-deprecation",
+   "reason": "To accommodate the read-only announcement from CocoaPods, Firebase will stop publishing new versions to CocoaPods in October 2026.",
+   "reason_url": "https://github.com/firebase/firebase-ios-sdk/blob/13.3.0/README.md"
   },
   {
    "pod": "FlareLane",
@@ -2850,7 +2948,9 @@
    },
    "quote": "CocoaPods trunk stopped accepting new versions on 2026-12-02, so FlareLane 1.12.1 and later are published here.",
    "quote_url": "https://github.com/flarelane/Specs/blob/main/README.md",
-   "note": null
+   "note": null,
+   "reason": null,
+   "reason_url": null
   },
   {
    "pod": "GoogleUtilities",
@@ -2891,7 +2991,9 @@
    },
    "quote": null,
    "quote_url": null,
-   "note": null
+   "note": null,
+   "reason": null,
+   "reason_url": null
   },
   {
    "pod": "gRPC-C++",
@@ -2932,7 +3034,9 @@
    },
    "quote": null,
    "quote_url": null,
-   "note": null
+   "note": null,
+   "reason": null,
+   "reason_url": null
   },
   {
    "pod": "gRPC-Core",
@@ -2973,7 +3077,9 @@
    },
    "quote": null,
    "quote_url": null,
-   "note": null
+   "note": null,
+   "reason": null,
+   "reason_url": null
   },
   {
    "pod": "GTMAppAuth",
@@ -3014,7 +3120,9 @@
    },
    "quote": "GTMAppAuth 6.0.0 is the last version published to CocoaPods; future releases are distributed through Swift Package Manager only.",
    "quote_url": "https://github.com/google/GTMAppAuth/blob/6.1.0/README.md",
-   "note": null
+   "note": null,
+   "reason": null,
+   "reason_url": null
   },
   {
    "pod": "Intercom",
@@ -3060,7 +3168,9 @@
    },
    "quote": "CocoaPods support is deprecated. We no longer publish new versions to the CocoaPods trunk, which became read-only on 2 December 2026.",
    "quote_url": "https://github.com/intercom/intercom-ios/blob/19.14.1/README.md",
-   "note": null
+   "note": null,
+   "reason": null,
+   "reason_url": null
   },
   {
    "pod": "JWTDecode",
@@ -3096,7 +3206,9 @@
    },
    "quote": "CocoaPods support has effectively stopped. New releases of JWTDecode.swift are no longer published to CocoaPods",
    "quote_url": "https://github.com/auth0/JWTDecode.swift/blob/4.1.0/README.md",
-   "note": null
+   "note": null,
+   "reason": null,
+   "reason_url": null
   },
   {
    "pod": "Kingfisher",
@@ -3142,7 +3254,9 @@
    },
    "quote": "Kingfisher is no longer published to CocoaPods.",
    "quote_url": "https://github.com/onevcat/Kingfisher/blob/8.17.2/README.md",
-   "note": null
+   "note": null,
+   "reason": "CocoaPods trunk becomes read-only on December 2, 2026 (announcement), and 8.16.0 is the last version on CocoaPods.",
+   "reason_url": "https://github.com/onevcat/Kingfisher/blob/8.17.2/README.md"
   },
   {
    "pod": "KlaviyoCore",
@@ -3188,7 +3302,9 @@
    },
    "quote": "CocoaPods trunk has been read-only since December 2, 2026, so releases after 5.6.0 are not published there. They are served from the Specs/ folder of this repository, until the May 2027 release.",
    "quote_url": "https://github.com/klaviyo/klaviyo-swift-sdk/blob/5.8.0/MIGRATION_GUIDE.md",
-   "note": null
+   "note": null,
+   "reason": null,
+   "reason_url": null
   },
   {
    "pod": "KlaviyoForms",
@@ -3234,7 +3350,9 @@
    },
    "quote": "CocoaPods trunk has been read-only since December 2, 2026, so releases after 5.6.0 are not published there. They are served from the Specs/ folder of this repository, until the May 2027 release.",
    "quote_url": "https://github.com/klaviyo/klaviyo-swift-sdk/blob/5.8.0/MIGRATION_GUIDE.md",
-   "note": null
+   "note": null,
+   "reason": null,
+   "reason_url": null
   },
   {
    "pod": "KlaviyoSwift",
@@ -3280,7 +3398,9 @@
    },
    "quote": "CocoaPods trunk has been read-only since December 2, 2026, so releases after 5.6.0 are not published there. They are served from the Specs/ folder of this repository, until the May 2027 release.",
    "quote_url": "https://github.com/klaviyo/klaviyo-swift-sdk/blob/5.8.0/MIGRATION_GUIDE.md",
-   "note": null
+   "note": null,
+   "reason": null,
+   "reason_url": null
   },
   {
    "pod": "KlaviyoSwiftExtension",
@@ -3326,7 +3446,9 @@
    },
    "quote": "CocoaPods trunk has been read-only since December 2, 2026, so releases after 5.6.0 are not published there. They are served from the Specs/ folder of this repository, until the May 2027 release.",
    "quote_url": "https://github.com/klaviyo/klaviyo-swift-sdk/blob/5.8.0/MIGRATION_GUIDE.md",
-   "note": null
+   "note": null,
+   "reason": null,
+   "reason_url": null
   },
   {
    "pod": "LaunchDarkly",
@@ -3377,7 +3499,9 @@
    },
    "quote": "CocoaPods trunk stopped accepting new versions on December 2, 2026, so 11.8.1 is the last version available from trunk. Newer versions are released for Swift Package Manager and Carthage. To use one with CocoaPods, install it from its git tag.",
    "quote_url": "https://github.com/launchdarkly/ios-client-sdk/blob/11.10.0/README.md",
-   "note": null
+   "note": null,
+   "reason": null,
+   "reason_url": null
   },
   {
    "pod": "libPhoneNumber-iOS",
@@ -3428,7 +3552,9 @@
    },
    "quote": "To use a later release, point each pod at this repository's Git tag",
    "quote_url": "https://github.com/iziz/libPhoneNumber-iOS/blob/2.1.8/README.md",
-   "note": null
+   "note": null,
+   "reason": null,
+   "reason_url": null
   },
   {
    "pod": "MapboxMaps",
@@ -3524,7 +3650,9 @@
    },
    "quote": "Previously released versions remain available on CocoaPods, but new versions are not published there and the podspec has been removed.",
    "quote_url": "https://github.com/mapbox/mapbox-maps-ios/blob/11.37.1/README.md",
-   "note": null
+   "note": null,
+   "reason": null,
+   "reason_url": null
   },
   {
    "pod": "Mixpanel-swift",
@@ -3565,7 +3693,9 @@
    },
    "quote": "Versions already published there keep installing with pod 'Mixpanel-swift', but new versions are not published to trunk.",
    "quote_url": "https://github.com/mixpanel/mixpanel-swift/blob/7.2.0/README.md",
-   "note": null
+   "note": null,
+   "reason": null,
+   "reason_url": null
   },
   {
    "pod": "MMKV",
@@ -3606,7 +3736,9 @@
    },
    "quote": null,
    "quote_url": null,
-   "note": null
+   "note": null,
+   "reason": null,
+   "reason_url": null
   },
   {
    "pod": "MMKVCore",
@@ -3647,7 +3779,9 @@
    },
    "quote": null,
    "quote_url": null,
-   "note": null
+   "note": null,
+   "reason": null,
+   "reason_url": null
   },
   {
    "pod": "mParticle-Apple-SDK",
@@ -3708,7 +3842,9 @@
    },
    "quote": "Use Swift Package Manager for the latest core SDK and kits. New releases do not publish to CocoaPods Trunk.",
    "quote_url": "https://github.com/mParticle/mparticle-apple-sdk/blob/v9.9.1/README.md",
-   "note": null
+   "note": null,
+   "reason": null,
+   "reason_url": null
   },
   {
    "pod": "OneSignal",
@@ -3754,7 +3890,9 @@
    },
    "quote": "CocoaPods trunk became read-only on December 2, 2026, so CocoaPods installs stay on iOS SDK 5.8.1, the last version published there. To get 5.9.0 and later, add the SDK with Swift Package Manager",
    "quote_url": "https://github.com/OneSignal/OneSignal-iOS-SDK/releases/tag/5.9.0",
-   "note": null
+   "note": null,
+   "reason": null,
+   "reason_url": null
   },
   {
    "pod": "OneSignalXCFramework",
@@ -3800,7 +3938,9 @@
    },
    "quote": "CocoaPods trunk became read-only on December 2, 2026, so CocoaPods installs stay on iOS SDK 5.8.1, the last version published there. To get 5.9.0 and later, add the SDK with Swift Package Manager",
    "quote_url": "https://github.com/OneSignal/OneSignal-iOS-SDK/releases/tag/5.9.0",
-   "note": null
+   "note": null,
+   "reason": null,
+   "reason_url": null
   },
   {
    "pod": "OpenTelemetry-Swift-Api",
@@ -3841,7 +3981,9 @@
    },
    "quote": "This is the last release supporting Cocoapods that will be released as announced",
    "quote_url": "https://github.com/open-telemetry/opentelemetry-swift-core/releases/tag/2.6.0",
-   "note": null
+   "note": null,
+   "reason": null,
+   "reason_url": null
   },
   {
    "pod": "OpenTelemetry-Swift-Sdk",
@@ -3882,7 +4024,9 @@
    },
    "quote": "This is the last release supporting Cocoapods that will be released as announced",
    "quote_url": "https://github.com/open-telemetry/opentelemetry-swift-core/releases/tag/2.6.0",
-   "note": null
+   "note": null,
+   "reason": null,
+   "reason_url": null
   },
   {
    "pod": "PolarBleSdk",
@@ -3923,7 +4067,9 @@
    },
    "quote": "Release 8.6.0 was the last CocoaPods release for ios-communications SDK.",
    "quote_url": "https://github.com/polarofficial/polar-ble-sdk/releases/tag/9.0.0",
-   "note": null
+   "note": null,
+   "reason": null,
+   "reason_url": null
   },
   {
    "pod": "PostHog",
@@ -4194,7 +4340,9 @@
    },
    "quote": "posthog-ios 4.x.x isn't published to CocoaPods. The repository no longer has a PostHog.podspec, so pod 'PostHog', :git => ... can't install 4.x.x either.",
    "quote_url": "https://github.com/PostHog/posthog-ios/blob/4.6.3/MIGRATION.md",
-   "note": null
+   "note": null,
+   "reason": "Versions 3.x.x stay on CocoaPods, but no new versions will be pushed there: CocoaPods trunk becomes read-only on December 2, 2026.",
+   "reason_url": "https://github.com/PostHog/posthog-ios/blob/4.6.3/README.md"
   },
   {
    "pod": "PrebidMobile",
@@ -4230,7 +4378,9 @@
    },
    "quote": "These versions stay installable, but later versions are available only through SPM.",
    "quote_url": "https://github.com/prebid/prebid-mobile-ios/blob/3.5.0/README.md",
-   "note": null
+   "note": null,
+   "reason": null,
+   "reason_url": null
   },
   {
    "pod": "PubNub",
@@ -4271,7 +4421,9 @@
    },
    "quote": "CocoaPods Trunk has been read-only since December 2, 2026, so new PubNub versions are no longer published there. The last version on Trunk is 7.1.0.",
    "quote_url": "https://github.com/pubnub/objective-c/blob/v7.1.1/README.md",
-   "note": null
+   "note": null,
+   "reason": null,
+   "reason_url": null
   },
   {
    "pod": "PubNubSwift",
@@ -4322,7 +4474,9 @@
    },
    "quote": "CocoaPods Trunk has been read-only since December 2, 2026, so new PubNubSwift versions are no longer published there. The last version on Trunk is 11.2.0.",
    "quote_url": "https://github.com/pubnub/swift/blob/11.3.0/README.md",
-   "note": null
+   "note": null,
+   "reason": null,
+   "reason_url": null
   },
   {
    "pod": "PurchasesHybridCommon",
@@ -4458,7 +4612,9 @@
    },
    "quote": "Starting with 21.0.0, PHC stops publishing PurchasesHybridCommon and PurchasesHybridCommonUI to CocoaPods trunk.",
    "quote_url": "https://github.com/RevenueCat/purchases-hybrid-common/blob/22.2.0/CHANGELOG.md",
-   "note": null
+   "note": null,
+   "reason": null,
+   "reason_url": null
   },
   {
    "pod": "PurchasesHybridCommonUI",
@@ -4594,7 +4750,9 @@
    },
    "quote": "Starting with 21.0.0, PHC stops publishing PurchasesHybridCommon and PurchasesHybridCommonUI to CocoaPods trunk.",
    "quote_url": "https://github.com/RevenueCat/purchases-hybrid-common/blob/22.2.0/CHANGELOG.md",
-   "note": null
+   "note": null,
+   "reason": null,
+   "reason_url": null
   },
   {
    "pod": "PushwooshXCFramework",
@@ -4640,7 +4798,9 @@
    },
    "quote": null,
    "quote_url": null,
-   "note": null
+   "note": null,
+   "reason": null,
+   "reason_url": null
   },
   {
    "pod": "razorpay-pod",
@@ -4681,7 +4841,9 @@
    },
    "quote": null,
    "quote_url": null,
-   "note": null
+   "note": null,
+   "reason": null,
+   "reason_url": null
   },
   {
    "pod": "reown-swift",
@@ -4722,7 +4884,9 @@
    },
    "quote": null,
    "quote_url": null,
-   "note": null
+   "note": null,
+   "reason": null,
+   "reason_url": null
   },
   {
    "pod": "RevenueCat",
@@ -4803,7 +4967,9 @@
    },
    "quote": "CocoaPods: releases end December 2, 2026, and existing versions stay available.",
    "quote_url": "https://github.com/RevenueCat/purchases-ios/blob/5.114.0/README.md",
-   "note": null
+   "note": null,
+   "reason": null,
+   "reason_url": null
   },
   {
    "pod": "RevenueCatUI",
@@ -4884,7 +5050,9 @@
    },
    "quote": "CocoaPods: releases end December 2, 2026, and existing versions stay available.",
    "quote_url": "https://github.com/RevenueCat/purchases-ios/blob/5.114.0/README.md",
-   "note": null
+   "note": null,
+   "reason": null,
+   "reason_url": null
   },
   {
    "pod": "SimpleKeychain",
@@ -4920,7 +5088,9 @@
    },
    "quote": "CocoaPods support has been discontinued. All new releases are available only through Swift Package Manager and Carthage.",
    "quote_url": "https://github.com/auth0/SimpleKeychain/blob/1.4.0/README.md",
-   "note": null
+   "note": null,
+   "reason": null,
+   "reason_url": null
   },
   {
    "pod": "StreamChat",
@@ -5076,7 +5246,9 @@
    },
    "quote": "New versions are no longer published to CocoaPods Trunk, which is now read-only.",
    "quote_url": "https://github.com/GetStream/stream-chat-swift/releases/tag/4.104.0",
-   "note": "Stream also released 4.104.0 on 14 Dec 2026, for apps that stay on version 4. It is not on trunk either."
+   "note": "Stream also released 4.104.0 on 14 Dec 2026, for apps that stay on version 4. It is not on trunk either.",
+   "reason": null,
+   "reason_url": null
   },
   {
    "pod": "StreamChatUI",
@@ -5232,7 +5404,9 @@
    },
    "quote": "New versions are no longer published to CocoaPods Trunk, which is now read-only.",
    "quote_url": "https://github.com/GetStream/stream-chat-swift/releases/tag/4.104.0",
-   "note": "Stream also released 4.104.0 on 14 Dec 2026, for apps that stay on version 4. It is not on trunk either."
+   "note": "Stream also released 4.104.0 on 14 Dec 2026, for apps that stay on version 4. It is not on trunk either.",
+   "reason": null,
+   "reason_url": null
   },
   {
    "pod": "Stripe",
@@ -5293,7 +5467,9 @@
    },
    "quote": "Our last CocoaPods release of the Stripe iOS SDK, 26.15.0, shipped October 19, 2026. Going forward, we'll publish new features and fixes only through Swift Package Manager and XCFrameworks",
    "quote_url": "https://github.com/stripe/stripe-ios/blob/master/MIGRATING-COCOAPODS.md",
-   "note": null
+   "note": null,
+   "reason": "Going forward, we'll publish new features and fixes only through Swift Package Manager and XCFrameworks, because CocoaPods trunk becomes read-only on December 2, 2026.",
+   "reason_url": "https://github.com/stripe/stripe-ios/blob/master/MIGRATING-COCOAPODS.md"
   },
   {
    "pod": "StripeApplePay",
@@ -5354,7 +5530,9 @@
    },
    "quote": "Our last CocoaPods release of the Stripe iOS SDK, 26.15.0, shipped October 19, 2026. Going forward, we'll publish new features and fixes only through Swift Package Manager and XCFrameworks",
    "quote_url": "https://github.com/stripe/stripe-ios/blob/master/MIGRATING-COCOAPODS.md",
-   "note": null
+   "note": null,
+   "reason": "Going forward, we'll publish new features and fixes only through Swift Package Manager and XCFrameworks, because CocoaPods trunk becomes read-only on December 2, 2026.",
+   "reason_url": "https://github.com/stripe/stripe-ios/blob/master/MIGRATING-COCOAPODS.md"
   },
   {
    "pod": "StripeCardScan",
@@ -5415,7 +5593,9 @@
    },
    "quote": "Our last CocoaPods release of the Stripe iOS SDK, 26.15.0, shipped October 19, 2026. Going forward, we'll publish new features and fixes only through Swift Package Manager and XCFrameworks",
    "quote_url": "https://github.com/stripe/stripe-ios/blob/master/MIGRATING-COCOAPODS.md",
-   "note": null
+   "note": null,
+   "reason": "Going forward, we'll publish new features and fixes only through Swift Package Manager and XCFrameworks, because CocoaPods trunk becomes read-only on December 2, 2026.",
+   "reason_url": "https://github.com/stripe/stripe-ios/blob/master/MIGRATING-COCOAPODS.md"
   },
   {
    "pod": "StripeConnect",
@@ -5476,7 +5656,9 @@
    },
    "quote": "Our last CocoaPods release of the Stripe iOS SDK, 26.15.0, shipped October 19, 2026. Going forward, we'll publish new features and fixes only through Swift Package Manager and XCFrameworks",
    "quote_url": "https://github.com/stripe/stripe-ios/blob/master/MIGRATING-COCOAPODS.md",
-   "note": null
+   "note": null,
+   "reason": "Going forward, we'll publish new features and fixes only through Swift Package Manager and XCFrameworks, because CocoaPods trunk becomes read-only on December 2, 2026.",
+   "reason_url": "https://github.com/stripe/stripe-ios/blob/master/MIGRATING-COCOAPODS.md"
   },
   {
    "pod": "StripeCore",
@@ -5537,7 +5719,9 @@
    },
    "quote": "Our last CocoaPods release of the Stripe iOS SDK, 26.15.0, shipped October 19, 2026. Going forward, we'll publish new features and fixes only through Swift Package Manager and XCFrameworks",
    "quote_url": "https://github.com/stripe/stripe-ios/blob/master/MIGRATING-COCOAPODS.md",
-   "note": null
+   "note": null,
+   "reason": "Going forward, we'll publish new features and fixes only through Swift Package Manager and XCFrameworks, because CocoaPods trunk becomes read-only on December 2, 2026.",
+   "reason_url": "https://github.com/stripe/stripe-ios/blob/master/MIGRATING-COCOAPODS.md"
   },
   {
    "pod": "StripeFinancialConnections",
@@ -5598,7 +5782,9 @@
    },
    "quote": "Our last CocoaPods release of the Stripe iOS SDK, 26.15.0, shipped October 19, 2026. Going forward, we'll publish new features and fixes only through Swift Package Manager and XCFrameworks",
    "quote_url": "https://github.com/stripe/stripe-ios/blob/master/MIGRATING-COCOAPODS.md",
-   "note": null
+   "note": null,
+   "reason": "Going forward, we'll publish new features and fixes only through Swift Package Manager and XCFrameworks, because CocoaPods trunk becomes read-only on December 2, 2026.",
+   "reason_url": "https://github.com/stripe/stripe-ios/blob/master/MIGRATING-COCOAPODS.md"
   },
   {
    "pod": "StripeIdentity",
@@ -5659,7 +5845,9 @@
    },
    "quote": "Our last CocoaPods release of the Stripe iOS SDK, 26.15.0, shipped October 19, 2026. Going forward, we'll publish new features and fixes only through Swift Package Manager and XCFrameworks",
    "quote_url": "https://github.com/stripe/stripe-ios/blob/master/MIGRATING-COCOAPODS.md",
-   "note": null
+   "note": null,
+   "reason": "Going forward, we'll publish new features and fixes only through Swift Package Manager and XCFrameworks, because CocoaPods trunk becomes read-only on December 2, 2026.",
+   "reason_url": "https://github.com/stripe/stripe-ios/blob/master/MIGRATING-COCOAPODS.md"
   },
   {
    "pod": "StripePayments",
@@ -5720,7 +5908,9 @@
    },
    "quote": "Our last CocoaPods release of the Stripe iOS SDK, 26.15.0, shipped October 19, 2026. Going forward, we'll publish new features and fixes only through Swift Package Manager and XCFrameworks",
    "quote_url": "https://github.com/stripe/stripe-ios/blob/master/MIGRATING-COCOAPODS.md",
-   "note": null
+   "note": null,
+   "reason": "Going forward, we'll publish new features and fixes only through Swift Package Manager and XCFrameworks, because CocoaPods trunk becomes read-only on December 2, 2026.",
+   "reason_url": "https://github.com/stripe/stripe-ios/blob/master/MIGRATING-COCOAPODS.md"
   },
   {
    "pod": "StripePaymentSheet",
@@ -5781,7 +5971,9 @@
    },
    "quote": "Our last CocoaPods release of the Stripe iOS SDK, 26.15.0, shipped October 19, 2026. Going forward, we'll publish new features and fixes only through Swift Package Manager and XCFrameworks",
    "quote_url": "https://github.com/stripe/stripe-ios/blob/master/MIGRATING-COCOAPODS.md",
-   "note": null
+   "note": null,
+   "reason": "Going forward, we'll publish new features and fixes only through Swift Package Manager and XCFrameworks, because CocoaPods trunk becomes read-only on December 2, 2026.",
+   "reason_url": "https://github.com/stripe/stripe-ios/blob/master/MIGRATING-COCOAPODS.md"
   },
   {
    "pod": "StripePaymentsUI",
@@ -5842,7 +6034,9 @@
    },
    "quote": "Our last CocoaPods release of the Stripe iOS SDK, 26.15.0, shipped October 19, 2026. Going forward, we'll publish new features and fixes only through Swift Package Manager and XCFrameworks",
    "quote_url": "https://github.com/stripe/stripe-ios/blob/master/MIGRATING-COCOAPODS.md",
-   "note": null
+   "note": null,
+   "reason": "Going forward, we'll publish new features and fixes only through Swift Package Manager and XCFrameworks, because CocoaPods trunk becomes read-only on December 2, 2026.",
+   "reason_url": "https://github.com/stripe/stripe-ios/blob/master/MIGRATING-COCOAPODS.md"
   },
   {
    "pod": "StripeUICore",
@@ -5903,7 +6097,9 @@
    },
    "quote": "Our last CocoaPods release of the Stripe iOS SDK, 26.15.0, shipped October 19, 2026. Going forward, we'll publish new features and fixes only through Swift Package Manager and XCFrameworks",
    "quote_url": "https://github.com/stripe/stripe-ios/blob/master/MIGRATING-COCOAPODS.md",
-   "note": null
+   "note": null,
+   "reason": "Going forward, we'll publish new features and fixes only through Swift Package Manager and XCFrameworks, because CocoaPods trunk becomes read-only on December 2, 2026.",
+   "reason_url": "https://github.com/stripe/stripe-ios/blob/master/MIGRATING-COCOAPODS.md"
   },
   {
    "pod": "SuperwallKit",
@@ -5959,7 +6155,9 @@
    },
    "quote": "Removes CocoaPods support, since CocoaPods no longer accepts new versions. 4.18.3 is the last version there",
    "quote_url": "https://github.com/superwall/Superwall-iOS/releases/tag/4.20.0",
-   "note": null
+   "note": null,
+   "reason": "Removes CocoaPods support, since CocoaPods no longer accepts new versions.",
+   "reason_url": "https://github.com/superwall/Superwall-iOS/releases/tag/4.20.0"
   },
   {
    "pod": "SwiftFormat",
@@ -6035,7 +6233,9 @@
    },
    "quote": "As of 0.64.0, the repository no longer includes a prebuilt binary, and new releases are no longer distributed through CocoaPods.",
    "quote_url": "https://github.com/nicklockwood/SwiftFormat/blob/0.64.8/README.md",
-   "note": null
+   "note": null,
+   "reason": null,
+   "reason_url": null
   },
   {
    "pod": "SwiftProtobuf",
@@ -6086,7 +6286,9 @@
    },
    "quote": "Remove CocoaPods support",
    "quote_url": "https://github.com/apple/swift-protobuf/releases/tag/1.43.0",
-   "note": null
+   "note": null,
+   "reason": null,
+   "reason_url": null
   },
   {
    "pod": "TeadsSDK",
@@ -6127,7 +6329,9 @@
    },
    "quote": "CocoaPods Trunk is read-only, so 6.3.0 is not published there. Use Swift Package Manager, or install the pods from the repository tag",
    "quote_url": "https://github.com/teads/TeadsSDK-iOS/releases/tag/6.3.0",
-   "note": null
+   "note": null,
+   "reason": null,
+   "reason_url": null
   },
   {
    "pod": "TelemetryDeck",
@@ -6178,7 +6382,9 @@
    },
    "quote": "Swift Package Manager (CocoaPods is not supported)",
    "quote_url": "https://github.com/TelemetryDeck/SwiftSDK/blob/3.0.2/README.md",
-   "note": null
+   "note": null,
+   "reason": null,
+   "reason_url": null
   }
  ]
 }
