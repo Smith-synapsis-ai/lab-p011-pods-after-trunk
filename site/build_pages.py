@@ -228,7 +228,8 @@ def pods_route(r) -> str:
 
 def stopped(t) -> str:
     """Where a failed test stopped, in CocoaPods' own words."""
-    m = re.search(r"None of your spec sources contain a spec satisfying the dependenc(?:y|ies): `[^`]+`|\[!\] .+", t["route"]["log"])
+    log = t["route"]["log"]
+    m = re.search(r"None of your spec sources contain a spec satisfying the dependenc(?:y|ies): `[^`]+`", log) or re.search(r"\[!\] .+", log)
     more = " So the new version needs another pod that we could not find, on trunk or in the same repository." if m and m[0].startswith("None") else ""
     return f"<p>It stopped with: <code>{esc(m[0])}</code>.{more}</p>" if m else ""
 
