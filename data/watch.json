@@ -1,5 +1,9 @@
 {
- "about": "Pods this project follows, with the vendor repository of each, and what each vendor says about CocoaPods (hand-written, every quote is checked by tools/collect.py). looked: the day we searched the README, the changelog and the last releases of a vendor and found no statement. CC0.",
+ "about": "Pods this project follows, with the vendor repository of each, and what each vendor says about CocoaPods (hand-written, every quote is checked by tools/collect.py). looked: the day we searched the README, the changelog and the last releases of a vendor and found no statement. CC0. dependencies: pods that others need and trunk no longer gets, with the repository of their vendor (tools/install_test.py takes a line from there).",
+ "dependencies": {
+  "AppCheckCore": "google/app-check",
+  "GoogleAdsOnDeviceConversion": "googleads/google-ads-on-device-conversion-ios-sdk"
+ },
  "vendors": {
   "adjust/ios_sdk": {
    "quote": "CocoaPods trunk is read-only since 2nd December 2026, so this version is not published there. Use Swift Package Manager (recommended) or Carthage.",

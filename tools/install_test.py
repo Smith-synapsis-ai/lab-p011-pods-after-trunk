@@ -28,7 +28,7 @@ import time
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from collect import ROOT, podspec_at  # noqa: E402
+from collect import ROOT, bare, key, ls_tags, podspec_at  # noqa: E402
 
 ROUTES = ("git", "podspec", "git-documented", "vendor-source")
 TRUNK = "https://cdn.cocoapods.org/"
@@ -75,7 +75,25 @@ def helper(name, want, r, rows):
     o = rows.get(root)
     if o and o["route"] in ("git", "podspec", "git-documented") and (not want or o["newest"]["version"] in want):
         return spec_line(o["repo"], o["newest"]["tag"], o["podspec"], root)
+    repo = json.loads((ROOT / "data/watch.json").read_text())["dependencies"].get(root)
+    if repo:      # its own vendor repository: the newest tag that fits and has a podspec with that version
+        for tag in sorted((t for t in ls_tags(repo) if key(t) and fits(want, t)), key=key, reverse=True)[:3]:
+            spec = podspec_at(repo, tag, root)
+            if spec and spec["names_version"] == bare(tag):
+                return spec_line(repo, tag, spec, root)
     return None
+
+
+def fits(want: str, tag: str) -> bool:
+    """Is this version right for `Name (~> 12.1)`? Knows ~>, = and >=; anything else: no."""
+    v = key(tag) + (0,) * (4 - len(key(tag)))
+    for op, x in re.findall(r"([~<>=]+) ([\d.]+)", want):
+        k = tuple(int(n) for n in x.split("."))
+        low = k + (0,) * (4 - len(k))
+        ok = {"=": v == low, ">=": v >= low, "~>": v >= low and v[:len(k) - 1] == k[:-1], "<": v < low}.get(op)
+        if not ok:
+            return False
+    return bool(re.search(r"\d", want))
 
 
 def try_route(r, rows, work):

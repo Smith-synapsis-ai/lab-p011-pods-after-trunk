@@ -7,6 +7,7 @@ from unittest import mock
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import collect as c  # noqa: E402
+import install_test as i  # noqa: E402
 
 
 def behind(pod="A", trunk="1.0.0", versions=("1.1.0", "1.2.0"), **more):
@@ -64,6 +65,13 @@ class Collect(unittest.TestCase):
         self.assertEqual(c.route_of({"route": "git-documented"}, spec, "v2.0.0"), "git-documented")
         self.assertEqual(c.route_of({}, spec, "v2.1.0"), "other-version")
         self.assertEqual(c.route_of({}, {**spec, "source": "download"}, "v2.0.0"), "podspec")
+
+    def test_fits(self):
+        want = "AppCheckCore (~> 12.1)"
+        self.assertEqual([t for t in ("11.3.2", "12.0.0", "12.1.0", "12.4.1", "13.0.0") if i.fits(want, t)], ["12.1.0", "12.4.1"])
+        self.assertEqual([t for t in ("3.7.0", "3.8.0", "3.8.2", "3.9.0") if i.fits("X (~> 3.8.0)", t)], ["3.8.0", "3.8.2"])
+        self.assertTrue(i.fits("X (= 1.1.0)", "v1.1.0") and i.fits("X (>= 8.1.5, < 9.0)", "8.1.6"))
+        self.assertFalse(i.fits("X (= 1.1.0)", "1.1.1") or i.fits("X (>= 8.1.5, < 9.0)", "9.0.0") or i.fits("X", "1.0"))
 
 
 if __name__ == "__main__":
