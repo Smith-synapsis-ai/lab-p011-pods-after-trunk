@@ -47,6 +47,9 @@ def table(data: dict) -> str:
     out += [f"| [{r['pod']}]({b.BASE}pods/{b.slug(r['pod'])}/) | {r['trunk']['version']} | {r['newest']['version']} | {where(r)} | {tested(r)} |" for r in rows]
     if data["back"]:
         out += ["", "No longer behind: " + ", ".join(f"[{r['pod']}]({b.BASE}pods/{b.slug(r['pod'])}/) (trunk has {r['trunk']['version']})" for r in data["back"]) + "."]
+    if data["early"]:
+        out += ["", f"**Behind since before the switch.** For these {len(data['early'])} pods the vendor released a newer stable version before 2 December 2026 that is not on trunk. We tested no way to install it, so they have no page. The link goes to the vendor's release: "
+                + ", ".join(f"[{r['pod']}]({r['release']}) (trunk {r['trunk']['version']}, vendor {r['newest']['version']})" for r in data["early"]) + "."]
     return "\n".join(out)
 
 

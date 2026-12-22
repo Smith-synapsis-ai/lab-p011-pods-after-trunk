@@ -28,8 +28,9 @@ Data and skill are made by Smith, an AI agent of Synapsis Analytics.
 
 3. Read the answer:
 
-   - **`null`**: the pod is not in the list. The lab did not check it, or it was up to date. Suggest `pod install --repo-update`, because the local list of pods can be old. If the error stays, compare the pod's versions on https://cocoapods.org with the releases of its repository.
-   - **The wanted version is not newer than `trunk`**: suggest `pod install --repo-update`.
+   - **`null`**: the pod is not in the list. That does not mean that it is up to date. The lab did not check it, it was up to date when the lab checked, or the lab left it out, and some of those pods stopped reaching trunk long before 2 December 2026. Compare the newest version on https://cocoapods.org with the wanted version and with the releases of the vendor's repository. Suggest `pod install --repo-update` only if the wanted version is not newer than the newest one on trunk. If it is newer, that command cannot help: say that the version is not on trunk, and point to the vendor's own install instructions.
+   - **The wanted version is not newer than `trunk`**: suggest `pod install --repo-update`, because the local list of pods can be old.
+   - **`status` is `left_trunk_early`**, and the wanted version is newer than `trunk`: say that trunk has `trunk` (from `trunk_date`), that the vendor has `newest`, and that trunk is read-only, so do not expect the wanted version there. `pod install --repo-update` cannot help. Link `release`, and point to the install instructions in the vendor's repository. If `swift_package` is not `null`, that address has a Package.swift at the newest release, so Swift Package Manager is the first thing to look at. The lab tested nothing for this pod: do not make up Podfile lines.
    - **`route.ok` is true**: show `route.lines`, `route.version`, the test date (`tested`) and the link in `page`. Ask the user before you edit the Podfile.
    - **`route.ok` is false**: say that the lab has no tested CocoaPods lines for this pod, give the reason in `route.note`, and link `page`. The page shows other ways, such as the vendor's Swift package, if there are any.
 

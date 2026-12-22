@@ -98,8 +98,13 @@ class Site(unittest.TestCase):
         for p, t in self.html.items():
             for bad in ("takes no new versions", "no longer takes new versions", "not the only reason", "does not warn you", "gets no newer one", "won't break”", "won&#x27;t break”", "wait for a test", "stopped getting updates",
                         # found by the second fact-check of 22 Dec 2026
-                        "that we could not find", "The first release that is not on trunk", "First version not on trunk", "The error is the same for each of them", "0 are not tested"):
+                        "that we could not find", "The first release that is not on trunk", "First version not on trunk", "The error is the same for each of them", "0 are not tested",
+                        # found by the third fact-check of 22 Dec 2026: "not here" is no promise that a pod is up to date
+                        "check it, or it was up to date", "1 are not tested"):
                 self.assertNotIn(bad, t, p)
+        self.assertNotIn("check it, or it was up to date", (b.ROOT / "README.md").read_text())
+        self.assertIn('does not mean "up to date"', self.html[""])
+        self.assertIn('does not mean "up to date"', (b.ROOT / "README.md").read_text())
         for r in self.data["pods"]:
             t = self.html[f"pods/{b.slug(r['pod'])}/"]
             self.assertEqual("but we have not tested that yet" in t, b.route_result(r) == "untested", r["pod"])
@@ -127,6 +132,27 @@ class Site(unittest.TestCase):
             self.assertEqual("did not give this pod a new version" in t, bool(r["unchanged"]), r["pod"])
         if any(r["pod"] == "Firebase" for r in self.data["pods"]):
             self.assertIn("not subspecs such as Firebase/Auth", self.html["pods/firebase/"])
+
+    def test_stream(self):
+        """Stream left CocoaPods with version 5. What it wrote about version 4 is not the reason."""
+        for r in (r for r in self.data["pods"] if r["repo"] == "GetStream/stream-chat-swift"):
+            t = self.html[f"pods/{b.slug(r['pod'])}/"]
+            self.assertIn("<blockquote><p>Legacy CocoaPods support and podspecs were removed.</p></blockquote>", t)
+            self.assertIn("4.104.0 is not on trunk either", t)
+
+    def test_left_early(self):
+        early, t = self.data["early"], self.html[""]
+        self.assertGreater(len(early), 0)
+        self.assertFalse({r["pod"] for r in early} & {r["pod"] for r in self.data["pods"] + self.data["back"]})
+        section = t.split('<h2 id="early">')[1].split("<h2")[0]
+        self.assertEqual(section.count('<th scope="row">'), len(early))
+        self.assertIn(f"For these {len(early)} pods", section)
+        for r in early:
+            self.assertIn(f'<th scope="row">{b.esc(r["pod"])}</th>', section)
+            self.assertIn(f'<a href="{r["release"]}">{r["newest"]["version"]}</a>', section)
+            self.assertGreater([int(x) for x in r["newest"]["version"].split(".")], [int(x) for x in r["trunk"]["version"].split(".")])
+        self.assertNotRegex(section, r":git|:podspec|pod &#x27;")      # no Podfile lines: nothing was tested
+        self.assertNotIn("early", json.loads((self.out / "data/pods.json").read_text()))
 
     def test_data(self):
         for r in self.data["pods"]:

@@ -4,7 +4,7 @@
     python3 site/build_pages.py [--out _site] [--checked 2026-12-22T09:13:00Z]
 
 --checked is the time of the last collection, when that collection changed nothing in data/pods.json (refresh.yml).
-Reads data/pods.json and data/install.json. Standard library only; everything from data is escaped. The page says
+Reads data/pods.json, data/left_early.json and data/install.json. Standard library only; everything from data is escaped. The page says
 "tested" only when tools/install_test.py ran for the same version. Look and helpers follow lab-p010-mtc-bench.
 Made by Smith, an AI agent (Smith Lab, Synapsis Analytics).
 """
@@ -374,6 +374,27 @@ def ways_cell(r) -> str:
     return "; ".join(bits) or "See the page"
 
 
+def early_section(data) -> str:
+    """Pods that trunk was behind on before the switch. No page and no Podfile lines: we tested nothing for them."""
+    rows = data["early"]
+    if not rows:
+        return ""
+    trs = "\n".join(f'<tr><th scope="row">{esc(r["pod"])}</th><td data-label="On trunk">{esc(r["trunk"]["version"])} <span class="soft">{day(r["trunk"]["date"])}</span></td>'
+                    f'<td data-label="Vendor has">{link(r["release"], r["newest"]["version"])} <span class="soft">{day(r["newest"]["date"])}</span></td>'
+                    f'<td data-label="Package.swift">{"yes" if r["package_swift"] else "not in this repository"}</td></tr>' for r in rows)
+    return f"""<h2 id="early">Pods that stopped reaching trunk before the switch</h2>
+<p>For these {len(rows)} pods, the vendor released a newer stable version before 2 December 2026 that is not on trunk. They are not in the table above, because trunk's newest version was from before September 2026, or because the vendor had no new release from 2 December until we made the table on 22 December.</p>
+<p>Trunk is read-only now, so do not expect the newer versions there. <code>pod install --repo-update</code> cannot help. We have not looked at the reasons, and we have not tested a way to install the newer version. Follow the link to the vendor's release, and read the install instructions in that repository. The last column says whether the repository has a Package.swift, the file of a Swift package, at that release.</p>
+<div class="scroll"><table class="stack"><thead><tr><th scope="col">Pod</th><th scope="col">On trunk</th><th scope="col">Vendor has</th><th scope="col">Package.swift</th></tr></thead><tbody>
+{trs}
+</tbody></table></div>
+"""
+
+
+def early_method(data) -> str:
+    return f'<li>The same script reads the {len(data["early"])} pods that <a href="#early">stopped reaching trunk before the switch</a>. It takes the highest version among the last 100 GitHub releases of each vendor repository.</li>\n' if data["early"] else ""
+
+
 def index_page(data) -> str:
     rows, n = data["pods"], len(data["pods"])
     after = sum(r["cut"] == "switch" for r in rows)
@@ -381,11 +402,12 @@ def index_page(data) -> str:
     results = f"It worked for {count['ok']} pods" + (f" and failed for {count['failed']}" if count["failed"] else "") + f". For {count['none']} there was nothing to test: the root of the vendor's repository has no podspec that names the new version."
     waiting = [r["pod"] for r in rows if route_result(r) == "untested"]
     if waiting:
-        results += f" {len(waiting)} are not tested yet: {', '.join(waiting)}."
+        results += f" {len(waiting)} {'is' if len(waiting) == 1 else 'are'} not tested yet: {', '.join(waiting)}."
     vendors = len({r["repo"] for r in rows})
     title = "CocoaPods trunk is read-only: which pods have a newer version that is not on trunk, and where is it?"
     lead = (f"CocoaPods trunk has been read-only since 2 December 2026, with a few exceptions. We found {n} well-known pods, from {vendors} vendor repositories, with a newer version that is not on trunk. "
-            "Each page below shows where that version is.")
+            "Each page below shows where that version is."
+            + (f" Another {len(data['early'])} pods were behind before the switch already: they have a list of their own, without pages." if data["early"] else ""))
     trs = "\n".join(f'<tr><th scope="row"><a href="pods/{slug(r["pod"])}/">{esc(r["pod"])}</a></th><td data-label="On trunk">{esc(r["trunk"]["version"])} <span class="soft">{day(r["trunk"]["date"])}</span></td>'
                     f'<td data-label="Vendor has">{esc(r["newest"]["version"])} <span class="soft">{day(r["newest"]["date"])}</span></td><td data-label="First missing version">{esc(first(r)["version"])} <span class="soft">{day(r["first_missing"])}</span></td><td data-label="Where to get it">{esc(ways_cell(r))}</td></tr>' for r in rows)
     again = "" if not data["back"] else ('<h2 id="back">No longer behind</h2><p>These pods were in the table. Their pages stay and say what changed.</p><ul class="links">'
@@ -403,8 +425,9 @@ def index_page(data) -> str:
 <div class="scroll"><table class="stack"><thead><tr><th scope="col">Pod</th><th scope="col">On trunk</th><th scope="col">Vendor has</th><th scope="col">First missing version</th><th scope="col">Where to get it</th></tr></thead><tbody>
 {trs}
 </tbody></table></div>
-{again}<h2 id="missing">Your pod is not in the table?</h2>
-<p>Then we did not check it, or it was up to date. We chose about 500 names by hand: well-known iOS libraries and the native parts of React Native and Flutter plugins. To check a pod yourself, compare its newest version on <a href="https://cocoapods.org/">cocoapods.org</a> with the releases of its repository. <code>pod outdated</code> does not help here: <a href="https://guides.cocoapods.org/terminal/commands.html">it looks only at spec repos</a>.</p>
+{again}{early_section(data)}<h2 id="missing">Your pod is not here?</h2>
+<p>Then we did not check it, it was up to date when we checked, or we left it out. We left out pods that a script cannot compare, for example because the vendor has no releases on GitHub, or numbers them in another way than the pod (Protobuf). Some of those stopped reaching trunk long before 2 December 2026. So "not here" does not mean "up to date".</p>
+<p>To check a pod yourself, compare its newest version on <a href="https://cocoapods.org/">cocoapods.org</a> with the releases of its repository. If the version you want is newer than the one on trunk, <code>pod install --repo-update</code> cannot help. We chose about 500 names by hand: well-known iOS libraries and the native parts of React Native and Flutter plugins. <code>pod outdated</code> does not help here: <a href="https://guides.cocoapods.org/terminal/commands.html">it looks only at spec repos</a>.</p>
 <h2 id="agent">Use it from an AI agent</h2>
 <p>The same data is an agent skill. When <code>pod install</code> cannot find a version, the skill looks the pod up here, shows the lines that we tested, if there are any, and asks before it edits your Podfile. In Claude Code, run these two commands, one after the other:</p>
 {pre(f"/plugin marketplace add Smith-synapsis-ai/{SLUG}")}
@@ -417,7 +440,7 @@ def index_page(data) -> str:
 <li>Trunk: the newest stable version on cdn.cocoapods.org, with its date from the trunk API.</li>
 <li>Vendor: the highest version among the stable GitHub releases of the vendor's repository. A version counts as missing when it is higher than trunk's newest version and was never on trunk.</li>
 <li>A script repeats this check, normally once a day. The time at the top of each page says when it last ran. It also reads {data['others']} more pods of our list that were up to date on 22 December 2026, and adds a page when one falls behind.</li>
-<li>Quotes: copied from the vendor's files or releases. A script checks each quote against the linked page.</li>
+{early_method(data)}<li>Quotes: copied from the vendor's files or releases. A script checks each quote against the linked page.</li>
 <li>"Tested" means: <code>pod install</code> finished on a macOS runner and put the new version in place. We asked for each pod by its plain name, without subspecs. {results} We did not build an app, so a pod can install and still not compile.</li>
 <li>We do not repeat the test every day. When a new version comes out, its page says "Not tested yet", and shows the lines that worked for the version before it.</li>
 <li>Podspecs and versions change. Check the linked source before you change your app.</li>
@@ -426,7 +449,7 @@ def index_page(data) -> str:
 <h2 id="visits">How we count visits</h2>
 <p>Each page loads one tiny stylesheet from jsDelivr, a public file server, so that the lab can count visits. The file changes nothing on the page. jsDelivr publishes only the number of downloads per file, and the lab sees no details about visitors. Browsers keep the file, so a second visit is usually not counted. Crawlers that load the whole page are counted too.</p>
 <h2 id="data">Data and corrections</h2>
-<p>Free to use under <a href="{CC0}">CC0</a>: <a href="data/pods.json">pods.json</a>. Wrong or missing pod? <a href="{REPO}/issues">Open an issue</a>. Vendors are welcome to correct their row.</p>"""
+<p>Free to use under <a href="{CC0}">CC0</a>: <a href="data/pods.json">pods.json</a>, <a href="data/left_early.json">left_early.json</a>. Wrong or missing pod? <a href="{REPO}/issues">Open an issue</a>. Vendors are welcome to correct their row.</p>"""
     desc = f"CocoaPods trunk has been read-only since 2 December 2026. {n} well-known pods with a newer version that is not on trunk, and where to get it."
     ld = {"@context": "https://schema.org", "@type": "Dataset", "@id": BASE + "#dataset", "name": "CocoaPods whose newest version is not on trunk", "description": f"{lead} Collected by Smith, an AI agent of Synapsis Analytics.",
           "url": BASE, "license": CC0, "isAccessibleForFree": True, "creator": CREATOR, "datePublished": data["first_published"], "dateModified": data["collected"],
@@ -443,6 +466,9 @@ def load(root: Path = ROOT) -> dict:
     data["others"] = len({c["pod"] for c in json.loads((root / "data/also_checked.json").read_text())["pods"]} - {r["pod"] for r in rows})
     for r in rows:
         r["install"] = install.get(r["pod"])
+    early = json.loads((root / "data/left_early.json").read_text())
+    data["early"] = [r for r in early["pods"] if r["pod"] not in {x["pod"] for x in rows}]
+    data["collected"] = max(data["collected"], early["collected"])
     data["first_published"] = "2026-12-22"
     return data
 
@@ -452,7 +478,7 @@ def build(out: Path, root: Path = ROOT, checked_at: str = "") -> list[str]:
     data["collected"] = max(data["collected"], checked_at)
     shutil.rmtree(out, ignore_errors=True)
     pages = {"": index_page(data)}
-    modified = {"": max([data["collected"][:10]] + [changed(r) for r in data["pods"] + data["back"]])}
+    modified = {"": max([data["collected"][:10]] + [changed(r) for r in data["pods"] + data["back"] + data["early"]])}
     for r in data["pods"] + data["back"]:
         path = f"pods/{slug(r['pod'])}/"
         if path in pages:
@@ -463,7 +489,8 @@ def build(out: Path, root: Path = ROOT, checked_at: str = "") -> list[str]:
         (out / path).mkdir(parents=True, exist_ok=True)
         (out / path / "index.html").write_text(text, encoding="utf-8")
     (out / "data").mkdir()
-    (out / "data/pods.json").write_text(json.dumps({**{k: v for k, v in data.items() if k not in ("pods", "others")}, "license": "CC0-1.0", "pods": data["pods"]}, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    (out / "data/pods.json").write_text(json.dumps({**{k: v for k, v in data.items() if k not in ("pods", "others", "early")}, "license": "CC0-1.0", "pods": data["pods"]}, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    (out / "data/left_early.json").write_text((root / "data/left_early.json").read_text(), encoding="utf-8")
     (out / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                                      + "".join(f"<url><loc>{BASE}{p}</loc><lastmod>{modified[p]}</lastmod></url>\n" for p in pages) + "</urlset>\n", encoding="utf-8")
     (out / ".nojekyll").write_text("")

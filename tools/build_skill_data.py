@@ -22,10 +22,11 @@ OUT = "skill-data/install.json"
 TRUNK = "https://cdn.cocoapods.org/"      # install_test.py puts this source line after the vendor's
 ABOUT = ("CocoaPods whose newest version was not on trunk when we listed them. trunk and newest: the newest stable version on trunk and in the vendor's repository. "
          "tested: the day we last ran pod install for this pod on a macOS runner; null = never. route.ok: pod install with route.lines (and platform :ios, '18.0' and use_frameworks!) put route.version in place that day. We built no app. "
-         "route.note: why there are no lines. page: the reasons and the sources. Made by Smith, an AI agent of Synapsis Analytics. CC0.")
+         "route.note: why there are no lines. status left_trunk_early: trunk was behind on this pod before it became read-only; release is the vendor's newest release, and swift_package its address if that release has a Package.swift. We tested nothing for these. page: the reasons and the sources. Made by Smith, an AI agent of Synapsis Analytics. CC0.")
 NOTES = {"none": "The root of the vendor's repository has no podspec that names the newest version, so there was nothing to test.",
          "untested": "The vendor's podspec for the newest version is not tested yet. The page has the lines to try.",
          "failed": "pod install with the vendor's podspec for the newest version did not finish in our test.",
+         "left_trunk_early": "The vendor released a newer version before the switch of 2 December 2026, and it is not on trunk. Trunk is read-only now. We have not tested a way to install it. See the vendor's release and its install instructions.",
          "back": "Not behind any more: we know no stable release of the vendor that is newer than trunk."}
 
 
@@ -46,9 +47,15 @@ def entry(r: dict) -> dict:
     return {"trunk": trunk, "newest": r["newest"]["version"], "tested": t["tested"] if t else None, "route": route, "page": f"{b.BASE}pods/{b.slug(r['pod'])}/"}
 
 
+def early(r: dict) -> dict:
+    """A pod that stopped reaching trunk before the switch. route is there for copies of the skill that do not know status."""
+    return {"status": "left_trunk_early", "trunk": r["trunk"]["version"], "trunk_date": r["trunk"]["date"], "newest": r["newest"]["version"], "newest_date": r["newest"]["date"], "release": r["release"],
+            "swift_package": f"https://github.com/{r['repo']}" if r["package_swift"] else None, "tested": None, "route": {"ok": False, "lines": [], "note": NOTES["left_trunk_early"]}, "page": f"{b.BASE}#early"}
+
+
 def build(data: dict) -> dict:
-    rows = sorted(data["pods"] + data["back"], key=lambda r: r["pod"].lower())
-    return {"about": ABOUT, "pods": {r["pod"]: entry(r) for r in rows}}
+    pods = {r["pod"]: entry(r) for r in data["pods"] + data["back"]} | {r["pod"]: early(r) for r in data["early"]}
+    return {"about": ABOUT, "pods": {k: pods[k] for k in sorted(pods, key=str.lower)}}
 
 
 def text(out: dict) -> str:
