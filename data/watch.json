@@ -65,7 +65,8 @@
   "firebase/firebase-ios-sdk": {
    "quote": "New versions of the Firebase Apple SDK will no longer be published to CocoaPods after October 2026.",
    "quote_url": "https://github.com/firebase/firebase-ios-sdk/blob/13.3.0/README.md",
-   "note": "Google's guide for leaving CocoaPods: https://firebase.google.com/docs/ios/cocoapods-deprecation"
+   "note": "Google's guide for leaving CocoaPods: https://firebase.google.com/docs/ios/cocoapods-deprecation",
+   "count_from": "13.0.0"
   },
   "flarelane/FlareLane-iOS-SDK": {
    "quote": "CocoaPods trunk stopped accepting new versions on 2026-12-02, so FlareLane 1.12.1 and later are published here.",

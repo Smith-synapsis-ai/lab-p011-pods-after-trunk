@@ -143,7 +143,8 @@ def row(w: dict, v: dict, f: dict) -> dict:
     pod, repo, t = w["pod"], w["repo"], trunk(w["pod"])
     on_trunk = {key(x) for x in t.pop("all") if key(x)}
     top = key(t["version"])
-    new = sorted((x for x in f["tags"] if key(x) > top and key(x) not in on_trunk and x in f["rel"] and not f["rel"][x]["prerelease"]), key=key)
+    low = key(v["count_from"]) if v.get("count_from") else top      # for vendors whose patch releases do not change every pod
+    new = sorted((x for x in f["tags"] if key(x) > top and key(x) >= low and key(x) not in on_trunk and x in f["rel"] and not f["rel"][x]["prerelease"]), key=key)
     r = {"pod": pod, "trunk": t, "repo": repo}
     if not new:
         return {**r, "state": "same"}
