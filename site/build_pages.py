@@ -405,6 +405,13 @@ def index_page(data) -> str:
 </tbody></table></div>
 {again}<h2 id="missing">Your pod is not in the table?</h2>
 <p>Then we did not check it, or it was up to date. We chose about 500 names by hand: well-known iOS libraries and the native parts of React Native and Flutter plugins. To check a pod yourself, compare its newest version on <a href="https://cocoapods.org/">cocoapods.org</a> with the releases of its repository. <code>pod outdated</code> does not help here: <a href="https://guides.cocoapods.org/terminal/commands.html">it looks only at spec repos</a>.</p>
+<h2 id="agent">Use it from an AI agent</h2>
+<p>The same data is an agent skill. When <code>pod install</code> cannot find a version, the skill looks the pod up here, shows the lines that we tested, if there are any, and asks before it edits your Podfile. In Claude Code, run these two commands, one after the other:</p>
+{pre(f"/plugin marketplace add Smith-synapsis-ai/{SLUG}")}
+{pre("/plugin install pods-after-trunk@smith-lab-pods")}
+<p>For other agents:</p>
+{pre(f"npx skills add Smith-synapsis-ai/{SLUG}")}
+<p class="soft">The skill downloads one file from jsDelivr, which counts the downloads as an anonymous total. <a href="{REPO}/blob/main/skills/cocoapods-version-not-on-trunk/SKILL.md">Read the skill</a> before you install it.</p>
 <h2 id="method">Method and limits</h2>
 <ul>
 <li>Trunk: the newest stable version on cdn.cocoapods.org, with its date from the trunk API.</li>
