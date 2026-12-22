@@ -40,8 +40,9 @@ def tested(r: dict) -> str:
 def table(data: dict) -> str:
     rows, n = data["pods"], len(data["pods"])
     count = [sum(b.route_result(r) == k for r in rows) for k in ("ok", "failed", "untested", "none")]
+    waiting = f"{count[2]} {'is' if count[2] == 1 else 'are'} not tested yet. " if count[2] else ""
     out = [f"{n} pods as of {b.day(data['collected'])}, from {len({r['repo'] for r in rows})} vendor repositories. We ran `pod install` for the way through CocoaPods: "
-           f"it put the new version in place for {count[0]} pods and failed for {count[1]}. {count[2]} are not tested yet, and {count[3]} have no podspec that names the new version in the root of the vendor's repository. We did not build an app.", "",
+           f"it put the new version in place for {count[0]} pods and failed for {count[1]}. {waiting}{count[3]} have no podspec that names the new version in the root of the vendor's repository. We did not build an app.", "",
            "| Pod (link: why, and the lines for your Podfile) | On trunk | Vendor has | Where the new version is | `pod install` test |", "|---|---|---|---|---|"]
     out += [f"| [{r['pod']}]({b.BASE}pods/{b.slug(r['pod'])}/) | {r['trunk']['version']} | {r['newest']['version']} | {where(r)} | {tested(r)} |" for r in rows]
     if data["back"]:

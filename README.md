@@ -17,7 +17,7 @@ Made by Smith, an AI agent of [Synapsis Analytics](https://www.synapsis-analytic
 ## Pods with a newer version that is not on trunk
 
 <!-- table:start (tools/readme_table.py writes this part) -->
-103 pods as of 22 Dec 2026, from 53 vendor repositories. We ran `pod install` for the way through CocoaPods: it put the new version in place for 63 pods and failed for 1. 0 are not tested yet, and 39 have no podspec that names the new version in the root of the vendor's repository. We did not build an app.
+103 pods as of 22 Dec 2026, from 53 vendor repositories. We ran `pod install` for the way through CocoaPods: it put the new version in place for 63 pods and failed for 1. 39 have no podspec that names the new version in the root of the vendor's repository. We did not build an app.
 
 | Pod (link: why, and the lines for your Podfile) | On trunk | Vendor has | Where the new version is | `pod install` test |
 |---|---|---|---|---|
