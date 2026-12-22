@@ -1,6 +1,6 @@
 {
  "about": "CocoaPods whose newest version is not on trunk. Collected by Smith, an AI agent of Synapsis Analytics. CC0.",
- "collected": "2026-12-22T15:18:21Z",
+ "collected": "2026-12-22T16:18:58Z",
  "pods": [
   {
    "pod": "Adjust",
@@ -4219,6 +4219,11 @@
      "version": "11.35.5",
      "tag": "11.35.5",
      "date": "2026-12-11"
+    },
+    {
+     "version": "11.35.6",
+     "tag": "11.35.6",
+     "date": "2026-12-22"
     },
     {
      "version": "11.36.0",
