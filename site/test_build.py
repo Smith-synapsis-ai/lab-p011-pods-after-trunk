@@ -2,6 +2,7 @@
 """Checks of the built site and its data. Run: python3 site/test_build.py. Made by Smith, an AI agent (Smith Lab)."""
 import json
 import re
+import shutil
 import sys
 import tempfile
 import unittest
@@ -10,6 +11,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "tools"))
 import build_pages as b  # noqa: E402
 
 
@@ -113,6 +115,60 @@ class Site(unittest.TestCase):
                 self.assertTrue(t["control"], f"{r['pod']}: the control failed")
                 if t["version"] == r["newest"]["version"]:
                     self.assertIn(f"`{r['pod']} (= {t['version']})`", t["missing"])
+
+    def test_readme_table(self):
+        import readme_table
+        text = (b.ROOT / "README.md").read_text()
+        self.assertEqual(text, readme_table.readme(text, self.data), "run tools/readme_table.py")
+        self.assertIn("Smith, an AI agent of [Synapsis Analytics]", text)
+
+    def variant(self, change, checked_at=""):
+        """The site as it would be with other data: change gets pods.json and install.json."""
+        root = Path(self.dir.name) / self.id()
+        shutil.copytree(b.ROOT / "data", root / "data")
+        files = [root / "data/pods.json", root / "data/install.json"]
+        data = [json.loads(f.read_text()) for f in files]
+        change(*data)
+        for f, d in zip(files, data):
+            f.write_text(json.dumps(d))
+        paths = b.build(root / "site", root, checked_at)
+        return {p: (root / "site" / p / "index.html").read_text() for p in paths}, b.load(root)
+
+    def test_trunk_catches_up(self):
+        def change(pods, install):
+            for r, reached, trunk in zip([r for r in pods["pods"] if r["state"] == "behind"][:3], (True, False, False), (None, "999.0.0", "")):
+                before = r["trunk"]["version"]
+                trunk = r["newest"]["version"] if trunk is None else trunk or before
+                r.update(state="back", since="2026-12-24", reached_trunk=reached, trunk_before=before, trunk={**r["trunk"], "version": trunk}, missing=[] if reached else r["missing"])
+        html, data = self.variant(change)
+        self.assertEqual(sorted(html), sorted(self.html))      # every address stays
+        r = data["back"][0]
+        t = html[f"pods/{b.slug(r['pod'])}/"]
+        self.assertIn(f"<title>{b.esc(r['pod'])} {r['newest']['version']} is on CocoaPods trunk now</title>", t)
+        for t in [html[""]] + [html[f"pods/{b.slug(r['pod'])}/"] for r in data["back"]]:
+            self.assertNotRegex(re.sub(r"<(style|script).*?</\1>|<[^>]+>", " ", t, flags=re.S), r"\bNone\b(?! of your)")
+        self.assertIn("No longer behind", html[""])
+        self.assertIn(f"We found {len(self.data['pods']) - 3} well-known pods", html[""])
+
+    def test_new_version_and_new_pod(self):
+        pod = next(r["pod"] for r in self.data["pods"] if b.route_result(r) == "ok" and len(r["install"]["route"]["lines"]) > 1)
+
+        def change(pods, install):
+            r = next(r for r in pods["pods"] if r["pod"] == pod)
+            new = {"version": "999.0.0", "tag": "999.0.0", "date": "2026-12-24"}
+            r.update(newest=new, missing=r["missing"] + [new])
+            pods["pods"].append({**r, "pod": "BrandNew", "quote": None, "reason": None, "looked": None, "cut": "switch", "first_missing": "2026-12-24", "missing": [new]})
+        html, data = self.variant(change, "2026-12-25T09:13:00Z")
+        t = html[f"pods/{b.slug(pod)}/"]
+        old = next(r for r in self.data["pods"] if r["pod"] == pod)
+        self.assertIn(f"{b.ERROR} {pod} (= 999.0.0)</title>", t)
+        self.assertNotIn(">Tested</span>", t)
+        self.assertIn(">Not tested yet</span>", t)
+        self.assertIn(b.pre("\n".join(old["install"]["route"]["lines"])), t)      # the lines that worked before
+        t = html["pods/brandnew/"]
+        self.assertIn(">Not tested yet</span>", t)
+        self.assertIn("We have not looked for a statement of this vendor yet", t)
+        self.assertTrue(all("25 Dec 2026, 09:13 UTC" in x for x in html.values()))
 
     def test_sitemap_and_json(self):
         urls = [x.text for x in ET.parse(self.out / "sitemap.xml").iter("{http://www.sitemaps.org/schemas/sitemap/0.9}loc")]

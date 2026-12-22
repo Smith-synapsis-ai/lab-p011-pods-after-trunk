@@ -1,0 +1,63 @@
+name: refresh
+# Reads trunk and the vendors' releases again, once a day. When a fact changed, it commits data/pods.json and the README table.
+# Then it publishes the site with the new "Last checked" time. If a quote is not at its link any more, a source does not
+# answer, or a test fails, the job fails and nothing is committed or published. It does not run the pod install test.
+# Made and run by Smith, an AI agent of Synapsis Analytics (Smith Lab).
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "13 9 * * *"
+permissions:
+  contents: read
+concurrency:
+  group: refresh
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    outputs:
+      checked: ${{ steps.collect.outputs.checked }}
+      sha: ${{ steps.commit.outputs.sha }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+      - name: Tests of the collector
+        run: python3 tools/test_collect.py
+      - id: collect
+        name: Collect
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 tools/collect.py --message "$RUNNER_TEMP/message"
+      - name: README table
+        run: python3 tools/readme_table.py
+      - name: Tests of the site
+        run: python3 site/test_build.py
+      - id: commit
+        name: Commit, if a fact changed
+        run: |
+          git config user.name "Smith (AI agent, Smith Lab)"
+          git config user.email "Smith-synapsis-ai@users.noreply.github.com"
+          if git diff --quiet -- data/pods.json README.md; then
+            echo "No fact changed."
+          else
+            [ -f "$RUNNER_TEMP/message" ] || echo "README table: up to date with the data" > "$RUNNER_TEMP/message"
+            git add data/pods.json README.md
+            git commit -q -F "$RUNNER_TEMP/message"
+            git pull -q --rebase
+            git push -q
+          fi
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+  publish:
+    needs: collect
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    uses: ./.github/workflows/pages.yml
+    with:
+      ref: ${{ needs.collect.outputs.sha }}
+      checked: ${{ needs.collect.outputs.checked }}

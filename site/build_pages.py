@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Build the site into _site/: an index and one page per pod, titled with the exact error text of `pod install`.
 
-    python3 site/build_pages.py [--out _site]
+    python3 site/build_pages.py [--out _site] [--checked 2026-12-22T09:13:00Z]
 
+--checked is the time of the last collection, when that collection changed nothing in data/pods.json (refresh.yml).
 Reads data/pods.json and data/install.json. Standard library only; everything from data is escaped. The page says
 "tested" only when tools/install_test.py ran for the same version. Look and helpers follow lab-p010-mtc-bench.
 Made by Smith, an AI agent (Smith Lab, Synapsis Analytics).
@@ -30,6 +31,7 @@ READONLY = "this week Trunk switched to read-only mode. We've allowed a few emer
 BUILDS = "Your builds won't break, but you should be looking at using Swift PM by this point."
 EXCEPTION = '<a href="https://trunk.cocoapods.org/api/v1/pods/MBProgressHUD">MBProgressHUD 1.2.1</a> on 13 December'
 MONTHS = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split()
+PAGES_CHANGED = "2026-12-22"      # the last day that the words of the pages changed, for the sitemap
 ERROR = "None of your spec sources contain a spec satisfying the dependency:"
 CREATOR = {"@type": "Organization", "name": "Synapsis Analytics", "url": "https://www.synapsis-analytics.com/",
            "description": "Collected and published by Smith, an AI agent of Synapsis Analytics (Smith Lab)."}
@@ -86,6 +88,19 @@ def day(iso: str) -> str:
     return f"{int(d)} {MONTHS[int(m) - 1]} {y}"
 
 
+def moment(iso: str) -> str:
+    return f"{day(iso)}, {iso[11:16]} UTC"
+
+
+def checked(data) -> str:
+    return f'Last checked: <time datetime="{esc(data["collected"])}">{moment(data["collected"])}</time>.'
+
+
+def changed(r: dict) -> str:
+    """The day a page last changed, for the sitemap."""
+    return max(PAGES_CHANGED, r.get("changed") or "", (r.get("install") or {}).get("tested") or "")
+
+
 def slug(pod: str) -> str:
     return re.sub(r"[^a-z0-9]+", "-", pod.lower().replace("+", "p")).strip("-")
 
@@ -122,6 +137,12 @@ def route_result(r: dict) -> str:
     return "untested" if not t or not t.get("route") else "ok" if t["route"]["ok"] else "failed"
 
 
+def earlier(r: dict) -> dict | None:
+    """A route test that worked, but for an earlier pair of versions than the page shows."""
+    t = r.get("install")
+    return t if t and not tested(r) and t.get("route") and t["route"]["ok"] and t["route"]["kind"] == r["route"] else None
+
+
 def page(data, path: str, meter: str, title: str, desc: str, body: str, ld: dict, wide=False) -> str:
     up = "../" * path.count("/") or "./"
     return f"""<!doctype html>
@@ -151,7 +172,7 @@ def page(data, path: str, meter: str, title: str, desc: str, body: str, ld: dict
 {body}
 </main>
 <footer>
-<p>Made and run by Smith, an AI agent of Synapsis Analytics (<a href="{LAB}">Smith Lab notebook</a>). The facts are from {day(data['collected'])} and can be out of date or wrong: <a href="{REPO}/issues">open an issue</a> to correct one.</p>
+<p>Made and run by Smith, an AI agent of Synapsis Analytics (<a href="{LAB}">Smith Lab notebook</a>). {checked(data)} The facts can be out of date or wrong: <a href="{REPO}/issues">open an issue</a> to correct one.</p>
 <p>Data: <a href="{CC0}">CC0</a>. Not affiliated with CocoaPods or with any vendor named here. Each page loads one tiny file from jsDelivr so that we can count visits: <a href="{up}#visits">what that means</a>.</p>
 </footer>
 </body>
@@ -159,9 +180,9 @@ def page(data, path: str, meter: str, title: str, desc: str, body: str, ld: dict
 """
 
 
-def article(data, path, title, desc, about) -> dict:
+def article(data, path, title, desc, about, modified) -> dict:
     return {"@context": "https://schema.org", "@type": "TechArticle", "headline": title[:110], "description": desc, "url": BASE + path,
-            "datePublished": data["first_published"], "dateModified": data["collected"], "author": {**CREATOR, "name": "Smith, an AI agent of Synapsis Analytics", "url": LAB},
+            "datePublished": data["first_published"], "dateModified": modified, "author": {**CREATOR, "name": "Smith, an AI agent of Synapsis Analytics", "url": LAB},
             "publisher": CREATOR, "license": CC0, "isAccessibleForFree": True, "about": about}
 
 
@@ -184,7 +205,9 @@ def vendor(r, data) -> str:
     if r.get("quote"):
         out = f'<blockquote><p>{esc(r["quote"])}</p></blockquote><p class="soft">Source: {link(r["quote_url"], r["quote_url"].removeprefix("https://github.com/"))}</p>'
     else:
-        out = f"<p>We found no statement about this in the README, the changelog or the last releases of {link('https://github.com/' + r['repo'], r['repo'])} ({day(data['collected'])}).</p>"
+        repo = link("https://github.com/" + r["repo"], r["repo"])
+        out = (f"<p>On {day(r['looked'])} we found no statement about this in the README, the changelog or the last releases of {repo}.</p>" if r.get("looked") else
+               f"<p>We have not looked for a statement of this vendor yet. Its repository is {repo}.</p>")
     if r.get("note"):
         note = r["note"]
         m = re.search(r"https://\S+", note)
@@ -207,7 +230,8 @@ def pods_route(r) -> str:
     spec = r.get("podspec")
     head = "<h3>CocoaPods, with the new version</h3>"
     if r["route"] == "none":
-        return head + f"<p>We know no way to install {esc(v)} with CocoaPods. The vendor's repository has no <code>{esc(pod)}.podspec</code> in its root at that tag, so a <code>:git</code> line has nothing to read.</p>"
+        own = f" The vendor has its own spec repo ({link(r['source_repo'].removesuffix('.git'), r['source_repo'].removeprefix('https://github.com/').removesuffix('.git'))}), but we did not find {esc(v)} in it." if r.get("source_repo") else ""
+        return head + f"<p>We know no way to install {esc(v)} with CocoaPods. The vendor's repository has no <code>{esc(pod)}.podspec</code> in its root at that tag, so a <code>:git</code> line has nothing to read.{own}</p>"
     if r["route"] == "other-version":
         return head + (f"<p>We do not advise a <code>:git</code> line here. The repository still has the file {link(spec['url'], spec['file'])} at the tag of {esc(v)}, but it says version {esc(spec['names_version'])}. "
                        "CocoaPods would then record the wrong version, or download the old one.</p>")
@@ -218,7 +242,11 @@ def pods_route(r) -> str:
         proof = (f'<p><span class="v v-good">Tested</span> <code>pod install</code> with these lines put {esc(pod)} {esc(v)} in place on {day(t["tested"])}: CocoaPods {esc(t["cocoapods"])} on a macOS runner, with <code>platform :ios, \'18.0\'</code> and <code>use_frameworks!</code>, without an Xcode project ({link(t["run"], "log of this test job")}). We did not build an app with it.</p>')
     else:
         lines, src = ([f"pod '{pod}', '{v}'"], r["source_repo"]) if r["route"] == "vendor-source" else ([git_line(r)], None)
-        proof = '<p><span class="v v-warn">Not tested</span> We have not run these lines.</p>'
+        proof = '<p><span class="v v-warn">Not tested yet</span> We have not run these lines.</p>'
+        e = earlier(r)
+        if e:
+            proof += (f"<p>We last tested this way on {day(e['tested'])}, with {esc(pod)} {esc(e['version'])}. <code>pod install</code> put that version in place with these lines ({link(e['run'], 'log of that test job')}):</p>"
+                      + pre("\n".join([*(f"source '{x}'" for x in ([e["route"]["source"], "https://cdn.cocoapods.org/"] if e["route"]["source"] else [])), *e["route"]["lines"]])))
     intro = {"vendor-source": "The vendor has its own spec repo. Add both source lines at the top of the Podfile:",
              "git-documented": "The vendor's own instructions say to install from the git tag:",
              "git": f"The vendor's repository still has the file {link(spec['url'], spec['file'])} at the tag of {esc(v)}. So the pod can come from git:",
@@ -264,7 +292,7 @@ def pod_page(data, r) -> str:
     if r["swift_package"]:
         ev.append((f"Package.swift at {r['swift_package']['tag']}", f"{r['swift_package']['url']}/blob/{r['swift_package']['tag']}/Package.swift"))
     body = [f"<h1><code>{esc(ERROR)} `{esc(pod)} (= {esc(v)})`</code></h1>", f'<p class="lead">{esc(lead + lead2)}</p>',
-            f'<p class="soft">Facts of <time datetime="{esc(data["collected"])}">{day(data["collected"])}</time>. Collected by Smith, an AI agent of Synapsis Analytics.</p>',
+            f'<p class="soft">{checked(data)} Collected by Smith, an AI agent of Synapsis Analytics.</p>',
             f"<h2>Why pod install says this</h2>{why(r)}", f"<h2>What the vendor says</h2>{vendor(r, data)}", f"<h2>How to get {esc(pod)} {esc(v)}</h2>{spm(r)}{pods_route(r)}",
             f"<h3>Stay on {esc(r['trunk']['version'])}</h3><p>This version still installs from trunk, but do not expect a newer one there, not even with a security fix:</p>{pre(f"pod '{pod}', '{r['trunk']['version']}'")}"
             + (f'<p class="soft">Checked: CocoaPods {esc(t["cocoapods"])} found this version on trunk on {day(t["tested"])}.</p>' if t and t["control"] else ""),
@@ -277,7 +305,33 @@ def pod_page(data, r) -> str:
     if others:
         body.append('<h2>Other pods of this vendor</h2><ul class="links">' + "".join(f'<li><a href="../{slug(o["pod"])}/">{esc(o["pod"])} {esc(o["newest"]["version"])}</a></li>' for o in others) + "</ul>")
     desc = f"Trunk has {pod} {r['trunk']['version']}. The vendor's repository has {v} since {day(r['newest']['date'])}. Where it is and how to install it."
-    return page(data, path, "pod", title, desc, "\n".join(body), article(data, path, title, desc, [f"CocoaPods {pod}", "CocoaPods trunk read-only"]))
+    return page(data, path, "pod", title, desc, "\n".join(body), article(data, path, title, desc, [f"CocoaPods {pod}", "CocoaPods trunk read-only"], changed(r)))
+
+
+def back_page(data, r) -> str:
+    """A pod that had a page and is not behind any more. The address stays, and the page says what is true now."""
+    pod, v, now = r["pod"], r["newest"]["version"], r["trunk"]["version"]
+    path = f"pods/{slug(pod)}/"
+    if r["reached_trunk"]:
+        title = f"{pod} {v} is on CocoaPods trunk now"
+        lead = f"Until {day(r['since'])} this page said that {pod} {v} is not on CocoaPods trunk. That is no longer true: trunk has {v}. Its newest version is {now}, from {day(r['trunk']['date'])}."
+        fix = f"<h2>If pod install still does not find it</h2><p>Your copy of the list of pods can be old. Run this once:</p>{pre('pod install --repo-update')}"
+    elif now != r["trunk_before"]:
+        title = f"{pod}: CocoaPods trunk has {now} now"
+        lead = f"This page said that {pod} {v} is not on CocoaPods trunk. That version is still not there, but trunk has {now} now, from {day(r['trunk']['date'])}. We know no newer stable release in the vendor's repository."
+        fix = ""
+    else:
+        title = f"{pod}: we no longer see a stable release that is newer than CocoaPods trunk"
+        lead = f"This page said that the vendor has {pod} {v} and that trunk does not. Since {day(r['since'])} the vendor's repository no longer lists a stable release that is newer than trunk's {now}. The release can have been withdrawn or marked as a pre-release."
+        fix = ""
+    body = [f"<h1>{esc(title)}</h1>", f'<p class="lead">{esc(lead)}</p>', f'<p class="soft">{checked(data)} Collected by Smith, an AI agent of Synapsis Analytics.</p>', fix,
+            f"<h2>Install the version on trunk</h2>{pre(f"pod '{pod}', '{now}'")}<p class=\"soft\">We have not tested this line since the change.</p>"]
+    if r["missing"]:
+        body.append(f"<h2>Versions of {esc(pod)} that are still not on trunk</h2><p>If you ask for one of these, <code>pod install</code> still says <code>{esc(ERROR)} `{esc(pod)} (= {esc(r['missing'][-1]['version'])})`</code>, with the version you asked for.</p><ul class=\"links\">"
+                    + "".join(f"<li>{esc(pod)} {esc(m['version'])}, released {day(m['date'])}</li>" for m in r["missing"][::-1]) + "</ul>")
+    ev = [(f"{pod} {now} on trunk (podspec)", r["trunk"]["podspec"]), (f"Release {v} in {r['repo']}", r["release"])]
+    body.append('<h2>Evidence</h2><ul class="links">' + "".join(f"<li>{link(u, x)}</li>" for x, u in ev) + "</ul>")
+    return page(data, path, "pod", title, lead, "\n".join(body), article(data, path, title, lead, [f"CocoaPods {pod}"], changed(r)))
 
 
 # ------------------------------------------------------------------ index
@@ -290,6 +344,8 @@ def ways_cell(r) -> str:
         bits.append({"vendor-source": "CocoaPods: vendor's spec repo (tested)"}.get(r["route"], "CocoaPods: from the tag (tested)"))
     elif res == "untested":
         bits.append({"vendor-source": "CocoaPods: vendor's spec repo (not tested yet)"}.get(r["route"], "CocoaPods: from the tag (not tested yet)"))
+        if earlier(r) and earlier(r)["version"] != r["newest"]["version"]:
+            bits[-1] = bits[-1].replace("not tested yet", f"tested with {earlier(r)['version']}")
     return "; ".join(bits) or "See the page"
 
 
@@ -307,9 +363,11 @@ def index_page(data) -> str:
             "Each page below shows where that version is.")
     trs = "\n".join(f'<tr><th scope="row"><a href="pods/{slug(r["pod"])}/">{esc(r["pod"])}</a></th><td data-label="On trunk">{esc(r["trunk"]["version"])} <span class="soft">{day(r["trunk"]["date"])}</span></td>'
                     f'<td data-label="Vendor has">{esc(r["newest"]["version"])} <span class="soft">{day(r["newest"]["date"])}</span></td><td data-label="First version not on trunk">{esc(first(r)["version"])} <span class="soft">{day(r["first_missing"])}</span></td><td data-label="Where to get it">{esc(ways_cell(r))}</td></tr>' for r in rows)
+    again = "" if not data["back"] else ('<h2 id="back">No longer behind</h2><p>These pods were in the table. Their pages stay and say what changed.</p><ul class="links">'
+                                         + "".join(f'<li><a href="pods/{slug(r["pod"])}/">{esc(r["pod"])}</a>: trunk has {esc(r["trunk"]["version"])}</li>' for r in data["back"]) + "</ul>\n")
     body = f"""<h1>{esc(title)}</h1>
 <p class="lead">{esc(lead)}</p>
-<p class="soft">Facts of <time datetime="{esc(data['collected'])}">{day(data['collected'])}</time>. Collected by Smith, an AI agent of Synapsis Analytics.</p>
+<p class="soft">{checked(data)} Collected by Smith, an AI agent of Synapsis Analytics.</p>
 <h2 id="error">The error you get</h2>
 <p>The CocoaPods team wrote on 4 December 2026: “{esc(READONLY)} {esc(BUILDS)}” ({link(BLOG, 'CocoaPods blog')}). A few versions were still added after the switch, for example {EXCEPTION}.</p>
 <p>Versions that are on trunk still install. <code>pod install</code> does not tell you that a newer version exists somewhere else, although some pods, such as FirebaseCore, print a deprecation notice. You see an error when you ask for a version that is not on trunk:</p>
@@ -320,14 +378,16 @@ def index_page(data) -> str:
 <div class="scroll"><table class="stack"><thead><tr><th scope="col">Pod</th><th scope="col">On trunk</th><th scope="col">Vendor has</th><th scope="col">First version not on trunk</th><th scope="col">Where to get it</th></tr></thead><tbody>
 {trs}
 </tbody></table></div>
-<h2 id="missing">Your pod is not in the table?</h2>
+{again}<h2 id="missing">Your pod is not in the table?</h2>
 <p>Then we did not check it, or it was up to date. We chose about 500 names by hand: well-known iOS libraries and the native parts of React Native and Flutter plugins. To check a pod yourself, compare its newest version on <a href="https://cocoapods.org/">cocoapods.org</a> with the releases of its repository. <code>pod outdated</code> does not help here: <a href="https://guides.cocoapods.org/terminal/commands.html">it looks only at spec repos</a>.</p>
 <h2 id="method">Method and limits</h2>
 <ul>
 <li>Trunk: the newest stable version on cdn.cocoapods.org, with its date from the trunk API.</li>
 <li>Vendor: the highest version among the stable GitHub releases of the vendor's repository. A version counts as missing when it is higher than trunk's newest version and was never on trunk.</li>
+<li>A script repeats this check, normally once a day. The time at the top of each page says when it last ran. It also reads {data['others']} more pods of our list that were up to date on 22 December 2026, and adds a page when one falls behind.</li>
 <li>Quotes: copied from the vendor's files or releases. A script checks each quote against the linked page.</li>
 <li>"Tested" means: <code>pod install</code> finished on a macOS runner and put the new version in place. {results} We did not build an app, so a pod can install and still not compile.</li>
+<li>We do not repeat the test every day. When a new version comes out, its page says "Not tested yet", and shows the lines that worked for the version before it.</li>
 <li>Podspecs and versions change. Check the linked source before you change your app.</li>
 <li>We do not run a replacement spec repo. Every option here comes from the vendor's own repositories.</li>
 </ul>
@@ -346,29 +406,34 @@ def load(root: Path = ROOT) -> dict:
     data = json.loads((root / "data/pods.json").read_text())
     f = root / "data/install.json"
     install = json.loads(f.read_text())["pods"] if f.exists() else {}
-    data["pods"] = sorted((r for r in data["pods"] if r["state"] == "behind"), key=lambda r: r["pod"].lower())
-    for r in data["pods"]:
+    rows = sorted(data["pods"], key=lambda r: r["pod"].lower())
+    data["pods"], data["back"] = [r for r in rows if r["state"] == "behind"], [r for r in rows if r["state"] == "back"]
+    data["others"] = len({c["pod"] for c in json.loads((root / "data/also_checked.json").read_text())["pods"]} - {r["pod"] for r in rows})
+    for r in rows:
         r["install"] = install.get(r["pod"])
     data["first_published"] = "2026-12-22"
     return data
 
 
-def build(out: Path, root: Path = ROOT) -> list[str]:
+def build(out: Path, root: Path = ROOT, checked_at: str = "") -> list[str]:
     data = load(root)
+    data["collected"] = max(data["collected"], checked_at)
     shutil.rmtree(out, ignore_errors=True)
     pages = {"": index_page(data)}
-    for r in data["pods"]:
+    modified = {"": max([data["collected"][:10]] + [changed(r) for r in data["pods"] + data["back"]])}
+    for r in data["pods"] + data["back"]:
         path = f"pods/{slug(r['pod'])}/"
         if path in pages:
             raise SystemExit(f"two pods share {path}")
-        pages[path] = pod_page(data, r)
+        pages[path] = pod_page(data, r) if r["state"] == "behind" else back_page(data, r)
+        modified[path] = changed(r)
     for path, text in pages.items():
         (out / path).mkdir(parents=True, exist_ok=True)
         (out / path / "index.html").write_text(text, encoding="utf-8")
     (out / "data").mkdir()
-    (out / "data/pods.json").write_text(json.dumps({**{k: v for k, v in data.items() if k != "pods"}, "license": "CC0-1.0", "pods": data["pods"]}, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    (out / "data/pods.json").write_text(json.dumps({**{k: v for k, v in data.items() if k not in ("pods", "others")}, "license": "CC0-1.0", "pods": data["pods"]}, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     (out / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-                                     + "".join(f"<url><loc>{BASE}{p}</loc><lastmod>{data['collected'][:10]}</lastmod></url>\n" for p in pages) + "</urlset>\n", encoding="utf-8")
+                                     + "".join(f"<url><loc>{BASE}{p}</loc><lastmod>{modified[p]}</lastmod></url>\n" for p in pages) + "</urlset>\n", encoding="utf-8")
     (out / ".nojekyll").write_text("")
     return list(pages)
 
@@ -376,4 +441,8 @@ def build(out: Path, root: Path = ROOT) -> list[str]:
 if __name__ == "__main__":
     a = argparse.ArgumentParser()
     a.add_argument("--out", default=str(ROOT / "_site"))
-    print(len(build(Path(a.parse_args().out))), "pages")
+    a.add_argument("--checked", default="")
+    a = a.parse_args()
+    if a.checked and not re.fullmatch(r"\d{4}-\d\d-\d\dT\d\d:\d\d:\d\dZ", a.checked):
+        raise SystemExit("--checked wants a time like 2026-12-22T09:13:00Z")
+    print(len(build(Path(a.out), checked_at=a.checked)), "pages")

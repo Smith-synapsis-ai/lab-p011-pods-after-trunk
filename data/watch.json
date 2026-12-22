@@ -1,5 +1,5 @@
 {
- "about": "Pods this project follows, with the vendor repository of each, and what each vendor says about CocoaPods (hand-written, every quote is checked by tools/collect.py). CC0.",
+ "about": "Pods this project follows, with the vendor repository of each, and what each vendor says about CocoaPods (hand-written, every quote is checked by tools/collect.py). looked: the day we searched the README, the changelog and the last releases of a vendor and found no statement. CC0.",
  "vendors": {
   "adjust/ios_sdk": {
    "quote": "CocoaPods trunk is read-only since 2nd December 2026, so this version is not published there. Use Swift Package Manager (recommended) or Carthage.",
@@ -9,7 +9,9 @@
    "quote": "CocoaPods is no longer supported. 5.27.0 is the last version available on CocoaPods.",
    "quote_url": "https://github.com/Adyen/adyen-ios/blob/5.28.0/README.md"
   },
-  "AgoraIO/AgoraRtcEngine_iOS": {},
+  "AgoraIO/AgoraRtcEngine_iOS": {
+   "looked": "2026-12-22"
+  },
   "amplitude/Amplitude-Swift": {
    "quote": "build: retire CocoaPods distribution (#476)",
    "quote_url": "https://github.com/amplitude/Amplitude-Swift/commit/158a1cc83d"
@@ -18,7 +20,9 @@
    "quote": "build: retire CocoaPods distribution (#125)",
    "quote_url": "https://github.com/amplitude/AmplitudeSessionReplay-iOS/commits/main/AmplitudeSessionReplay.podspec"
   },
-  "appcues/appcues-ios-sdk": {},
+  "appcues/appcues-ios-sdk": {
+   "looked": "2026-12-22"
+  },
   "apple/swift-protobuf": {
    "quote": "Remove CocoaPods support",
    "quote_url": "https://github.com/apple/swift-protobuf/releases/tag/1.43.0"
@@ -27,7 +31,9 @@
    "quote": "Starting with version 7.1.0, we no longer publish the AppMetrica SDK to the public CocoaPods Trunk. Use Swift Package Manager to install these versions.",
    "quote_url": "https://github.com/appmetrica/appmetrica-sdk-ios/blob/7.1.0/README.md"
   },
-  "AppsFlyerSDK/AppsFlyerFramework": {},
+  "AppsFlyerSDK/AppsFlyerFramework": {
+   "looked": "2026-12-22"
+  },
   "auth0/JWTDecode.swift": {
    "quote": "CocoaPods support has effectively stopped. New releases of JWTDecode.swift are no longer published to CocoaPods",
    "quote_url": "https://github.com/auth0/JWTDecode.swift/blob/4.1.0/README.md"
@@ -36,17 +42,23 @@
    "quote": "CocoaPods support has been discontinued. All new releases are available only through Swift Package Manager and Carthage.",
    "quote_url": "https://github.com/auth0/SimpleKeychain/blob/1.4.0/README.md"
   },
-  "BranchMetrics/ios-branch-deep-linking-attribution": {},
+  "BranchMetrics/ios-branch-deep-linking-attribution": {
+   "looked": "2026-12-22"
+  },
   "braze-inc/braze-swift-sdk": {
    "quote": "Discontinues support for CocoaPods. New releases, including this one, are no longer published to the CocoaPods trunk registry.",
    "quote_url": "https://github.com/braze-inc/braze-swift-sdk/releases/tag/20.0.0"
   },
-  "bugsnag/bugsnag-cocoa": {},
+  "bugsnag/bugsnag-cocoa": {
+   "looked": "2026-12-22"
+  },
   "customerio/customerio-ios": {
    "quote": "CocoaPods support ended with 5.3.2. Later versions are released only as a Swift package",
    "quote_url": "https://github.com/customerio/customerio-ios/blob/5.6.2/README.md"
   },
-  "DataDog/dd-sdk-ios": {},
+  "DataDog/dd-sdk-ios": {
+   "looked": "2026-12-22"
+  },
   "emartech/ios-emarsys-sdk": {
    "quote": "CocoaPods trunk has become read-only, so new versions of the Emarsys SDK are no longer published there. The last version available on CocoaPods trunk will not receive any updates.",
    "quote_url": "https://github.com/emartech/ios-emarsys-sdk/blob/3.11.0/README.md",
@@ -84,12 +96,16 @@
    "quote_url": "https://github.com/GetStream/stream-chat-swift/releases/tag/4.104.0",
    "note": "Stream also released 4.104.0 on 14 Dec 2026, for apps that stay on version 4. It is not on trunk either."
   },
-  "google/GoogleUtilities": {},
+  "google/GoogleUtilities": {
+   "looked": "2026-12-22"
+  },
   "google/GTMAppAuth": {
    "quote": "GTMAppAuth 6.0.0 is the last version published to CocoaPods; future releases are distributed through Swift Package Manager only.",
    "quote_url": "https://github.com/google/GTMAppAuth/blob/6.1.0/README.md"
   },
-  "grpc/grpc-ios": {},
+  "grpc/grpc-ios": {
+   "looked": "2026-12-22"
+  },
   "intercom/intercom-ios": {
    "spm": "https://github.com/intercom/intercom-ios-sp",
    "quote": "CocoaPods support is deprecated. We no longer publish new versions to the CocoaPods trunk, which became read-only on 2 December 2026.",
@@ -173,10 +189,15 @@
    "route": "git-documented"
   },
   "Pushwoosh/pushwoosh-ios-sdk": {
-   "spm": "https://github.com/Pushwoosh/Pushwoosh-XCFramework"
+   "spm": "https://github.com/Pushwoosh/Pushwoosh-XCFramework",
+   "looked": "2026-12-22"
   },
-  "razorpay/razorpay-pod": {},
-  "reown-com/reown-swift": {},
+  "razorpay/razorpay-pod": {
+   "looked": "2026-12-22"
+  },
+  "reown-com/reown-swift": {
+   "looked": "2026-12-22"
+  },
   "revenuecat/purchases-hybrid-common": {
    "quote": "Starting with 21.0.0, PHC stops publishing PurchasesHybridCommon and PurchasesHybridCommonUI to CocoaPods trunk.",
    "quote_url": "https://github.com/RevenueCat/purchases-hybrid-common/blob/22.2.0/CHANGELOG.md"
@@ -208,7 +229,9 @@
    "quote": "Swift Package Manager (CocoaPods is not supported)",
    "quote_url": "https://github.com/TelemetryDeck/SwiftSDK/blob/3.0.2/README.md"
   },
-  "Tencent/MMKV": {},
+  "Tencent/MMKV": {
+   "looked": "2026-12-22"
+  },
   "urbanairship/ios-library": {
    "quote": "CocoaPods is no longer supported as of SDK 21.0.",
    "quote_url": "https://github.com/urbanairship/ios-library/blob/21.3.0/README.md",

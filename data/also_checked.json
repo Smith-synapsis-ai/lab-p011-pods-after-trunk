@@ -1,0 +1,681 @@
+{
+ "about": "Pods from the same hand-chosen list that were up to date on 22 December 2026: trunk's newest version was the newest version tag of the repository. tools/collect.py reads them again on every run and adds a page when a newer stable release is not on trunk. CC0.",
+ "pods": [
+  {
+   "pod": "Ably",
+   "repo": "ably/ably-cocoa"
+  },
+  {
+   "pod": "Adyen3DS2",
+   "repo": "adyen/adyen-3ds2-ios"
+  },
+  {
+   "pod": "AEPAnalytics",
+   "repo": "adobe/aepsdk-analytics-ios"
+  },
+  {
+   "pod": "AEPAssurance",
+   "repo": "adobe/aepsdk-assurance-ios"
+  },
+  {
+   "pod": "AEPCore",
+   "repo": "adobe/aepsdk-core-ios"
+  },
+  {
+   "pod": "AEPEdge",
+   "repo": "adobe/aepsdk-edge-ios"
+  },
+  {
+   "pod": "AEPMessaging",
+   "repo": "adobe/aepsdk-messaging-ios"
+  },
+  {
+   "pod": "AEPServices",
+   "repo": "adobe/aepsdk-core-ios"
+  },
+  {
+   "pod": "AFNetworking",
+   "repo": "AFNetworking/AFNetworking"
+  },
+  {
+   "pod": "Alamofire",
+   "repo": "Alamofire/Alamofire"
+  },
+  {
+   "pod": "Alamofire-SwiftyJSON",
+   "repo": "SwiftyJSON/Alamofire-SwiftyJSON"
+  },
+  {
+   "pod": "AlamofireImage",
+   "repo": "Alamofire/AlamofireImage"
+  },
+  {
+   "pod": "Amplitude",
+   "repo": "amplitude/Amplitude-iOS"
+  },
+  {
+   "pod": "AnalyticsConnector",
+   "repo": "amplitude/analytics-connector-ios"
+  },
+  {
+   "pod": "AppLovinSDK",
+   "repo": "AppLovin/AppLovin-MAX-Swift-Package"
+  },
+  {
+   "pod": "Atributika",
+   "repo": "psharanda/Atributika"
+  },
+  {
+   "pod": "AWSAppSync",
+   "repo": "awslabs/aws-mobile-appsync-sdk-ios"
+  },
+  {
+   "pod": "AWSCognitoIdentityProvider",
+   "repo": "aws-amplify/aws-sdk-ios"
+  },
+  {
+   "pod": "AWSCore",
+   "repo": "aws-amplify/aws-sdk-ios"
+  },
+  {
+   "pod": "AWSIoT",
+   "repo": "aws-amplify/aws-sdk-ios"
+  },
+  {
+   "pod": "AWSLogs",
+   "repo": "aws-amplify/aws-sdk-ios"
+  },
+  {
+   "pod": "AWSMobileClient",
+   "repo": "aws-amplify/aws-sdk-ios"
+  },
+  {
+   "pod": "AWSPinpoint",
+   "repo": "aws-amplify/aws-sdk-ios"
+  },
+  {
+   "pod": "AWSS3",
+   "repo": "aws-amplify/aws-sdk-ios"
+  },
+  {
+   "pod": "BraintreeDropIn",
+   "repo": "braintree/braintree-ios-drop-in"
+  },
+  {
+   "pod": "BugsnagPerformance",
+   "repo": "bugsnag/bugsnag-cocoa-performance"
+  },
+  {
+   "pod": "BulletinBoard",
+   "repo": "alexaubry/BulletinBoard"
+  },
+  {
+   "pod": "Cartography",
+   "repo": "robb/Cartography"
+  },
+  {
+   "pod": "CocoaAsyncSocket",
+   "repo": "robbiehanson/CocoaAsyncSocket"
+  },
+  {
+   "pod": "CocoaLumberjack",
+   "repo": "CocoaLumberjack/CocoaLumberjack"
+  },
+  {
+   "pod": "CoinbaseWalletSDK",
+   "repo": "MobileWalletProtocol/wallet-mobile-sdk"
+  },
+  {
+   "pod": "ConfigCat",
+   "repo": "configcat/swift-sdk"
+  },
+  {
+   "pod": "ConsentViewController",
+   "repo": "SourcePointUSA/ios-cmp-app"
+  },
+  {
+   "pod": "Cosmos",
+   "repo": "evgenyneu/Cosmos"
+  },
+  {
+   "pod": "CropViewController",
+   "repo": "TimOliver/TOCropViewController"
+  },
+  {
+   "pod": "CryptoSwift",
+   "repo": "krzyzanowskim/CryptoSwift"
+  },
+  {
+   "pod": "CTAssetsPickerController",
+   "repo": "chiunam/CTAssetsPickerController"
+  },
+  {
+   "pod": "DeviceKit",
+   "repo": "devicekit/DeviceKit"
+  },
+  {
+   "pod": "DGCharts",
+   "repo": "danielgindi/Charts"
+  },
+  {
+   "pod": "Down",
+   "repo": "johnxnguyen/Down"
+  },
+  {
+   "pod": "DZNEmptyDataSet",
+   "repo": "dzenbot/DZNEmptyDataSet"
+  },
+  {
+   "pod": "Eureka",
+   "repo": "xmartlabs/Eureka"
+  },
+  {
+   "pod": "FLAnimatedImage",
+   "repo": "Flipboard/FLAnimatedImage"
+  },
+  {
+   "pod": "FMDB",
+   "repo": "ccgus/fmdb"
+  },
+  {
+   "pod": "Frames",
+   "repo": "checkout/frames-ios"
+  },
+  {
+   "pod": "FSCalendar",
+   "repo": "WenchaoD/FSCalendar"
+  },
+  {
+   "pod": "GCDWebServer",
+   "repo": "swisspol/GCDWebServer"
+  },
+  {
+   "pod": "Glassfy",
+   "repo": "glassfy/ios-sdk"
+  },
+  {
+   "pod": "Google-Mobile-Ads-SDK",
+   "repo": "googleads/swift-package-manager-google-mobile-ads"
+  },
+  {
+   "pod": "GoogleDataTransport",
+   "repo": "google/GoogleDataTransport"
+  },
+  {
+   "pod": "GoogleSignIn",
+   "repo": "google/GoogleSignIn-iOS"
+  },
+  {
+   "pod": "GoogleUserMessagingPlatform",
+   "repo": "googleads/swift-package-manager-google-user-messaging-platform"
+  },
+  {
+   "pod": "GrowingTextView",
+   "repo": "KennethTsang/GrowingTextView"
+  },
+  {
+   "pod": "GTMSessionFetcher",
+   "repo": "google/gtm-session-fetcher"
+  },
+  {
+   "pod": "Hero",
+   "repo": "HeroTransitions/Hero"
+  },
+  {
+   "pod": "HXPhotoPicker",
+   "repo": "SilenceLove/HXPhotoPicker"
+  },
+  {
+   "pod": "IGListDiffKit",
+   "repo": "Instagram/IGListKit"
+  },
+  {
+   "pod": "IGListKit",
+   "repo": "Instagram/IGListKit"
+  },
+  {
+   "pod": "iOSMcuManagerLibrary",
+   "repo": "nordicsemi/IOS-nRF-Connect-Device-Manager"
+  },
+  {
+   "pod": "iProov",
+   "repo": "iProov/ios"
+  },
+  {
+   "pod": "IQKeyboardManagerSwift",
+   "repo": "hackiftekhar/IQKeyboardManager"
+  },
+  {
+   "pod": "Iterable-iOS-SDK",
+   "repo": "Iterable/iterable-swift-sdk"
+  },
+  {
+   "pod": "JOSESwift",
+   "repo": "airsidemobile/JOSESwift"
+  },
+  {
+   "pod": "JPush",
+   "repo": "jpush/jpush-sdk"
+  },
+  {
+   "pod": "JTAppleCalendar",
+   "repo": "patchthecode/JTAppleCalendar"
+  },
+  {
+   "pod": "JWPlayerKit",
+   "repo": "jwplayer/JWPlayerKit-cocoapod"
+  },
+  {
+   "pod": "KeychainAccess",
+   "repo": "kishikawakatsumi/KeychainAccess"
+  },
+  {
+   "pod": "KeychainSwift",
+   "repo": "evgenyneu/keychain-swift"
+  },
+  {
+   "pod": "Koloda",
+   "repo": "Yalantis/Koloda"
+  },
+  {
+   "pod": "Leanplum-iOS-SDK",
+   "repo": "Leanplum/Leanplum-iOS-SDK"
+  },
+  {
+   "pod": "libwebp",
+   "repo": "webmproject/libwebp"
+  },
+  {
+   "pod": "LineSDKSwift",
+   "repo": "line/line-sdk-ios-swift"
+  },
+  {
+   "pod": "Lock",
+   "repo": "auth0/Lock.swift"
+  },
+  {
+   "pod": "lottie-ios",
+   "repo": "airbnb/lottie-ios"
+  },
+  {
+   "pod": "Macaw",
+   "repo": "exyte/Macaw"
+  },
+  {
+   "pod": "Mantis",
+   "repo": "guoyingtao/Mantis"
+  },
+  {
+   "pod": "MapboxDirections",
+   "repo": "mapbox/mapbox-directions-swift"
+  },
+  {
+   "pod": "Masonry",
+   "repo": "cloudkite/Masonry"
+  },
+  {
+   "pod": "Material",
+   "repo": "CosmicMind/Material"
+  },
+  {
+   "pod": "MaterialComponents",
+   "repo": "material-components/material-components-ios"
+  },
+  {
+   "pod": "MatomoTracker",
+   "repo": "matomo-org/matomo-sdk-ios"
+  },
+  {
+   "pod": "metamask-ios-sdk",
+   "repo": "MetaMask/metamask-ios-sdk"
+  },
+  {
+   "pod": "Mindbox",
+   "repo": "mindbox-cloud/ios-sdk"
+  },
+  {
+   "pod": "MindboxNotifications",
+   "repo": "mindbox-cloud/ios-sdk"
+  },
+  {
+   "pod": "MJExtension",
+   "repo": "CoderMJLee/MJExtension"
+  },
+  {
+   "pod": "MJRefresh",
+   "repo": "CoderMJLee/MJRefresh"
+  },
+  {
+   "pod": "MoEngage-iOS-SDK",
+   "repo": "moengage/apple-sdk"
+  },
+  {
+   "pod": "MQTTClient",
+   "repo": "novastone-media/MQTT-Client-Framework"
+  },
+  {
+   "pod": "MSAL",
+   "repo": "AzureAD/microsoft-authentication-library-for-objc"
+  },
+  {
+   "pod": "MSGraphClientSDK",
+   "repo": "microsoftgraph/msgraph-sdk-objc"
+  },
+  {
+   "pod": "Mux-Upload-SDK",
+   "repo": "muxinc/swift-upload-sdk"
+  },
+  {
+   "pod": "naveridlogin-sdk-ios",
+   "repo": "naver/naveridlogin-sdk-ios"
+  },
+  {
+   "pod": "NewRelicAgent",
+   "repo": "newrelic/newrelic-ios-agent-spm"
+  },
+  {
+   "pod": "Nimble",
+   "repo": "Quick/Nimble"
+  },
+  {
+   "pod": "NordicDFU",
+   "repo": "nordicsemi/IOS-DFU-Library"
+  },
+  {
+   "pod": "NVActivityIndicatorView",
+   "repo": "ninjaprox/NVActivityIndicatorView"
+  },
+  {
+   "pod": "OHHTTPStubs",
+   "repo": "AliSoftware/OHHTTPStubs"
+  },
+  {
+   "pod": "OktaAuthSdk",
+   "repo": "okta/okta-auth-swift"
+  },
+  {
+   "pod": "OktaOidc",
+   "repo": "okta/okta-oidc-ios"
+  },
+  {
+   "pod": "PanModal",
+   "repo": "slackhq/PanModal"
+  },
+  {
+   "pod": "PayPalMessages",
+   "repo": "paypal/paypal-messages-ios"
+  },
+  {
+   "pod": "Paystack",
+   "repo": "paystackhq/paystack-ios"
+  },
+  {
+   "pod": "PhoneNumberKit",
+   "repo": "marmelroy/PhoneNumberKit"
+  },
+  {
+   "pod": "PINCache",
+   "repo": "pinterest/PINCache"
+  },
+  {
+   "pod": "PINOperation",
+   "repo": "pinterest/PINOperation"
+  },
+  {
+   "pod": "PINRemoteImage",
+   "repo": "pinterest/PINRemoteImage"
+  },
+  {
+   "pod": "PromiseKit",
+   "repo": "mxcl/PromiseKit"
+  },
+  {
+   "pod": "PromisesObjC",
+   "repo": "google/promises"
+  },
+  {
+   "pod": "PromisesSwift",
+   "repo": "google/promises"
+  },
+  {
+   "pod": "Purchasely",
+   "repo": "Purchasely/Purchasely-iOS"
+  },
+  {
+   "pod": "PureLayout",
+   "repo": "PureLayout/PureLayout"
+  },
+  {
+   "pod": "PusherSwift",
+   "repo": "pusher/pusher-websocket-swift"
+  },
+  {
+   "pod": "PushNotifications",
+   "repo": "pusher/push-notifications-swift"
+  },
+  {
+   "pod": "Qonversion",
+   "repo": "qonversion/qonversion-ios-sdk"
+  },
+  {
+   "pod": "Quick",
+   "repo": "Quick/Quick"
+  },
+  {
+   "pod": "raygun4apple",
+   "repo": "MindscapeHQ/raygun4apple"
+  },
+  {
+   "pod": "Reachability",
+   "repo": "tonymillion/Reachability"
+  },
+  {
+   "pod": "ReachabilitySwift",
+   "repo": "ashleymills/Reachability.swift"
+  },
+  {
+   "pod": "ReactiveCocoa",
+   "repo": "ReactiveCocoa/ReactiveCocoa"
+  },
+  {
+   "pod": "ReactiveObjC",
+   "repo": "ReactiveCocoa/ReactiveObjC"
+  },
+  {
+   "pod": "ReactiveSwift",
+   "repo": "ReactiveCocoa/ReactiveSwift"
+  },
+  {
+   "pod": "Realm",
+   "repo": "realm/realm-swift"
+  },
+  {
+   "pod": "RealmSwift",
+   "repo": "realm/realm-swift"
+  },
+  {
+   "pod": "Rollbar",
+   "repo": "rollbar/rollbar-ios"
+  },
+  {
+   "pod": "RollbarNotifier",
+   "repo": "rollbar/rollbar-apple"
+  },
+  {
+   "pod": "RxGesture",
+   "repo": "RxSwiftCommunity/RxGesture"
+  },
+  {
+   "pod": "RxSwiftExt",
+   "repo": "RxSwiftCommunity/RxSwiftExt"
+  },
+  {
+   "pod": "SAMKeychain",
+   "repo": "soffes/samkeychain"
+  },
+  {
+   "pod": "SDWebImage",
+   "repo": "SDWebImage/SDWebImage"
+  },
+  {
+   "pod": "SDWebImageAVIFCoder",
+   "repo": "SDWebImage/SDWebImageAVIFCoder"
+  },
+  {
+   "pod": "SDWebImageSVGCoder",
+   "repo": "SDWebImage/SDWebImageSVGCoder"
+  },
+  {
+   "pod": "SDWebImageSwiftUI",
+   "repo": "SDWebImage/SDWebImageSwiftUI"
+  },
+  {
+   "pod": "SDWebImageWebPCoder",
+   "repo": "SDWebImage/SDWebImageWebPCoder"
+  },
+  {
+   "pod": "SendBirdSDK",
+   "repo": "sendbird/sendbird-ios-framework"
+  },
+  {
+   "pod": "Shake",
+   "repo": "shakebugs/shake-ios"
+  },
+  {
+   "pod": "Socket.IO-Client-Swift",
+   "repo": "socketio/socket.io-client-swift"
+  },
+  {
+   "pod": "SocketRocket",
+   "repo": "facebook/SocketRocket"
+  },
+  {
+   "pod": "SquareInAppPaymentsSDK",
+   "repo": "square/in-app-payments-ios"
+  },
+  {
+   "pod": "SSZipArchive",
+   "repo": "ZipArchive/ZipArchive"
+  },
+  {
+   "pod": "Starscream",
+   "repo": "daltoniam/Starscream"
+  },
+  {
+   "pod": "SVProgressHUD",
+   "repo": "SVProgressHUD/SVProgressHUD"
+  },
+  {
+   "pod": "SwiftDate",
+   "repo": "malcommac/SwiftDate"
+  },
+  {
+   "pod": "SwiftKeychainWrapper",
+   "repo": "jrendel/SwiftKeychainWrapper"
+  },
+  {
+   "pod": "SwiftMessages",
+   "repo": "SwiftKickMobile/SwiftMessages"
+  },
+  {
+   "pod": "SwiftRichString",
+   "repo": "malcommac/SwiftRichString"
+  },
+  {
+   "pod": "SwiftSVG",
+   "repo": "mchoe/SwiftSVG"
+  },
+  {
+   "pod": "SwiftyBeaver",
+   "repo": "SwiftyBeaver/SwiftyBeaver"
+  },
+  {
+   "pod": "SwiftyJSON",
+   "repo": "SwiftyJSON/SwiftyJSON"
+  },
+  {
+   "pod": "TenjinSDK",
+   "repo": "tenjin/tenjin-ios-sdk"
+  },
+  {
+   "pod": "Texture",
+   "repo": "TextureGroup/Texture"
+  },
+  {
+   "pod": "TikTokBusinessSDK",
+   "repo": "tiktok/tiktok-business-ios-sdk"
+  },
+  {
+   "pod": "TikTokOpenSDKCore",
+   "repo": "tiktok/tiktok-opensdk-ios"
+  },
+  {
+   "pod": "Toast",
+   "repo": "scalessec/Toast"
+  },
+  {
+   "pod": "Toast-Swift",
+   "repo": "scalessec/Toast-Swift"
+  },
+  {
+   "pod": "TOCropViewController",
+   "repo": "TimOliver/TOCropViewController"
+  },
+  {
+   "pod": "TZImagePickerController",
+   "repo": "banchichen/TZImagePickerController"
+  },
+  {
+   "pod": "UICKeyChainStore",
+   "repo": "kishikawakatsumi/UICKeyChainStore"
+  },
+  {
+   "pod": "UnityAds",
+   "repo": "Unity-Technologies/unity-ads-swift-package"
+  },
+  {
+   "pod": "ViewAnimator",
+   "repo": "marcosgriselli/ViewAnimator"
+  },
+  {
+   "pod": "VKID",
+   "repo": "VKCOM/vkid-ios-sdk"
+  },
+  {
+   "pod": "XLPagerTabStrip",
+   "repo": "xmartlabs/XLPagerTabStrip"
+  },
+  {
+   "pod": "YPImagePicker",
+   "repo": "Yummypets/YPImagePicker"
+  },
+  {
+   "pod": "YYModel",
+   "repo": "ibireme/YYModel"
+  },
+  {
+   "pod": "YYText",
+   "repo": "ibireme/YYText"
+  },
+  {
+   "pod": "ZendeskSupportSDK",
+   "repo": "zendesk/support_sdk_ios"
+  },
+  {
+   "pod": "Zip",
+   "repo": "marmelroy/Zip"
+  },
+  {
+   "pod": "ZIPFoundation",
+   "repo": "weichsel/ZIPFoundation"
+  },
+  {
+   "pod": "ZLPhotoBrowser",
+   "repo": "longitachi/ZLPhotoBrowser"
+  },
+  {
+   "pod": "ZXingObjC",
+   "repo": "zxingify/zxingify-objc"
+  }
+ ]
+}
