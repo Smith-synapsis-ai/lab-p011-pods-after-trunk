@@ -171,6 +171,7 @@ def why(r) -> str:
         when = f"The first release that is not on trunk is {esc(one['version'])}, from {day(one['date'])}. That is before trunk closed, so the switch is not the only reason."
     return (f"<p>CocoaPods trunk, the public list of pods, no longer takes new versions. The CocoaPods team wrote in December 2026: “this week Trunk switched to read-only mode” ({link(BLOG, 'CocoaPods blog')}). "
             f"Their {link(PLAN, 'plan')} names 2 December 2026 as the date. {when}</p>"
+            f"<p><code>pod repo update</code> and <code>pod install --repo-update</code> do not help here: {esc(pod)} {esc(r['newest']['version'])} was never on trunk, so there is nothing to update to.</p>"
             f"<p>The versions of {esc(pod)} that were on trunk still install. The CocoaPods team wrote: “Your builds won't break”.</p>")
 
 
