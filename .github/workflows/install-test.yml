@@ -6,18 +6,42 @@ on:
   workflow_dispatch:
     inputs:
       only:
-        description: "Pods to test, separated by commas (empty = all)"
-        default: ""
+        description: "Pods to test, separated by commas; untested = pods with a CocoaPods route and no result yet; empty = all"
+        default: "untested"
+      size:
+        description: "The most pods in one job (small jobs lose less when GitHub has no macOS runner)"
+        default: "5"
+      runner:
+        description: "Runner label"
+        default: "macos-latest"
 permissions:
   contents: read
 jobs:
+  plan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      shards: ${{ steps.plan.outputs.shards }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - id: plan
+        env:
+          ONLY: ${{ inputs.only }}
+          SIZE: ${{ inputs.size }}
+        run: |
+          shards=$(python3 tools/install_test.py --only "$ONLY" --size "$SIZE" --plan)
+          echo "shards=$shards" | tee -a "$GITHUB_OUTPUT"
   test:
-    runs-on: macos-latest
+    needs: plan
+    if: needs.plan.outputs.shards != '[]'
+    runs-on: ${{ inputs.runner }}
     timeout-minutes: 90
     strategy:
       fail-fast: false
       matrix:
-        shard: ["0/5", "1/5", "2/5", "3/5", "4/5"]
+        shard: ${{ fromJSON(needs.plan.outputs.shards) }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:

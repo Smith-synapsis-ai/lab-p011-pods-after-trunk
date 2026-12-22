@@ -9,6 +9,7 @@
             pod (if the vendor has a podspec with that version), and pod install runs again.
 
     python3 tools/install_test.py --shard 0/5 --out results-0.json
+    python3 tools/install_test.py --only untested --size 5 --plan     # prints the shards as JSON, runs nothing
 
 This runs podspecs, which are Ruby code from the vendors: run it only in a throwaway machine such as a CI runner.
 It proves that the pod installs. It does not build an app.
@@ -29,6 +30,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from collect import ROOT, podspec_at  # noqa: E402
 
+ROUTES = ("git", "podspec", "git-documented", "vendor-source")
 TRUNK = "https://cdn.cocoapods.org/"
 WANTS = re.compile(r"None of your spec sources contain a spec satisfying the dependenc(?:y|ies): `([^`]+)`")
 ABSENT = re.compile(r"Unable to find a specification for `([^`]+)`")
@@ -108,15 +110,34 @@ def try_route(r, rows, work):
             "log": "" if ok else "\n".join(x for x in log.splitlines() if x.strip())[-1500:]}
 
 
+def select(rows: dict, only: str) -> list:
+    """All pods, the named ones, or with "untested" the pods with a route and no result for the versions in pods.json."""
+    if only != "untested":
+        names = [x.strip() for x in only.split(",") if x.strip()]
+        if set(names) - set(rows):
+            raise SystemExit(f"not in the list of pods that are behind: {sorted(set(names) - set(rows))}")
+        return [r for r in rows.values() if not names or r["pod"] in names]
+    done = json.loads((ROOT / "data/install.json").read_text())["pods"]
+    old = lambda r: (done.get(r["pod"], {}).get("version"), done.get(r["pod"], {}).get("trunk")) != (r["newest"]["version"], r["trunk"]["version"])  # noqa: E731
+    return [r for r in rows.values() if r["route"] in ROUTES and old(r)]
+
+
 def main() -> None:
     a = argparse.ArgumentParser()
     a.add_argument("--shard", default="0/1")
-    a.add_argument("--only", default="")
-    a.add_argument("--out", required=True)
+    a.add_argument("--only", default="", help='pod names separated by commas, or "untested"')
+    a.add_argument("--size", type=int, default=5, help="with --plan: the most pods in one shard")
+    a.add_argument("--plan", action="store_true")
+    a.add_argument("--out")
     a = a.parse_args()
     i, n = map(int, a.shard.split("/"))
     rows = {r["pod"]: r for r in json.loads((ROOT / "data/pods.json").read_text())["pods"] if r["state"] == "behind"}
-    todo = [r for r in rows.values() if not a.only or r["pod"] in a.only.split(",")][i::n]
+    todo = select(rows, a.only)
+    if a.plan:
+        n = -(-len(todo) // a.size)
+        print(json.dumps([f"{k}/{n}" for k in range(n)]))
+        return
+    todo = todo[i::n]
     version = subprocess.run(["pod", "--version"], capture_output=True, text=True).stdout.split()[-1]
     out, work = {}, Path(tempfile.mkdtemp()) / "demo"
     for r in todo:
@@ -127,7 +148,7 @@ def main() -> None:
         code, log = pod_install(podfile([f"pod '{pod}', '{r['newest']['version']}'"]), work, stop_at_download=True)
         m = WANTS.search(log)
         res["missing"] = m[0] if m else ("resolved" if "Installing " in log else log[-800:])
-        if r["route"] in ("git", "podspec", "git-documented", "vendor-source"):
+        if r["route"] in ROUTES:
             t = time.time()
             res["route"] = {"kind": r["route"], **try_route(r, rows, work), "seconds": None}
             res["route"]["seconds"] = round(time.time() - t)
