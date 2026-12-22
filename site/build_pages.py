@@ -135,7 +135,7 @@ def page(data, path: str, meter: str, title: str, desc: str, body: str, ld: dict
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(desc)}">
 <meta property="og:url" content="{BASE}{esc(path)}">
-<link rel="stylesheet" href="{METER}{meter}.css">
+<link rel="stylesheet" href="{METER}{meter}.css" media="print">
 <style>{CSS}</style>
 {jsonld(ld)}
 </head>
