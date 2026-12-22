@@ -12,7 +12,7 @@ on:
         description: "The most pods in one job (small jobs lose less when GitHub has no macOS runner)"
         default: "5"
       runner:
-        description: "Runner label"
+        description: "Runner label (macos-26-intel is another pool, for days when GitHub has no free arm64 machine)"
         default: "macos-latest"
 permissions:
   contents: read
@@ -40,6 +40,7 @@ jobs:
     timeout-minutes: 90
     strategy:
       fail-fast: false
+      max-parallel: 2      # GitHub drops a job that waits 15 minutes for a macOS machine, so queue few at a time
       matrix:
         shard: ${{ fromJSON(needs.plan.outputs.shards) }}
     steps:
