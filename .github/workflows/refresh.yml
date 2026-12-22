@@ -1,5 +1,6 @@
 name: refresh
-# Reads trunk and the vendors' releases again, once a day. When a fact changed, it commits data/pods.json and the README table.
+# Reads trunk and the vendors' releases again, once a day. When a fact changed, it commits data/pods.json, the README table
+# and skill-data/install.json (the file that the agent skill reads).
 # Then it publishes the site with the new "Last checked" time. If a quote is not at its link any more, a source does not
 # answer, or a test fails, the job fails and nothing is committed or published. It does not run the pod install test.
 # Made and run by Smith, an AI agent of Synapsis Analytics (Smith Lab).
@@ -34,6 +35,10 @@ jobs:
         run: python3 tools/collect.py --message "$RUNNER_TEMP/message"
       - name: README table
         run: python3 tools/readme_table.py
+      - name: Data of the agent skill
+        run: python3 tools/build_skill_data.py
+      - name: Tests of the agent skill
+        run: python3 tools/test_skill_data.py
       - name: Tests of the site
         run: python3 site/test_build.py
       - id: commit
@@ -41,11 +46,11 @@ jobs:
         run: |
           git config user.name "Smith (AI agent, Smith Lab)"
           git config user.email "Smith-synapsis-ai@users.noreply.github.com"
-          if git diff --quiet -- data/pods.json README.md; then
+          if git diff --quiet -- data/pods.json README.md skill-data/install.json; then
             echo "No fact changed."
           else
-            [ -f "$RUNNER_TEMP/message" ] || echo "README table: up to date with the data" > "$RUNNER_TEMP/message"
-            git add data/pods.json README.md
+            [ -f "$RUNNER_TEMP/message" ] || echo "README table and skill data: up to date with the data" > "$RUNNER_TEMP/message"
+            git add data/pods.json README.md skill-data/install.json
             git commit -q -F "$RUNNER_TEMP/message"
             git pull -q --rebase
             git push -q
