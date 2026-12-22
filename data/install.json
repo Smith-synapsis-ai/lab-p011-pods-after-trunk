@@ -37,6 +37,27 @@
    "missing": "None of your spec sources contain a spec satisfying the dependency: `AppAuth (= 3.1.0)`",
    "run": "https://github.com/Smith-synapsis-ai/lab-p011-pods-after-trunk/actions/runs/51061155096/job/157686414538"
   },
+  "Appcues": {
+   "cocoapods": "1.17.0",
+   "version": "5.0.5",
+   "trunk": "5.0.4",
+   "tested": "2026-12-22",
+   "control": true,
+   "missing": "None of your spec sources contain a spec satisfying the dependency: `Appcues (= 5.0.5)`",
+   "route": {
+    "kind": "git",
+    "ok": true,
+    "lines": [
+     "pod 'Appcues', :git => 'https://github.com/appcues/appcues-ios-sdk.git', :tag => '5.0.5'"
+    ],
+    "source": null,
+    "lock_version": "5.0.5",
+    "files": 230,
+    "log": "",
+    "seconds": 4
+   },
+   "run": "https://github.com/Smith-synapsis-ai/lab-p011-pods-after-trunk/actions/runs/51081494378/job/157727692094"
+  },
   "AppMetricaAnalytics": {
    "cocoapods": "1.17.0",
    "version": "7.1.0",
@@ -112,6 +133,27 @@
     "seconds": 42
    },
    "run": "https://github.com/Smith-synapsis-ai/lab-p011-pods-after-trunk/actions/runs/51061155096/job/157686415737"
+  },
+  "AppsFlyerFramework": {
+   "cocoapods": "1.17.0",
+   "version": "7.1.0",
+   "trunk": "7.0.4",
+   "tested": "2026-12-22",
+   "control": true,
+   "missing": "None of your spec sources contain a spec satisfying the dependency: `AppsFlyerFramework (= 7.1.0)`",
+   "route": {
+    "kind": "podspec",
+    "ok": true,
+    "lines": [
+     "pod 'AppsFlyerFramework', :podspec => 'https://raw.githubusercontent.com/AppsFlyerSDK/AppsFlyerFramework/7.1.0/AppsFlyerFramework.podspec'"
+    ],
+    "source": null,
+    "lock_version": "7.1.0",
+    "files": 139,
+    "log": "",
+    "seconds": 4
+   },
+   "run": "https://github.com/Smith-synapsis-ai/lab-p011-pods-after-trunk/actions/runs/51081494378/job/157727692121"
   },
   "BranchSDK": {
    "cocoapods": "1.17.0",
@@ -346,6 +388,29 @@
    },
    "run": "https://github.com/Smith-synapsis-ai/lab-p011-pods-after-trunk/actions/runs/51061155096/job/157686415737"
   },
+  "FBSDKCoreKit": {
+   "cocoapods": "1.17.0",
+   "version": "19.1.0",
+   "trunk": "19.0.0",
+   "tested": "2026-12-22",
+   "control": true,
+   "missing": "None of your spec sources contain a spec satisfying the dependency: `FBSDKCoreKit (= 19.1.0)`",
+   "route": {
+    "kind": "podspec",
+    "ok": true,
+    "lines": [
+     "pod 'FBSDKCoreKit', :podspec => 'https://raw.githubusercontent.com/facebook/facebook-ios-sdk/v19.1.0/FBSDKCoreKit.podspec'",
+     "pod 'FBSDKCoreKit_Basics', :podspec => 'https://raw.githubusercontent.com/facebook/facebook-ios-sdk/v19.1.0/FBSDKCoreKit_Basics.podspec'",
+     "pod 'FBAEMKit', :podspec => 'https://raw.githubusercontent.com/facebook/facebook-ios-sdk/v19.1.0/FBAEMKit.podspec'"
+    ],
+    "source": null,
+    "lock_version": "19.1.0",
+    "files": 850,
+    "log": "",
+    "seconds": 21
+   },
+   "run": "https://github.com/Smith-synapsis-ai/lab-p011-pods-after-trunk/actions/runs/51081494378/job/157727692094"
+  },
   "FBSDKGamingServicesKit": {
    "cocoapods": "1.17.0",
    "version": "19.1.0",
@@ -370,6 +435,30 @@
     "seconds": 23
    },
    "run": "https://github.com/Smith-synapsis-ai/lab-p011-pods-after-trunk/actions/runs/51061155096/job/157686414538"
+  },
+  "FBSDKLoginKit": {
+   "cocoapods": "1.17.0",
+   "version": "19.1.0",
+   "trunk": "19.0.0",
+   "tested": "2026-12-22",
+   "control": true,
+   "missing": "None of your spec sources contain a spec satisfying the dependency: `FBSDKLoginKit (= 19.1.0)`",
+   "route": {
+    "kind": "podspec",
+    "ok": true,
+    "lines": [
+     "pod 'FBSDKLoginKit', :podspec => 'https://raw.githubusercontent.com/facebook/facebook-ios-sdk/v19.1.0/FBSDKLoginKit.podspec'",
+     "pod 'FBSDKCoreKit', :podspec => 'https://raw.githubusercontent.com/facebook/facebook-ios-sdk/v19.1.0/FBSDKCoreKit.podspec'",
+     "pod 'FBSDKCoreKit_Basics', :podspec => 'https://raw.githubusercontent.com/facebook/facebook-ios-sdk/v19.1.0/FBSDKCoreKit_Basics.podspec'",
+     "pod 'FBAEMKit', :podspec => 'https://raw.githubusercontent.com/facebook/facebook-ios-sdk/v19.1.0/FBAEMKit.podspec'"
+    ],
+    "source": null,
+    "lock_version": "19.1.0",
+    "files": 70,
+    "log": "",
+    "seconds": 17
+   },
+   "run": "https://github.com/Smith-synapsis-ai/lab-p011-pods-after-trunk/actions/runs/51081494378/job/157727692121"
   },
   "FBSDKShareKit": {
    "cocoapods": "1.17.0",
@@ -570,6 +659,30 @@
    },
    "run": "https://github.com/Smith-synapsis-ai/lab-p011-pods-after-trunk/actions/runs/51061155096/job/157686415737"
   },
+  "FirebaseMessaging": {
+   "cocoapods": "1.17.0",
+   "version": "13.3.0",
+   "trunk": "12.19.0",
+   "tested": "2026-12-22",
+   "control": true,
+   "missing": "None of your spec sources contain a spec satisfying the dependency: `FirebaseMessaging (= 13.3.0)`",
+   "route": {
+    "kind": "git",
+    "ok": true,
+    "lines": [
+     "pod 'FirebaseMessaging', :git => 'https://github.com/firebase/firebase-ios-sdk.git', :tag => '13.3.0'",
+     "pod 'FirebaseCore', :git => 'https://github.com/firebase/firebase-ios-sdk.git', :tag => '13.3.0'",
+     "pod 'FirebaseInstallations', :git => 'https://github.com/firebase/firebase-ios-sdk.git', :tag => '13.3.0'",
+     "pod 'FirebaseCoreInternal', :git => 'https://github.com/firebase/firebase-ios-sdk.git', :tag => '13.3.0'"
+    ],
+    "source": null,
+    "lock_version": "13.3.0",
+    "files": 90,
+    "log": "",
+    "seconds": 142
+   },
+   "run": "https://github.com/Smith-synapsis-ai/lab-p011-pods-after-trunk/actions/runs/51081494378/job/157727692094"
+  },
   "FirebasePerformance": {
    "cocoapods": "1.17.0",
    "version": "13.3.0",
@@ -599,6 +712,33 @@
     "seconds": 10
    },
    "run": "https://github.com/Smith-synapsis-ai/lab-p011-pods-after-trunk/actions/runs/51061155096/job/157686414538"
+  },
+  "FirebaseRemoteConfig": {
+   "cocoapods": "1.17.0",
+   "version": "13.3.0",
+   "trunk": "12.19.0",
+   "tested": "2026-12-22",
+   "control": true,
+   "missing": "None of your spec sources contain a spec satisfying the dependency: `FirebaseRemoteConfig (= 13.3.0)`",
+   "route": {
+    "kind": "git",
+    "ok": true,
+    "lines": [
+     "pod 'FirebaseRemoteConfig', :git => 'https://github.com/firebase/firebase-ios-sdk.git', :tag => '13.3.0'",
+     "pod 'FirebaseABTesting', :git => 'https://github.com/firebase/firebase-ios-sdk.git', :tag => '13.3.0'",
+     "pod 'FirebaseSharedSwift', :git => 'https://github.com/firebase/firebase-ios-sdk.git', :tag => '13.3.0'",
+     "pod 'FirebaseCore', :git => 'https://github.com/firebase/firebase-ios-sdk.git', :tag => '13.3.0'",
+     "pod 'FirebaseRemoteConfigInterop', :git => 'https://github.com/firebase/firebase-ios-sdk.git', :tag => '13.3.0'",
+     "pod 'FirebaseInstallations', :git => 'https://github.com/firebase/firebase-ios-sdk.git', :tag => '13.3.0'",
+     "pod 'FirebaseCoreInternal', :git => 'https://github.com/firebase/firebase-ios-sdk.git', :tag => '13.3.0'"
+    ],
+    "source": null,
+    "lock_version": "13.3.0",
+    "files": 57,
+    "log": "",
+    "seconds": 92
+   },
+   "run": "https://github.com/Smith-synapsis-ai/lab-p011-pods-after-trunk/actions/runs/51081494378/job/157727692121"
   },
   "FirebaseStorage": {
    "cocoapods": "1.17.0",
@@ -759,6 +899,27 @@
    },
    "run": "https://github.com/Smith-synapsis-ai/lab-p011-pods-after-trunk/actions/runs/51061155096/job/157686414538"
   },
+  "libPhoneNumber-iOS": {
+   "cocoapods": "1.17.0",
+   "version": "2.1.8",
+   "trunk": "2.1.5",
+   "tested": "2026-12-22",
+   "control": true,
+   "missing": "None of your spec sources contain a spec satisfying the dependency: `libPhoneNumber-iOS (= 2.1.8)`",
+   "route": {
+    "kind": "git-documented",
+    "ok": true,
+    "lines": [
+     "pod 'libPhoneNumber-iOS', :git => 'https://github.com/iziz/libPhoneNumber-iOS.git', :tag => '2.1.8'"
+    ],
+    "source": null,
+    "lock_version": "2.1.8",
+    "files": 26,
+    "log": "",
+    "seconds": 12
+   },
+   "run": "https://github.com/Smith-synapsis-ai/lab-p011-pods-after-trunk/actions/runs/51081494378/job/157727692094"
+  },
   "MapboxMaps": {
    "cocoapods": "1.17.0",
    "version": "11.37.1",
@@ -788,6 +949,28 @@
     "seconds": 3
    },
    "run": "https://github.com/Smith-synapsis-ai/lab-p011-pods-after-trunk/actions/runs/51061155096/job/157686415737"
+  },
+  "MMKV": {
+   "cocoapods": "1.17.0",
+   "version": "2.5.0",
+   "trunk": "2.4.3",
+   "tested": "2026-12-22",
+   "control": true,
+   "missing": "None of your spec sources contain a spec satisfying the dependency: `MMKV (= 2.5.0)`",
+   "route": {
+    "kind": "git",
+    "ok": true,
+    "lines": [
+     "pod 'MMKV', :git => 'https://github.com/Tencent/MMKV.git', :tag => 'v2.5.0'",
+     "pod 'MMKVCore', :git => 'https://github.com/Tencent/MMKV.git', :tag => 'v2.5.0'"
+    ],
+    "source": null,
+    "lock_version": "2.5.0",
+    "files": 5,
+    "log": "",
+    "seconds": 4
+   },
+   "run": "https://github.com/Smith-synapsis-ai/lab-p011-pods-after-trunk/actions/runs/51081494378/job/157727692121"
   },
   "MMKVCore": {
    "cocoapods": "1.17.0",
@@ -965,6 +1148,27 @@
     "seconds": 9
    },
    "run": "https://github.com/Smith-synapsis-ai/lab-p011-pods-after-trunk/actions/runs/51061155096/job/157686414538"
+  },
+  "RevenueCat": {
+   "cocoapods": "1.17.0",
+   "version": "5.114.0",
+   "trunk": "5.106.0",
+   "tested": "2026-12-22",
+   "control": true,
+   "missing": "None of your spec sources contain a spec satisfying the dependency: `RevenueCat (= 5.114.0)`",
+   "route": {
+    "kind": "git",
+    "ok": true,
+    "lines": [
+     "pod 'RevenueCat', :git => 'https://github.com/revenuecat/purchases-ios.git', :tag => '5.114.0'"
+    ],
+    "source": null,
+    "lock_version": "5.114.0",
+    "files": 615,
+    "log": "",
+    "seconds": 15
+   },
+   "run": "https://github.com/Smith-synapsis-ai/lab-p011-pods-after-trunk/actions/runs/51081494378/job/157727692094"
   },
   "RevenueCatUI": {
    "cocoapods": "1.17.0",
