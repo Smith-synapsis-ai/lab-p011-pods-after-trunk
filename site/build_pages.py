@@ -288,7 +288,8 @@ def ways_cell(r) -> str:
 def index_page(data) -> str:
     rows, n = data["pods"], len(data["pods"])
     after = sum(r["cut"] == "switch" for r in rows)
-    ok = sum(route_result(r) == "ok" for r in rows)
+    count = {k: sum(route_result(r) == k for r in rows) for k in ("ok", "failed", "untested", "none")}
+    results = f"It worked for {count['ok']} pods" + (f" and failed for {count['failed']}" if count["failed"] else "") + (f"; {count['untested']} wait for a test" if count["untested"] else "") + f". The other {count['none']} have no podspec for the new version."
     vendors = len({r["repo"] for r in rows})
     title = "CocoaPods trunk is read-only: which pods stopped getting updates, and where the new version is"
     lead = (f"CocoaPods trunk takes no new versions since 2 December 2026. We found {n} well-known pods, from {vendors} vendor repositories, with a newer version that is not on trunk. "
@@ -314,7 +315,7 @@ def index_page(data) -> str:
 <li>Trunk: the newest stable version on cdn.cocoapods.org, with its date from the trunk API.</li>
 <li>Vendor: the highest version among the stable GitHub releases of the vendor's repository. A version counts as missing when it is higher than trunk's newest version and was never on trunk.</li>
 <li>Quotes: copied from the vendor's files or releases. A script checks each quote against the linked page.</li>
-<li>"Tested" means: <code>pod install</code> finished on a macOS runner and put the new version in place. {ok} pods passed. We did not build an app, so a pod can install and still not compile.</li>
+<li>"Tested" means: <code>pod install</code> finished on a macOS runner and put the new version in place. {results} We did not build an app, so a pod can install and still not compile.</li>
 <li>Podspecs and versions change. Check the linked source before you change your app.</li>
 <li>We do not run a replacement spec repo. Every option here comes from the vendor's own repositories.</li>
 </ul>
