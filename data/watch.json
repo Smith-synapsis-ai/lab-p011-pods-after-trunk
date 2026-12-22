@@ -1,0 +1,617 @@
+{
+ "about": "Pods this project follows, with the vendor repository of each, and what each vendor says about CocoaPods (hand-written, every quote is checked by tools/collect.py). CC0.",
+ "vendors": {
+  "adjust/ios_sdk": {
+   "quote": "CocoaPods trunk is read-only since 2nd December 2026, so this version is not published there. Use Swift Package Manager (recommended) or Carthage.",
+   "quote_url": "https://github.com/adjust/ios_sdk/releases/tag/v5.9.0"
+  },
+  "Adyen/adyen-ios": {
+   "quote": "CocoaPods is no longer supported. 5.27.0 is the last version available on CocoaPods.",
+   "quote_url": "https://github.com/Adyen/adyen-ios/blob/5.28.0/README.md"
+  },
+  "AgoraIO/AgoraRtcEngine_iOS": {},
+  "amplitude/Amplitude-Swift": {
+   "quote": "build: retire CocoaPods distribution (#476)",
+   "quote_url": "https://github.com/amplitude/Amplitude-Swift/commit/158a1cc83d"
+  },
+  "amplitude/AmplitudeSessionReplay-iOS": {
+   "quote": "build: retire CocoaPods distribution (#125)",
+   "quote_url": "https://github.com/amplitude/AmplitudeSessionReplay-iOS/commits/main/AmplitudeSessionReplay.podspec"
+  },
+  "appcues/appcues-ios-sdk": {},
+  "apple/swift-protobuf": {
+   "quote": "Remove CocoaPods support",
+   "quote_url": "https://github.com/apple/swift-protobuf/releases/tag/1.43.0"
+  },
+  "appmetrica/appmetrica-sdk-ios": {
+   "quote": "Starting with version 7.1.0, we no longer publish the AppMetrica SDK to the public CocoaPods Trunk. Use Swift Package Manager to install these versions.",
+   "quote_url": "https://github.com/appmetrica/appmetrica-sdk-ios/blob/7.1.0/README.md"
+  },
+  "AppsFlyerSDK/AppsFlyerFramework": {},
+  "auth0/JWTDecode.swift": {
+   "quote": "CocoaPods support has effectively stopped. New releases of JWTDecode.swift are no longer published to CocoaPods",
+   "quote_url": "https://github.com/auth0/JWTDecode.swift/blob/4.1.0/README.md"
+  },
+  "auth0/SimpleKeychain": {
+   "quote": "CocoaPods support has been discontinued. All new releases are available only through Swift Package Manager and Carthage.",
+   "quote_url": "https://github.com/auth0/SimpleKeychain/blob/1.4.0/README.md"
+  },
+  "BranchMetrics/ios-branch-deep-linking-attribution": {},
+  "braze-inc/braze-swift-sdk": {
+   "quote": "Discontinues support for CocoaPods. New releases, including this one, are no longer published to the CocoaPods trunk registry.",
+   "quote_url": "https://github.com/braze-inc/braze-swift-sdk/releases/tag/20.0.0"
+  },
+  "bugsnag/bugsnag-cocoa": {},
+  "customerio/customerio-ios": {
+   "quote": "CocoaPods support ended with 5.3.2. Later versions are released only as a Swift package",
+   "quote_url": "https://github.com/customerio/customerio-ios/blob/5.6.2/README.md"
+  },
+  "DataDog/dd-sdk-ios": {},
+  "emartech/ios-emarsys-sdk": {
+   "quote": "CocoaPods trunk has become read-only, so new versions of the Emarsys SDK are no longer published there. The last version available on CocoaPods trunk will not receive any updates.",
+   "quote_url": "https://github.com/emartech/ios-emarsys-sdk/blob/3.11.0/README.md",
+   "route": "git-documented",
+   "note": "Emarsys says that CocoaPods support through git is only kept temporarily."
+  },
+  "exponea/exponea-ios-sdk": {
+   "quote": "5.1.0 is the last SDK version on CocoaPods. CocoaPods trunk became read-only on December 2, 2026. Later versions, including bug fixes and security fixes, are available only through Swift Package Manager.",
+   "quote_url": "https://github.com/exponea/exponea-ios-sdk/blob/5.3.0/README.md"
+  },
+  "facebook/facebook-ios-sdk": {
+   "spm": "https://github.com/meta/facebook-ios-sdk",
+   "quote": "CocoaPods is no longer supported, starting with v19.0.1.",
+   "quote_url": "https://github.com/facebook/facebook-ios-sdk/blob/v19.1.0/README.md"
+  },
+  "firebase/firebase-ios-sdk": {
+   "quote": "New versions of the Firebase Apple SDK will no longer be published to CocoaPods after October 2026.",
+   "quote_url": "https://github.com/firebase/firebase-ios-sdk/blob/13.3.0/README.md",
+   "note": "Google's guide for leaving CocoaPods: https://firebase.google.com/docs/ios/cocoapods-deprecation"
+  },
+  "flarelane/FlareLane-iOS-SDK": {
+   "quote": "CocoaPods trunk stopped accepting new versions on 2026-12-02, so FlareLane 1.12.1 and later are published here.",
+   "quote_url": "https://github.com/flarelane/Specs/blob/main/README.md",
+   "route": "vendor-source",
+   "source_repo": "https://github.com/flarelane/Specs.git"
+  },
+  "GetStream/stream-chat-swift": {
+   "quote": "New versions are no longer published to CocoaPods Trunk, which is now read-only.",
+   "quote_url": "https://github.com/GetStream/stream-chat-swift/releases/tag/4.104.0",
+   "note": "Stream also released 4.104.0 on 14 Dec 2026, for apps that stay on version 4. It is not on trunk either."
+  },
+  "google/GoogleUtilities": {},
+  "google/GTMAppAuth": {
+   "quote": "GTMAppAuth 6.0.0 is the last version published to CocoaPods; future releases are distributed through Swift Package Manager only.",
+   "quote_url": "https://github.com/google/GTMAppAuth/blob/6.1.0/README.md"
+  },
+  "grpc/grpc-ios": {},
+  "intercom/intercom-ios": {
+   "spm": "https://github.com/intercom/intercom-ios-sp",
+   "quote": "CocoaPods support is deprecated. We no longer publish new versions to the CocoaPods trunk, which became read-only on 2 December 2026.",
+   "quote_url": "https://github.com/intercom/intercom-ios/blob/19.14.1/README.md"
+  },
+  "iziz/libPhoneNumber-iOS": {
+   "quote": "To use a later release, point each pod at this repository's Git tag",
+   "quote_url": "https://github.com/iziz/libPhoneNumber-iOS/blob/2.1.8/README.md",
+   "route": "git-documented"
+  },
+  "klaviyo/klaviyo-swift-sdk": {
+   "quote": "CocoaPods trunk has been read-only since December 2, 2026, so releases after 5.6.0 are not published there. They are served from the Specs/ folder of this repository, until the May 2027 release.",
+   "quote_url": "https://github.com/klaviyo/klaviyo-swift-sdk/blob/5.8.0/MIGRATION_GUIDE.md",
+   "route": "vendor-source",
+   "source_repo": "https://github.com/klaviyo/klaviyo-swift-sdk.git"
+  },
+  "launchdarkly/ios-client-sdk": {
+   "quote": "CocoaPods trunk stopped accepting new versions on December 2, 2026, so 11.8.1 is the last version available from trunk. Newer versions are released for Swift Package Manager and Carthage. To use one with CocoaPods, install it from its git tag.",
+   "quote_url": "https://github.com/launchdarkly/ios-client-sdk/blob/11.10.0/README.md",
+   "route": "git-documented"
+  },
+  "mapbox/mapbox-maps-ios": {
+   "quote": "Previously released versions remain available on CocoaPods, but new versions are not published there and the podspec has been removed.",
+   "quote_url": "https://github.com/mapbox/mapbox-maps-ios/blob/11.37.1/README.md"
+  },
+  "mixpanel/mixpanel-swift": {
+   "quote": "Versions already published there keep installing with pod 'Mixpanel-swift', but new versions are not published to trunk.",
+   "quote_url": "https://github.com/mixpanel/mixpanel-swift/blob/7.2.0/README.md",
+   "route": "git-documented"
+  },
+  "mParticle/mparticle-apple-sdk": {
+   "quote": "Use Swift Package Manager for the latest core SDK and kits. New releases do not publish to CocoaPods Trunk.",
+   "quote_url": "https://github.com/mParticle/mparticle-apple-sdk/blob/v9.9.1/README.md"
+  },
+  "nicklockwood/SwiftFormat": {
+   "quote": "As of 0.64.0, the repository no longer includes a prebuilt binary, and new releases are no longer distributed through CocoaPods.",
+   "quote_url": "https://github.com/nicklockwood/SwiftFormat/blob/0.64.8/README.md"
+  },
+  "OneSignal/OneSignal-iOS-SDK": {
+   "spm": "https://github.com/OneSignal/OneSignal-XCFramework",
+   "quote": "CocoaPods trunk became read-only on December 2, 2026, so CocoaPods installs stay on iOS SDK 5.8.1, the last version published there. To get 5.9.0 and later, add the SDK with Swift Package Manager",
+   "quote_url": "https://github.com/OneSignal/OneSignal-iOS-SDK/releases/tag/5.9.0"
+  },
+  "onevcat/Kingfisher": {
+   "quote": "Kingfisher is no longer published to CocoaPods.",
+   "quote_url": "https://github.com/onevcat/Kingfisher/blob/8.17.2/README.md"
+  },
+  "open-telemetry/opentelemetry-swift-core": {
+   "quote": "This is the last release supporting Cocoapods that will be released as announced",
+   "quote_url": "https://github.com/open-telemetry/opentelemetry-swift-core/releases/tag/2.6.0"
+  },
+  "openid/AppAuth-iOS": {
+   "quote": "AppAuth 3.0.0 is the last version published to CocoaPods; future releases are distributed through Swift Package Manager and Carthage.",
+   "quote_url": "https://github.com/openid/AppAuth-iOS/blob/3.1.0/README.md"
+  },
+  "polarofficial/polar-ble-sdk": {
+   "quote": "Release 8.6.0 was the last CocoaPods release for ios-communications SDK.",
+   "quote_url": "https://github.com/polarofficial/polar-ble-sdk/releases/tag/9.0.0"
+  },
+  "PostHog/posthog-ios": {
+   "quote": "posthog-ios 4.x.x isn't published to CocoaPods. The repository no longer has a PostHog.podspec, so pod 'PostHog', :git => ... can't install 4.x.x either.",
+   "quote_url": "https://github.com/PostHog/posthog-ios/blob/4.6.3/MIGRATION.md"
+  },
+  "prebid/prebid-mobile-ios": {
+   "spm": "https://github.com/prebid/prebid-mobile-ios-sdk",
+   "quote": "These versions stay installable, but later versions are available only through SPM.",
+   "quote_url": "https://github.com/prebid/prebid-mobile-ios/blob/3.5.0/README.md"
+  },
+  "pubnub/objective-c": {
+   "quote": "CocoaPods Trunk has been read-only since December 2, 2026, so new PubNub versions are no longer published there. The last version on Trunk is 7.1.0.",
+   "quote_url": "https://github.com/pubnub/objective-c/blob/v7.1.1/README.md",
+   "route": "git-documented"
+  },
+  "pubnub/swift": {
+   "quote": "CocoaPods Trunk has been read-only since December 2, 2026, so new PubNubSwift versions are no longer published there. The last version on Trunk is 11.2.0.",
+   "quote_url": "https://github.com/pubnub/swift/blob/11.3.0/README.md",
+   "route": "git-documented"
+  },
+  "Pushwoosh/pushwoosh-ios-sdk": {
+   "spm": "https://github.com/Pushwoosh/Pushwoosh-XCFramework"
+  },
+  "razorpay/razorpay-pod": {},
+  "reown-com/reown-swift": {},
+  "revenuecat/purchases-hybrid-common": {
+   "quote": "Starting with 21.0.0, PHC stops publishing PurchasesHybridCommon and PurchasesHybridCommonUI to CocoaPods trunk.",
+   "quote_url": "https://github.com/RevenueCat/purchases-hybrid-common/blob/22.2.0/CHANGELOG.md"
+  },
+  "revenuecat/purchases-ios": {
+   "spm": "https://github.com/RevenueCat/purchases-ios-spm",
+   "quote": "CocoaPods: releases end December 2, 2026, and existing versions stay available.",
+   "quote_url": "https://github.com/RevenueCat/purchases-ios/blob/5.114.0/README.md"
+  },
+  "stripe/stripe-ios": {
+   "spm": "https://github.com/stripe/stripe-ios-spm",
+   "quote": "Our last CocoaPods release of the Stripe iOS SDK, 26.15.0, shipped October 19, 2026. Going forward, we'll publish new features and fixes only through Swift Package Manager and XCFrameworks",
+   "quote_url": "https://github.com/stripe/stripe-ios/blob/master/MIGRATING-COCOAPODS.md"
+  },
+  "superwall/Superwall-iOS": {
+   "quote": "Removes CocoaPods support, since CocoaPods no longer accepts new versions. 4.18.3 is the last version there",
+   "quote_url": "https://github.com/superwall/Superwall-iOS/releases/tag/4.20.0"
+  },
+  "teads/TeadsSDK-iOS": {
+   "quote": "CocoaPods Trunk is read-only, so 6.3.0 is not published there. Use Swift Package Manager, or install the pods from the repository tag",
+   "quote_url": "https://github.com/teads/TeadsSDK-iOS/releases/tag/6.3.0",
+   "route": "git-documented"
+  },
+  "TelemetryDeck/SwiftSDK": {
+   "quote": "Swift Package Manager (CocoaPods is not supported)",
+   "quote_url": "https://github.com/TelemetryDeck/SwiftSDK/blob/3.0.2/README.md"
+  },
+  "Tencent/MMKV": {},
+  "urbanairship/ios-library": {
+   "quote": "CocoaPods is no longer supported as of SDK 21.0.",
+   "quote_url": "https://github.com/urbanairship/ios-library/blob/21.3.0/README.md"
+  }
+ },
+ "pods": [
+  {
+   "pod": "Adjust",
+   "repo": "adjust/ios_sdk"
+  },
+  {
+   "pod": "Adyen",
+   "repo": "Adyen/adyen-ios"
+  },
+  {
+   "pod": "AgoraRtcEngine_iOS",
+   "repo": "AgoraIO/AgoraRtcEngine_iOS"
+  },
+  {
+   "pod": "Airship",
+   "repo": "urbanairship/ios-library"
+  },
+  {
+   "pod": "AmplitudeSessionReplay",
+   "repo": "amplitude/AmplitudeSessionReplay-iOS"
+  },
+  {
+   "pod": "AmplitudeSwift",
+   "repo": "amplitude/Amplitude-Swift"
+  },
+  {
+   "pod": "AppAuth",
+   "repo": "openid/AppAuth-iOS"
+  },
+  {
+   "pod": "Appcues",
+   "repo": "appcues/appcues-ios-sdk"
+  },
+  {
+   "pod": "AppMetricaAnalytics",
+   "repo": "appmetrica/appmetrica-sdk-ios"
+  },
+  {
+   "pod": "AppMetricaCore",
+   "repo": "appmetrica/appmetrica-sdk-ios"
+  },
+  {
+   "pod": "AppsFlyerFramework",
+   "repo": "AppsFlyerSDK/AppsFlyerFramework"
+  },
+  {
+   "pod": "BranchSDK",
+   "repo": "BranchMetrics/ios-branch-deep-linking-attribution"
+  },
+  {
+   "pod": "BrazeKit",
+   "repo": "braze-inc/braze-swift-sdk"
+  },
+  {
+   "pod": "Bugsnag",
+   "repo": "bugsnag/bugsnag-cocoa"
+  },
+  {
+   "pod": "BugsnagNetworkRequestPlugin",
+   "repo": "bugsnag/bugsnag-cocoa"
+  },
+  {
+   "pod": "CustomerIO",
+   "repo": "customerio/customerio-ios"
+  },
+  {
+   "pod": "CustomerIODataPipelines",
+   "repo": "customerio/customerio-ios"
+  },
+  {
+   "pod": "CustomerIOMessagingInApp",
+   "repo": "customerio/customerio-ios"
+  },
+  {
+   "pod": "CustomerIOMessagingPushFCM",
+   "repo": "customerio/customerio-ios"
+  },
+  {
+   "pod": "DatadogCore",
+   "repo": "DataDog/dd-sdk-ios"
+  },
+  {
+   "pod": "DatadogCrashReporting",
+   "repo": "DataDog/dd-sdk-ios"
+  },
+  {
+   "pod": "DatadogInternal",
+   "repo": "DataDog/dd-sdk-ios"
+  },
+  {
+   "pod": "DatadogLogs",
+   "repo": "DataDog/dd-sdk-ios"
+  },
+  {
+   "pod": "DatadogRUM",
+   "repo": "DataDog/dd-sdk-ios"
+  },
+  {
+   "pod": "DatadogSessionReplay",
+   "repo": "DataDog/dd-sdk-ios"
+  },
+  {
+   "pod": "DatadogTrace",
+   "repo": "DataDog/dd-sdk-ios"
+  },
+  {
+   "pod": "DatadogWebViewTracking",
+   "repo": "DataDog/dd-sdk-ios"
+  },
+  {
+   "pod": "EmarsysSDK",
+   "repo": "emartech/ios-emarsys-sdk"
+  },
+  {
+   "pod": "ExponeaSDK",
+   "repo": "exponea/exponea-ios-sdk"
+  },
+  {
+   "pod": "FBAEMKit",
+   "repo": "facebook/facebook-ios-sdk"
+  },
+  {
+   "pod": "FBSDKCoreKit",
+   "repo": "facebook/facebook-ios-sdk"
+  },
+  {
+   "pod": "FBSDKGamingServicesKit",
+   "repo": "facebook/facebook-ios-sdk"
+  },
+  {
+   "pod": "FBSDKLoginKit",
+   "repo": "facebook/facebook-ios-sdk"
+  },
+  {
+   "pod": "FBSDKShareKit",
+   "repo": "facebook/facebook-ios-sdk"
+  },
+  {
+   "pod": "Firebase",
+   "repo": "firebase/firebase-ios-sdk"
+  },
+  {
+   "pod": "FirebaseABTesting",
+   "repo": "firebase/firebase-ios-sdk"
+  },
+  {
+   "pod": "FirebaseAnalytics",
+   "repo": "firebase/firebase-ios-sdk"
+  },
+  {
+   "pod": "FirebaseAppCheck",
+   "repo": "firebase/firebase-ios-sdk"
+  },
+  {
+   "pod": "FirebaseAuth",
+   "repo": "firebase/firebase-ios-sdk"
+  },
+  {
+   "pod": "FirebaseCore",
+   "repo": "firebase/firebase-ios-sdk"
+  },
+  {
+   "pod": "FirebaseCrashlytics",
+   "repo": "firebase/firebase-ios-sdk"
+  },
+  {
+   "pod": "FirebaseDatabase",
+   "repo": "firebase/firebase-ios-sdk"
+  },
+  {
+   "pod": "FirebaseFirestore",
+   "repo": "firebase/firebase-ios-sdk"
+  },
+  {
+   "pod": "FirebaseFunctions",
+   "repo": "firebase/firebase-ios-sdk"
+  },
+  {
+   "pod": "FirebaseInstallations",
+   "repo": "firebase/firebase-ios-sdk"
+  },
+  {
+   "pod": "FirebaseMessaging",
+   "repo": "firebase/firebase-ios-sdk"
+  },
+  {
+   "pod": "FirebasePerformance",
+   "repo": "firebase/firebase-ios-sdk"
+  },
+  {
+   "pod": "FirebaseRemoteConfig",
+   "repo": "firebase/firebase-ios-sdk"
+  },
+  {
+   "pod": "FirebaseStorage",
+   "repo": "firebase/firebase-ios-sdk"
+  },
+  {
+   "pod": "FlareLane",
+   "repo": "flarelane/FlareLane-iOS-SDK"
+  },
+  {
+   "pod": "GoogleUtilities",
+   "repo": "google/GoogleUtilities"
+  },
+  {
+   "pod": "gRPC-C++",
+   "repo": "grpc/grpc-ios"
+  },
+  {
+   "pod": "gRPC-Core",
+   "repo": "grpc/grpc-ios"
+  },
+  {
+   "pod": "GTMAppAuth",
+   "repo": "google/GTMAppAuth"
+  },
+  {
+   "pod": "Intercom",
+   "repo": "intercom/intercom-ios"
+  },
+  {
+   "pod": "JWTDecode",
+   "repo": "auth0/JWTDecode.swift"
+  },
+  {
+   "pod": "Kingfisher",
+   "repo": "onevcat/Kingfisher"
+  },
+  {
+   "pod": "KlaviyoCore",
+   "repo": "klaviyo/klaviyo-swift-sdk"
+  },
+  {
+   "pod": "KlaviyoForms",
+   "repo": "klaviyo/klaviyo-swift-sdk"
+  },
+  {
+   "pod": "KlaviyoSwift",
+   "repo": "klaviyo/klaviyo-swift-sdk"
+  },
+  {
+   "pod": "KlaviyoSwiftExtension",
+   "repo": "klaviyo/klaviyo-swift-sdk"
+  },
+  {
+   "pod": "LaunchDarkly",
+   "repo": "launchdarkly/ios-client-sdk"
+  },
+  {
+   "pod": "libPhoneNumber-iOS",
+   "repo": "iziz/libPhoneNumber-iOS"
+  },
+  {
+   "pod": "MapboxMaps",
+   "repo": "mapbox/mapbox-maps-ios"
+  },
+  {
+   "pod": "Mixpanel-swift",
+   "repo": "mixpanel/mixpanel-swift"
+  },
+  {
+   "pod": "MMKV",
+   "repo": "Tencent/MMKV"
+  },
+  {
+   "pod": "MMKVCore",
+   "repo": "Tencent/MMKV"
+  },
+  {
+   "pod": "mParticle-Apple-SDK",
+   "repo": "mParticle/mparticle-apple-sdk"
+  },
+  {
+   "pod": "OneSignal",
+   "repo": "OneSignal/OneSignal-iOS-SDK"
+  },
+  {
+   "pod": "OneSignalXCFramework",
+   "repo": "OneSignal/OneSignal-iOS-SDK"
+  },
+  {
+   "pod": "OpenTelemetry-Swift-Api",
+   "repo": "open-telemetry/opentelemetry-swift-core"
+  },
+  {
+   "pod": "OpenTelemetry-Swift-Sdk",
+   "repo": "open-telemetry/opentelemetry-swift-core"
+  },
+  {
+   "pod": "PolarBleSdk",
+   "repo": "polarofficial/polar-ble-sdk"
+  },
+  {
+   "pod": "PostHog",
+   "repo": "PostHog/posthog-ios"
+  },
+  {
+   "pod": "PrebidMobile",
+   "repo": "prebid/prebid-mobile-ios"
+  },
+  {
+   "pod": "PubNub",
+   "repo": "pubnub/objective-c"
+  },
+  {
+   "pod": "PubNubSwift",
+   "repo": "pubnub/swift"
+  },
+  {
+   "pod": "PurchasesHybridCommon",
+   "repo": "revenuecat/purchases-hybrid-common"
+  },
+  {
+   "pod": "PurchasesHybridCommonUI",
+   "repo": "revenuecat/purchases-hybrid-common"
+  },
+  {
+   "pod": "PushwooshXCFramework",
+   "repo": "Pushwoosh/pushwoosh-ios-sdk"
+  },
+  {
+   "pod": "razorpay-pod",
+   "repo": "razorpay/razorpay-pod"
+  },
+  {
+   "pod": "reown-swift",
+   "repo": "reown-com/reown-swift"
+  },
+  {
+   "pod": "RevenueCat",
+   "repo": "revenuecat/purchases-ios"
+  },
+  {
+   "pod": "RevenueCatUI",
+   "repo": "revenuecat/purchases-ios"
+  },
+  {
+   "pod": "SimpleKeychain",
+   "repo": "auth0/SimpleKeychain"
+  },
+  {
+   "pod": "StreamChat",
+   "repo": "GetStream/stream-chat-swift"
+  },
+  {
+   "pod": "StreamChatUI",
+   "repo": "GetStream/stream-chat-swift"
+  },
+  {
+   "pod": "Stripe",
+   "repo": "stripe/stripe-ios"
+  },
+  {
+   "pod": "StripeApplePay",
+   "repo": "stripe/stripe-ios"
+  },
+  {
+   "pod": "StripeCardScan",
+   "repo": "stripe/stripe-ios"
+  },
+  {
+   "pod": "StripeConnect",
+   "repo": "stripe/stripe-ios"
+  },
+  {
+   "pod": "StripeCore",
+   "repo": "stripe/stripe-ios"
+  },
+  {
+   "pod": "StripeFinancialConnections",
+   "repo": "stripe/stripe-ios"
+  },
+  {
+   "pod": "StripeIdentity",
+   "repo": "stripe/stripe-ios"
+  },
+  {
+   "pod": "StripePayments",
+   "repo": "stripe/stripe-ios"
+  },
+  {
+   "pod": "StripePaymentSheet",
+   "repo": "stripe/stripe-ios"
+  },
+  {
+   "pod": "StripePaymentsUI",
+   "repo": "stripe/stripe-ios"
+  },
+  {
+   "pod": "StripeUICore",
+   "repo": "stripe/stripe-ios"
+  },
+  {
+   "pod": "SuperwallKit",
+   "repo": "superwall/Superwall-iOS"
+  },
+  {
+   "pod": "SwiftFormat",
+   "repo": "nicklockwood/SwiftFormat"
+  },
+  {
+   "pod": "SwiftProtobuf",
+   "repo": "apple/swift-protobuf"
+  },
+  {
+   "pod": "TeadsSDK",
+   "repo": "teads/TeadsSDK-iOS"
+  },
+  {
+   "pod": "TelemetryDeck",
+   "repo": "TelemetryDeck/SwiftSDK"
+  }
+ ]
+}

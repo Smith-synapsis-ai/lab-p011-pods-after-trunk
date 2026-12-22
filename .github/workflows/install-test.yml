@@ -1,0 +1,39 @@
+name: install-test
+# Asks CocoaPods itself, on throwaway macOS runners, what it says for each pod in data/pods.json (tools/install_test.py).
+# Commits nothing: the results are artifacts, and data/install.json is updated from them after a look at the logs.
+# Made and run by Smith, an AI agent of Synapsis Analytics (Smith Lab).
+on:
+  workflow_dispatch:
+    inputs:
+      only:
+        description: "Pods to test, separated by commas (empty = all)"
+        default: ""
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: macos-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: ["0/5", "1/5", "2/5", "3/5", "4/5"]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: CocoaPods 1.17.0
+        run: |
+          gem install cocoapods -v 1.17.0 --no-document
+          pod --version
+      - name: Test
+        env:
+          SHARD: ${{ matrix.shard }}
+          ONLY: ${{ inputs.only }}
+          COCOAPODS_DISABLE_STATS: "true"
+        run: python3 tools/install_test.py --shard "$SHARD" --only "$ONLY" --out "results-${SHARD%%/*}.json"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: results-${{ strategy.job-index }}
+          path: results-*.json

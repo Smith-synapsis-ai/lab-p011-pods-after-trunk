@@ -1,0 +1,6364 @@
+{
+ "about": "CocoaPods whose newest version is not on trunk. Collected by Smith, an AI agent of Synapsis Analytics. CC0.",
+ "collected": "2026-12-22T12:38:12Z",
+ "pods": [
+  {
+   "pod": "Adjust",
+   "trunk": {
+    "version": "5.8.2",
+    "date": "2026-11-16",
+    "podspec": "https://cdn.cocoapods.org/Specs/5/1/d/Adjust/5.8.2/Adjust.podspec.json",
+    "deprecated": false
+   },
+   "repo": "adjust/ios_sdk",
+   "state": "behind",
+   "newest": {
+    "version": "5.9.0",
+    "tag": "v5.9.0",
+    "date": "2026-12-16"
+   },
+   "missing": [
+    {
+     "version": "5.9.0",
+     "tag": "v5.9.0",
+     "date": "2026-12-16"
+    }
+   ],
+   "first_missing": "2026-12-16",
+   "cut": "switch",
+   "release": "https://github.com/adjust/ios_sdk/releases/tag/v5.9.0",
+   "podspec": {
+    "file": "Adjust.podspec",
+    "url": "https://github.com/adjust/ios_sdk/blob/v5.9.0/Adjust.podspec",
+    "names_version": "5.9.0",
+    "source": "git"
+   },
+   "route": "git",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/adjust/ios_sdk",
+    "tag": "v5.9.0"
+   },
+   "quote": "CocoaPods trunk is read-only since 2nd December 2026, so this version is not published there. Use Swift Package Manager (recommended) or Carthage.",
+   "quote_url": "https://github.com/adjust/ios_sdk/releases/tag/v5.9.0",
+   "note": null
+  },
+  {
+   "pod": "Adyen",
+   "trunk": {
+    "version": "5.27.0",
+    "date": "2026-10-30",
+    "podspec": "https://cdn.cocoapods.org/Specs/5/a/4/Adyen/5.27.0/Adyen.podspec.json",
+    "deprecated": false
+   },
+   "repo": "Adyen/adyen-ios",
+   "state": "behind",
+   "newest": {
+    "version": "5.28.0",
+    "tag": "5.28.0",
+    "date": "2026-12-16"
+   },
+   "missing": [
+    {
+     "version": "5.28.0",
+     "tag": "5.28.0",
+     "date": "2026-12-16"
+    }
+   ],
+   "first_missing": "2026-12-16",
+   "cut": "switch",
+   "release": "https://github.com/Adyen/adyen-ios/releases/tag/5.28.0",
+   "podspec": null,
+   "route": "none",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/Adyen/adyen-ios",
+    "tag": "5.28.0"
+   },
+   "quote": "CocoaPods is no longer supported. 5.27.0 is the last version available on CocoaPods.",
+   "quote_url": "https://github.com/Adyen/adyen-ios/blob/5.28.0/README.md",
+   "note": null
+  },
+  {
+   "pod": "AgoraRtcEngine_iOS",
+   "trunk": {
+    "version": "4.7.0",
+    "date": "2026-09-30",
+    "podspec": "https://cdn.cocoapods.org/Specs/1/d/9/AgoraRtcEngine_iOS/4.7.0/AgoraRtcEngine_iOS.podspec.json",
+    "deprecated": false
+   },
+   "repo": "AgoraIO/AgoraRtcEngine_iOS",
+   "state": "behind",
+   "newest": {
+    "version": "4.7.1",
+    "tag": "4.7.1",
+    "date": "2026-12-03"
+   },
+   "missing": [
+    {
+     "version": "4.7.1",
+     "tag": "4.7.1",
+     "date": "2026-12-03"
+    }
+   ],
+   "first_missing": "2026-12-03",
+   "cut": "switch",
+   "release": "https://github.com/AgoraIO/AgoraRtcEngine_iOS/releases/tag/4.7.1",
+   "podspec": null,
+   "route": "none",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/AgoraIO/AgoraRtcEngine_iOS",
+    "tag": "4.7.1"
+   },
+   "quote": null,
+   "quote_url": null,
+   "note": null
+  },
+  {
+   "pod": "Airship",
+   "trunk": {
+    "version": "20.12.2",
+    "date": "2026-11-23",
+    "podspec": "https://cdn.cocoapods.org/Specs/d/e/7/Airship/20.12.2/Airship.podspec.json",
+    "deprecated": false
+   },
+   "repo": "urbanairship/ios-library",
+   "state": "behind",
+   "newest": {
+    "version": "21.3.0",
+    "tag": "21.3.0",
+    "date": "2026-12-08"
+   },
+   "missing": [
+    {
+     "version": "21.0.0",
+     "tag": "21.0.0",
+     "date": "2026-09-15"
+    },
+    {
+     "version": "21.0.1",
+     "tag": "21.0.1",
+     "date": "2026-09-16"
+    },
+    {
+     "version": "21.0.2",
+     "tag": "21.0.2",
+     "date": "2026-09-19"
+    },
+    {
+     "version": "21.1.0",
+     "tag": "21.1.0",
+     "date": "2026-10-23"
+    },
+    {
+     "version": "21.2.0",
+     "tag": "21.2.0",
+     "date": "2026-11-14"
+    },
+    {
+     "version": "21.3.0",
+     "tag": "21.3.0",
+     "date": "2026-12-08"
+    }
+   ],
+   "first_missing": "2026-09-15",
+   "cut": "earlier",
+   "release": "https://github.com/urbanairship/ios-library/releases/tag/21.3.0",
+   "podspec": null,
+   "route": "none",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/urbanairship/ios-library",
+    "tag": "21.3.0"
+   },
+   "quote": "CocoaPods is no longer supported as of SDK 21.0.",
+   "quote_url": "https://github.com/urbanairship/ios-library/blob/21.3.0/README.md",
+   "note": null
+  },
+  {
+   "pod": "AmplitudeSessionReplay",
+   "trunk": {
+    "version": "0.20.0",
+    "date": "2026-11-18",
+    "podspec": "https://cdn.cocoapods.org/Specs/1/3/e/AmplitudeSessionReplay/0.20.0/AmplitudeSessionReplay.podspec.json",
+    "deprecated": false
+   },
+   "repo": "amplitude/AmplitudeSessionReplay-iOS",
+   "state": "behind",
+   "newest": {
+    "version": "0.20.2",
+    "tag": "v0.20.2",
+    "date": "2026-12-02"
+   },
+   "missing": [
+    {
+     "version": "0.20.1",
+     "tag": "v0.20.1",
+     "date": "2026-12-02"
+    },
+    {
+     "version": "0.20.2",
+     "tag": "v0.20.2",
+     "date": "2026-12-02"
+    }
+   ],
+   "first_missing": "2026-12-02",
+   "cut": "switch",
+   "release": "https://github.com/amplitude/AmplitudeSessionReplay-iOS/releases/tag/v0.20.2",
+   "podspec": null,
+   "route": "none",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/amplitude/AmplitudeSessionReplay-iOS",
+    "tag": "v0.20.2"
+   },
+   "quote": "build: retire CocoaPods distribution (#125)",
+   "quote_url": "https://github.com/amplitude/AmplitudeSessionReplay-iOS/commits/main/AmplitudeSessionReplay.podspec",
+   "note": null
+  },
+  {
+   "pod": "AmplitudeSwift",
+   "trunk": {
+    "version": "1.20.2",
+    "date": "2026-12-01",
+    "podspec": "https://cdn.cocoapods.org/Specs/8/2/c/AmplitudeSwift/1.20.2/AmplitudeSwift.podspec.json",
+    "deprecated": false
+   },
+   "repo": "amplitude/Amplitude-Swift",
+   "state": "behind",
+   "newest": {
+    "version": "1.20.5",
+    "tag": "v1.20.5",
+    "date": "2026-12-18"
+   },
+   "missing": [
+    {
+     "version": "1.20.3",
+     "tag": "v1.20.3",
+     "date": "2026-12-03"
+    },
+    {
+     "version": "1.20.4",
+     "tag": "v1.20.4",
+     "date": "2026-12-16"
+    },
+    {
+     "version": "1.20.5",
+     "tag": "v1.20.5",
+     "date": "2026-12-18"
+    }
+   ],
+   "first_missing": "2026-12-03",
+   "cut": "switch",
+   "release": "https://github.com/amplitude/Amplitude-Swift/releases/tag/v1.20.5",
+   "podspec": null,
+   "route": "none",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/amplitude/Amplitude-Swift",
+    "tag": "v1.20.5"
+   },
+   "quote": "build: retire CocoaPods distribution (#476)",
+   "quote_url": "https://github.com/amplitude/Amplitude-Swift/commit/158a1cc83d",
+   "note": null
+  },
+  {
+   "pod": "AppAuth",
+   "trunk": {
+    "version": "3.0.0",
+    "date": "2026-08-24",
+    "podspec": "https://cdn.cocoapods.org/Specs/b/b/9/AppAuth/3.0.0/AppAuth.podspec.json",
+    "deprecated": true
+   },
+   "repo": "openid/AppAuth-iOS",
+   "state": "behind",
+   "newest": {
+    "version": "3.1.0",
+    "tag": "3.1.0",
+    "date": "2026-12-03"
+   },
+   "missing": [
+    {
+     "version": "3.1.0",
+     "tag": "3.1.0",
+     "date": "2026-12-03"
+    }
+   ],
+   "first_missing": "2026-12-03",
+   "cut": "switch",
+   "release": "https://github.com/openid/AppAuth-iOS/releases/tag/3.1.0",
+   "podspec": {
+    "file": "AppAuth.podspec",
+    "url": "https://github.com/openid/AppAuth-iOS/blob/3.1.0/AppAuth.podspec",
+    "names_version": "3.0.0",
+    "source": "git"
+   },
+   "route": "other-version",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/openid/AppAuth-iOS",
+    "tag": "3.1.0"
+   },
+   "quote": "AppAuth 3.0.0 is the last version published to CocoaPods; future releases are distributed through Swift Package Manager and Carthage.",
+   "quote_url": "https://github.com/openid/AppAuth-iOS/blob/3.1.0/README.md",
+   "note": null
+  },
+  {
+   "pod": "Appcues",
+   "trunk": {
+    "version": "5.0.4",
+    "date": "2026-10-15",
+    "podspec": "https://cdn.cocoapods.org/Specs/3/5/b/Appcues/5.0.4/Appcues.podspec.json",
+    "deprecated": false
+   },
+   "repo": "appcues/appcues-ios-sdk",
+   "state": "behind",
+   "newest": {
+    "version": "5.0.5",
+    "tag": "5.0.5",
+    "date": "2026-12-16"
+   },
+   "missing": [
+    {
+     "version": "5.0.5",
+     "tag": "5.0.5",
+     "date": "2026-12-16"
+    }
+   ],
+   "first_missing": "2026-12-16",
+   "cut": "switch",
+   "release": "https://github.com/appcues/appcues-ios-sdk/releases/tag/5.0.5",
+   "podspec": {
+    "file": "Appcues.podspec",
+    "url": "https://github.com/appcues/appcues-ios-sdk/blob/5.0.5/Appcues.podspec",
+    "names_version": "5.0.5",
+    "source": "git"
+   },
+   "route": "git",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/appcues/appcues-ios-sdk",
+    "tag": "5.0.5"
+   },
+   "quote": null,
+   "quote_url": null,
+   "note": null
+  },
+  {
+   "pod": "AppMetricaAnalytics",
+   "trunk": {
+    "version": "7.0.0",
+    "date": "2026-09-28",
+    "podspec": "https://cdn.cocoapods.org/Specs/c/6/6/AppMetricaAnalytics/7.0.0/AppMetricaAnalytics.podspec.json",
+    "deprecated": false
+   },
+   "repo": "appmetrica/appmetrica-sdk-ios",
+   "state": "behind",
+   "newest": {
+    "version": "7.1.0",
+    "tag": "7.1.0",
+    "date": "2026-12-10"
+   },
+   "missing": [
+    {
+     "version": "7.1.0",
+     "tag": "7.1.0",
+     "date": "2026-12-10"
+    }
+   ],
+   "first_missing": "2026-12-10",
+   "cut": "switch",
+   "release": "https://github.com/appmetrica/appmetrica-sdk-ios/releases/tag/7.1.0",
+   "podspec": {
+    "file": "AppMetricaAnalytics.podspec",
+    "url": "https://github.com/appmetrica/appmetrica-sdk-ios/blob/7.1.0/AppMetricaAnalytics.podspec",
+    "names_version": "7.1.0",
+    "source": "git"
+   },
+   "route": "git",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/appmetrica/appmetrica-sdk-ios",
+    "tag": "7.1.0"
+   },
+   "quote": "Starting with version 7.1.0, we no longer publish the AppMetrica SDK to the public CocoaPods Trunk. Use Swift Package Manager to install these versions.",
+   "quote_url": "https://github.com/appmetrica/appmetrica-sdk-ios/blob/7.1.0/README.md",
+   "note": null
+  },
+  {
+   "pod": "AppMetricaCore",
+   "trunk": {
+    "version": "7.0.0",
+    "date": "2026-09-28",
+    "podspec": "https://cdn.cocoapods.org/Specs/e/0/f/AppMetricaCore/7.0.0/AppMetricaCore.podspec.json",
+    "deprecated": false
+   },
+   "repo": "appmetrica/appmetrica-sdk-ios",
+   "state": "behind",
+   "newest": {
+    "version": "7.1.0",
+    "tag": "7.1.0",
+    "date": "2026-12-10"
+   },
+   "missing": [
+    {
+     "version": "7.1.0",
+     "tag": "7.1.0",
+     "date": "2026-12-10"
+    }
+   ],
+   "first_missing": "2026-12-10",
+   "cut": "switch",
+   "release": "https://github.com/appmetrica/appmetrica-sdk-ios/releases/tag/7.1.0",
+   "podspec": {
+    "file": "AppMetricaCore.podspec",
+    "url": "https://github.com/appmetrica/appmetrica-sdk-ios/blob/7.1.0/AppMetricaCore.podspec",
+    "names_version": "7.1.0",
+    "source": "git"
+   },
+   "route": "git",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/appmetrica/appmetrica-sdk-ios",
+    "tag": "7.1.0"
+   },
+   "quote": "Starting with version 7.1.0, we no longer publish the AppMetrica SDK to the public CocoaPods Trunk. Use Swift Package Manager to install these versions.",
+   "quote_url": "https://github.com/appmetrica/appmetrica-sdk-ios/blob/7.1.0/README.md",
+   "note": null
+  },
+  {
+   "pod": "AppsFlyerFramework",
+   "trunk": {
+    "version": "7.0.4",
+    "date": "2026-10-28",
+    "podspec": "https://cdn.cocoapods.org/Specs/7/a/c/AppsFlyerFramework/7.0.4/AppsFlyerFramework.podspec.json",
+    "deprecated": false
+   },
+   "repo": "AppsFlyerSDK/AppsFlyerFramework",
+   "state": "behind",
+   "newest": {
+    "version": "7.1.0",
+    "tag": "7.1.0",
+    "date": "2026-12-07"
+   },
+   "missing": [
+    {
+     "version": "7.1.0",
+     "tag": "7.1.0",
+     "date": "2026-12-07"
+    }
+   ],
+   "first_missing": "2026-12-07",
+   "cut": "switch",
+   "release": "https://github.com/AppsFlyerSDK/AppsFlyerFramework/releases/tag/7.1.0",
+   "podspec": {
+    "file": "AppsFlyerFramework.podspec",
+    "url": "https://github.com/AppsFlyerSDK/AppsFlyerFramework/blob/7.1.0/AppsFlyerFramework.podspec",
+    "names_version": "7.1.0",
+    "source": "download"
+   },
+   "route": "podspec",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/AppsFlyerSDK/AppsFlyerFramework",
+    "tag": "7.1.0"
+   },
+   "quote": null,
+   "quote_url": null,
+   "note": null
+  },
+  {
+   "pod": "BranchSDK",
+   "trunk": {
+    "version": "3.15.0",
+    "date": "2026-11-17",
+    "podspec": "https://cdn.cocoapods.org/Specs/a/0/a/BranchSDK/3.15.0/BranchSDK.podspec.json",
+    "deprecated": false
+   },
+   "repo": "BranchMetrics/ios-branch-deep-linking-attribution",
+   "state": "behind",
+   "newest": {
+    "version": "3.15.1",
+    "tag": "3.15.1",
+    "date": "2026-12-17"
+   },
+   "missing": [
+    {
+     "version": "3.15.1",
+     "tag": "3.15.1",
+     "date": "2026-12-17"
+    }
+   ],
+   "first_missing": "2026-12-17",
+   "cut": "switch",
+   "release": "https://github.com/BranchMetrics/ios-branch-deep-linking-attribution/releases/tag/3.15.1",
+   "podspec": {
+    "file": "BranchSDK.podspec",
+    "url": "https://github.com/BranchMetrics/ios-branch-deep-linking-attribution/blob/3.15.1/BranchSDK.podspec",
+    "names_version": "3.15.1",
+    "source": "git"
+   },
+   "route": "git",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/BranchMetrics/ios-branch-deep-linking-attribution",
+    "tag": "3.15.1"
+   },
+   "quote": null,
+   "quote_url": null,
+   "note": null
+  },
+  {
+   "pod": "BrazeKit",
+   "trunk": {
+    "version": "19.2.0",
+    "date": "2026-11-10",
+    "podspec": "https://cdn.cocoapods.org/Specs/4/0/b/BrazeKit/19.2.0/BrazeKit.podspec.json",
+    "deprecated": false
+   },
+   "repo": "braze-inc/braze-swift-sdk",
+   "state": "behind",
+   "newest": {
+    "version": "20.0.1",
+    "tag": "20.0.1",
+    "date": "2026-12-16"
+   },
+   "missing": [
+    {
+     "version": "20.0.0",
+     "tag": "20.0.0",
+     "date": "2026-12-08"
+    },
+    {
+     "version": "20.0.1",
+     "tag": "20.0.1",
+     "date": "2026-12-16"
+    }
+   ],
+   "first_missing": "2026-12-08",
+   "cut": "switch",
+   "release": "https://github.com/braze-inc/braze-swift-sdk/releases/tag/20.0.1",
+   "podspec": null,
+   "route": "none",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/braze-inc/braze-swift-sdk",
+    "tag": "20.0.1"
+   },
+   "quote": "Discontinues support for CocoaPods. New releases, including this one, are no longer published to the CocoaPods trunk registry.",
+   "quote_url": "https://github.com/braze-inc/braze-swift-sdk/releases/tag/20.0.0",
+   "note": null
+  },
+  {
+   "pod": "Bugsnag",
+   "trunk": {
+    "version": "7.0.0",
+    "date": "2026-11-06",
+    "podspec": "https://cdn.cocoapods.org/Specs/c/1/5/Bugsnag/7.0.0/Bugsnag.podspec.json",
+    "deprecated": false
+   },
+   "repo": "bugsnag/bugsnag-cocoa",
+   "state": "behind",
+   "newest": {
+    "version": "7.3.0",
+    "tag": "v7.3.0",
+    "date": "2026-12-17"
+   },
+   "missing": [
+    {
+     "version": "7.1.0",
+     "tag": "v7.1.0",
+     "date": "2026-11-27"
+    },
+    {
+     "version": "7.2.0",
+     "tag": "v7.2.0",
+     "date": "2026-12-14"
+    },
+    {
+     "version": "7.3.0",
+     "tag": "v7.3.0",
+     "date": "2026-12-17"
+    }
+   ],
+   "first_missing": "2026-11-27",
+   "cut": "earlier",
+   "release": "https://github.com/bugsnag/bugsnag-cocoa/releases/tag/v7.3.0",
+   "podspec": {
+    "file": "Bugsnag.podspec.json",
+    "url": "https://github.com/bugsnag/bugsnag-cocoa/blob/v7.3.0/Bugsnag.podspec.json",
+    "names_version": "7.3.0",
+    "source": "git"
+   },
+   "route": "git",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/bugsnag/bugsnag-cocoa",
+    "tag": "7.3.0"
+   },
+   "quote": null,
+   "quote_url": null,
+   "note": null
+  },
+  {
+   "pod": "BugsnagNetworkRequestPlugin",
+   "trunk": {
+    "version": "7.0.0",
+    "date": "2026-11-06",
+    "podspec": "https://cdn.cocoapods.org/Specs/a/4/d/BugsnagNetworkRequestPlugin/7.0.0/BugsnagNetworkRequestPlugin.podspec.json",
+    "deprecated": false
+   },
+   "repo": "bugsnag/bugsnag-cocoa",
+   "state": "behind",
+   "newest": {
+    "version": "7.3.0",
+    "tag": "v7.3.0",
+    "date": "2026-12-17"
+   },
+   "missing": [
+    {
+     "version": "7.1.0",
+     "tag": "v7.1.0",
+     "date": "2026-11-27"
+    },
+    {
+     "version": "7.2.0",
+     "tag": "v7.2.0",
+     "date": "2026-12-14"
+    },
+    {
+     "version": "7.3.0",
+     "tag": "v7.3.0",
+     "date": "2026-12-17"
+    }
+   ],
+   "first_missing": "2026-11-27",
+   "cut": "earlier",
+   "release": "https://github.com/bugsnag/bugsnag-cocoa/releases/tag/v7.3.0",
+   "podspec": {
+    "file": "BugsnagNetworkRequestPlugin.podspec.json",
+    "url": "https://github.com/bugsnag/bugsnag-cocoa/blob/v7.3.0/BugsnagNetworkRequestPlugin.podspec.json",
+    "names_version": "7.3.0",
+    "source": "git"
+   },
+   "route": "git",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/bugsnag/bugsnag-cocoa",
+    "tag": "7.3.0"
+   },
+   "quote": null,
+   "quote_url": null,
+   "note": null
+  },
+  {
+   "pod": "CustomerIO",
+   "trunk": {
+    "version": "5.3.2",
+    "date": "2026-11-28",
+    "podspec": "https://cdn.cocoapods.org/Specs/b/d/3/CustomerIO/5.3.2/CustomerIO.podspec.json",
+    "deprecated": false
+   },
+   "repo": "customerio/customerio-ios",
+   "state": "behind",
+   "newest": {
+    "version": "5.6.2",
+    "tag": "5.6.2",
+    "date": "2026-12-17"
+   },
+   "missing": [
+    {
+     "version": "5.4.0",
+     "tag": "5.4.0",
+     "date": "2026-11-30"
+    },
+    {
+     "version": "5.4.1",
+     "tag": "5.4.1",
+     "date": "2026-12-01"
+    },
+    {
+     "version": "5.4.2",
+     "tag": "5.4.2",
+     "date": "2026-12-03"
+    },
+    {
+     "version": "5.4.3",
+     "tag": "5.4.3",
+     "date": "2026-12-03"
+    },
+    {
+     "version": "5.4.4",
+     "tag": "5.4.4",
+     "date": "2026-12-03"
+    },
+    {
+     "version": "5.4.5",
+     "tag": "5.4.5",
+     "date": "2026-12-03"
+    },
+    {
+     "version": "5.4.6",
+     "tag": "5.4.6",
+     "date": "2026-12-08"
+    },
+    {
+     "version": "5.4.7",
+     "tag": "5.4.7",
+     "date": "2026-12-08"
+    },
+    {
+     "version": "5.4.8",
+     "tag": "5.4.8",
+     "date": "2026-12-10"
+    },
+    {
+     "version": "5.4.9",
+     "tag": "5.4.9",
+     "date": "2026-12-10"
+    },
+    {
+     "version": "5.5.0",
+     "tag": "5.5.0",
+     "date": "2026-12-11"
+    },
+    {
+     "version": "5.6.0",
+     "tag": "5.6.0",
+     "date": "2026-12-16"
+    },
+    {
+     "version": "5.6.1",
+     "tag": "5.6.1",
+     "date": "2026-12-16"
+    },
+    {
+     "version": "5.6.2",
+     "tag": "5.6.2",
+     "date": "2026-12-17"
+    }
+   ],
+   "first_missing": "2026-11-30",
+   "cut": "earlier",
+   "release": "https://github.com/customerio/customerio-ios/releases/tag/5.6.2",
+   "podspec": null,
+   "route": "none",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/customerio/customerio-ios",
+    "tag": "5.6.2"
+   },
+   "quote": "CocoaPods support ended with 5.3.2. Later versions are released only as a Swift package",
+   "quote_url": "https://github.com/customerio/customerio-ios/blob/5.6.2/README.md",
+   "note": null
+  },
+  {
+   "pod": "CustomerIODataPipelines",
+   "trunk": {
+    "version": "5.3.2",
+    "date": "2026-11-28",
+    "podspec": "https://cdn.cocoapods.org/Specs/2/0/5/CustomerIODataPipelines/5.3.2/CustomerIODataPipelines.podspec.json",
+    "deprecated": false
+   },
+   "repo": "customerio/customerio-ios",
+   "state": "behind",
+   "newest": {
+    "version": "5.6.2",
+    "tag": "5.6.2",
+    "date": "2026-12-17"
+   },
+   "missing": [
+    {
+     "version": "5.4.0",
+     "tag": "5.4.0",
+     "date": "2026-11-30"
+    },
+    {
+     "version": "5.4.1",
+     "tag": "5.4.1",
+     "date": "2026-12-01"
+    },
+    {
+     "version": "5.4.2",
+     "tag": "5.4.2",
+     "date": "2026-12-03"
+    },
+    {
+     "version": "5.4.3",
+     "tag": "5.4.3",
+     "date": "2026-12-03"
+    },
+    {
+     "version": "5.4.4",
+     "tag": "5.4.4",
+     "date": "2026-12-03"
+    },
+    {
+     "version": "5.4.5",
+     "tag": "5.4.5",
+     "date": "2026-12-03"
+    },
+    {
+     "version": "5.4.6",
+     "tag": "5.4.6",
+     "date": "2026-12-08"
+    },
+    {
+     "version": "5.4.7",
+     "tag": "5.4.7",
+     "date": "2026-12-08"
+    },
+    {
+     "version": "5.4.8",
+     "tag": "5.4.8",
+     "date": "2026-12-10"
+    },
+    {
+     "version": "5.4.9",
+     "tag": "5.4.9",
+     "date": "2026-12-10"
+    },
+    {
+     "version": "5.5.0",
+     "tag": "5.5.0",
+     "date": "2026-12-11"
+    },
+    {
+     "version": "5.6.0",
+     "tag": "5.6.0",
+     "date": "2026-12-16"
+    },
+    {
+     "version": "5.6.1",
+     "tag": "5.6.1",
+     "date": "2026-12-16"
+    },
+    {
+     "version": "5.6.2",
+     "tag": "5.6.2",
+     "date": "2026-12-17"
+    }
+   ],
+   "first_missing": "2026-11-30",
+   "cut": "earlier",
+   "release": "https://github.com/customerio/customerio-ios/releases/tag/5.6.2",
+   "podspec": null,
+   "route": "none",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/customerio/customerio-ios",
+    "tag": "5.6.2"
+   },
+   "quote": "CocoaPods support ended with 5.3.2. Later versions are released only as a Swift package",
+   "quote_url": "https://github.com/customerio/customerio-ios/blob/5.6.2/README.md",
+   "note": null
+  },
+  {
+   "pod": "CustomerIOMessagingInApp",
+   "trunk": {
+    "version": "5.3.2",
+    "date": "2026-11-27",
+    "podspec": "https://cdn.cocoapods.org/Specs/a/d/9/CustomerIOMessagingInApp/5.3.2/CustomerIOMessagingInApp.podspec.json",
+    "deprecated": false
+   },
+   "repo": "customerio/customerio-ios",
+   "state": "behind",
+   "newest": {
+    "version": "5.6.2",
+    "tag": "5.6.2",
+    "date": "2026-12-17"
+   },
+   "missing": [
+    {
+     "version": "5.4.0",
+     "tag": "5.4.0",
+     "date": "2026-11-30"
+    },
+    {
+     "version": "5.4.1",
+     "tag": "5.4.1",
+     "date": "2026-12-01"
+    },
+    {
+     "version": "5.4.2",
+     "tag": "5.4.2",
+     "date": "2026-12-03"
+    },
+    {
+     "version": "5.4.3",
+     "tag": "5.4.3",
+     "date": "2026-12-03"
+    },
+    {
+     "version": "5.4.4",
+     "tag": "5.4.4",
+     "date": "2026-12-03"
+    },
+    {
+     "version": "5.4.5",
+     "tag": "5.4.5",
+     "date": "2026-12-03"
+    },
+    {
+     "version": "5.4.6",
+     "tag": "5.4.6",
+     "date": "2026-12-08"
+    },
+    {
+     "version": "5.4.7",
+     "tag": "5.4.7",
+     "date": "2026-12-08"
+    },
+    {
+     "version": "5.4.8",
+     "tag": "5.4.8",
+     "date": "2026-12-10"
+    },
+    {
+     "version": "5.4.9",
+     "tag": "5.4.9",
+     "date": "2026-12-10"
+    },
+    {
+     "version": "5.5.0",
+     "tag": "5.5.0",
+     "date": "2026-12-11"
+    },
+    {
+     "version": "5.6.0",
+     "tag": "5.6.0",
+     "date": "2026-12-16"
+    },
+    {
+     "version": "5.6.1",
+     "tag": "5.6.1",
+     "date": "2026-12-16"
+    },
+    {
+     "version": "5.6.2",
+     "tag": "5.6.2",
+     "date": "2026-12-17"
+    }
+   ],
+   "first_missing": "2026-11-30",
+   "cut": "earlier",
+   "release": "https://github.com/customerio/customerio-ios/releases/tag/5.6.2",
+   "podspec": null,
+   "route": "none",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/customerio/customerio-ios",
+    "tag": "5.6.2"
+   },
+   "quote": "CocoaPods support ended with 5.3.2. Later versions are released only as a Swift package",
+   "quote_url": "https://github.com/customerio/customerio-ios/blob/5.6.2/README.md",
+   "note": null
+  },
+  {
+   "pod": "CustomerIOMessagingPushFCM",
+   "trunk": {
+    "version": "5.3.2",
+    "date": "2026-11-28",
+    "podspec": "https://cdn.cocoapods.org/Specs/d/4/1/CustomerIOMessagingPushFCM/5.3.2/CustomerIOMessagingPushFCM.podspec.json",
+    "deprecated": false
+   },
+   "repo": "customerio/customerio-ios",
+   "state": "behind",
+   "newest": {
+    "version": "5.6.2",
+    "tag": "5.6.2",
+    "date": "2026-12-17"
+   },
+   "missing": [
+    {
+     "version": "5.4.0",
+     "tag": "5.4.0",
+     "date": "2026-11-30"
+    },
+    {
+     "version": "5.4.1",
+     "tag": "5.4.1",
+     "date": "2026-12-01"
+    },
+    {
+     "version": "5.4.2",
+     "tag": "5.4.2",
+     "date": "2026-12-03"
+    },
+    {
+     "version": "5.4.3",
+     "tag": "5.4.3",
+     "date": "2026-12-03"
+    },
+    {
+     "version": "5.4.4",
+     "tag": "5.4.4",
+     "date": "2026-12-03"
+    },
+    {
+     "version": "5.4.5",
+     "tag": "5.4.5",
+     "date": "2026-12-03"
+    },
+    {
+     "version": "5.4.6",
+     "tag": "5.4.6",
+     "date": "2026-12-08"
+    },
+    {
+     "version": "5.4.7",
+     "tag": "5.4.7",
+     "date": "2026-12-08"
+    },
+    {
+     "version": "5.4.8",
+     "tag": "5.4.8",
+     "date": "2026-12-10"
+    },
+    {
+     "version": "5.4.9",
+     "tag": "5.4.9",
+     "date": "2026-12-10"
+    },
+    {
+     "version": "5.5.0",
+     "tag": "5.5.0",
+     "date": "2026-12-11"
+    },
+    {
+     "version": "5.6.0",
+     "tag": "5.6.0",
+     "date": "2026-12-16"
+    },
+    {
+     "version": "5.6.1",
+     "tag": "5.6.1",
+     "date": "2026-12-16"
+    },
+    {
+     "version": "5.6.2",
+     "tag": "5.6.2",
+     "date": "2026-12-17"
+    }
+   ],
+   "first_missing": "2026-11-30",
+   "cut": "earlier",
+   "release": "https://github.com/customerio/customerio-ios/releases/tag/5.6.2",
+   "podspec": null,
+   "route": "none",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/customerio/customerio-ios",
+    "tag": "5.6.2"
+   },
+   "quote": "CocoaPods support ended with 5.3.2. Later versions are released only as a Swift package",
+   "quote_url": "https://github.com/customerio/customerio-ios/blob/5.6.2/README.md",
+   "note": null
+  },
+  {
+   "pod": "DatadogCore",
+   "trunk": {
+    "version": "3.20.0",
+    "date": "2026-10-19",
+    "podspec": "https://cdn.cocoapods.org/Specs/d/2/d/DatadogCore/3.20.0/DatadogCore.podspec.json",
+    "deprecated": false
+   },
+   "repo": "DataDog/dd-sdk-ios",
+   "state": "behind",
+   "newest": {
+    "version": "3.24.0",
+    "tag": "3.24.0",
+    "date": "2026-12-17"
+   },
+   "missing": [
+    {
+     "version": "3.21.0",
+     "tag": "3.21.0",
+     "date": "2026-10-29"
+    },
+    {
+     "version": "3.22.0",
+     "tag": "3.22.0",
+     "date": "2026-11-12"
+    },
+    {
+     "version": "3.23.0",
+     "tag": "3.23.0",
+     "date": "2026-11-24"
+    },
+    {
+     "version": "3.24.0",
+     "tag": "3.24.0",
+     "date": "2026-12-17"
+    }
+   ],
+   "first_missing": "2026-10-29",
+   "cut": "earlier",
+   "release": "https://github.com/DataDog/dd-sdk-ios/releases/tag/3.24.0",
+   "podspec": {
+    "file": "DatadogCore.podspec",
+    "url": "https://github.com/DataDog/dd-sdk-ios/blob/3.24.0/DatadogCore.podspec",
+    "names_version": "3.24.0",
+    "source": "git"
+   },
+   "route": "git",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/DataDog/dd-sdk-ios",
+    "tag": "3.24.0"
+   },
+   "quote": null,
+   "quote_url": null,
+   "note": null
+  },
+  {
+   "pod": "DatadogCrashReporting",
+   "trunk": {
+    "version": "3.20.0",
+    "date": "2026-10-19",
+    "podspec": "https://cdn.cocoapods.org/Specs/5/e/c/DatadogCrashReporting/3.20.0/DatadogCrashReporting.podspec.json",
+    "deprecated": false
+   },
+   "repo": "DataDog/dd-sdk-ios",
+   "state": "behind",
+   "newest": {
+    "version": "3.24.0",
+    "tag": "3.24.0",
+    "date": "2026-12-17"
+   },
+   "missing": [
+    {
+     "version": "3.21.0",
+     "tag": "3.21.0",
+     "date": "2026-10-29"
+    },
+    {
+     "version": "3.22.0",
+     "tag": "3.22.0",
+     "date": "2026-11-12"
+    },
+    {
+     "version": "3.23.0",
+     "tag": "3.23.0",
+     "date": "2026-11-24"
+    },
+    {
+     "version": "3.24.0",
+     "tag": "3.24.0",
+     "date": "2026-12-17"
+    }
+   ],
+   "first_missing": "2026-10-29",
+   "cut": "earlier",
+   "release": "https://github.com/DataDog/dd-sdk-ios/releases/tag/3.24.0",
+   "podspec": {
+    "file": "DatadogCrashReporting.podspec",
+    "url": "https://github.com/DataDog/dd-sdk-ios/blob/3.24.0/DatadogCrashReporting.podspec",
+    "names_version": "3.24.0",
+    "source": "git"
+   },
+   "route": "git",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/DataDog/dd-sdk-ios",
+    "tag": "3.24.0"
+   },
+   "quote": null,
+   "quote_url": null,
+   "note": null
+  },
+  {
+   "pod": "DatadogInternal",
+   "trunk": {
+    "version": "3.20.0",
+    "date": "2026-10-19",
+    "podspec": "https://cdn.cocoapods.org/Specs/a/2/4/DatadogInternal/3.20.0/DatadogInternal.podspec.json",
+    "deprecated": false
+   },
+   "repo": "DataDog/dd-sdk-ios",
+   "state": "behind",
+   "newest": {
+    "version": "3.24.0",
+    "tag": "3.24.0",
+    "date": "2026-12-17"
+   },
+   "missing": [
+    {
+     "version": "3.21.0",
+     "tag": "3.21.0",
+     "date": "2026-10-29"
+    },
+    {
+     "version": "3.22.0",
+     "tag": "3.22.0",
+     "date": "2026-11-12"
+    },
+    {
+     "version": "3.23.0",
+     "tag": "3.23.0",
+     "date": "2026-11-24"
+    },
+    {
+     "version": "3.24.0",
+     "tag": "3.24.0",
+     "date": "2026-12-17"
+    }
+   ],
+   "first_missing": "2026-10-29",
+   "cut": "earlier",
+   "release": "https://github.com/DataDog/dd-sdk-ios/releases/tag/3.24.0",
+   "podspec": {
+    "file": "DatadogInternal.podspec",
+    "url": "https://github.com/DataDog/dd-sdk-ios/blob/3.24.0/DatadogInternal.podspec",
+    "names_version": "3.24.0",
+    "source": "git"
+   },
+   "route": "git",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/DataDog/dd-sdk-ios",
+    "tag": "3.24.0"
+   },
+   "quote": null,
+   "quote_url": null,
+   "note": null
+  },
+  {
+   "pod": "DatadogLogs",
+   "trunk": {
+    "version": "3.20.0",
+    "date": "2026-10-19",
+    "podspec": "https://cdn.cocoapods.org/Specs/6/d/4/DatadogLogs/3.20.0/DatadogLogs.podspec.json",
+    "deprecated": false
+   },
+   "repo": "DataDog/dd-sdk-ios",
+   "state": "behind",
+   "newest": {
+    "version": "3.24.0",
+    "tag": "3.24.0",
+    "date": "2026-12-17"
+   },
+   "missing": [
+    {
+     "version": "3.21.0",
+     "tag": "3.21.0",
+     "date": "2026-10-29"
+    },
+    {
+     "version": "3.22.0",
+     "tag": "3.22.0",
+     "date": "2026-11-12"
+    },
+    {
+     "version": "3.23.0",
+     "tag": "3.23.0",
+     "date": "2026-11-24"
+    },
+    {
+     "version": "3.24.0",
+     "tag": "3.24.0",
+     "date": "2026-12-17"
+    }
+   ],
+   "first_missing": "2026-10-29",
+   "cut": "earlier",
+   "release": "https://github.com/DataDog/dd-sdk-ios/releases/tag/3.24.0",
+   "podspec": {
+    "file": "DatadogLogs.podspec",
+    "url": "https://github.com/DataDog/dd-sdk-ios/blob/3.24.0/DatadogLogs.podspec",
+    "names_version": "3.24.0",
+    "source": "git"
+   },
+   "route": "git",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/DataDog/dd-sdk-ios",
+    "tag": "3.24.0"
+   },
+   "quote": null,
+   "quote_url": null,
+   "note": null
+  },
+  {
+   "pod": "DatadogRUM",
+   "trunk": {
+    "version": "3.20.0",
+    "date": "2026-10-19",
+    "podspec": "https://cdn.cocoapods.org/Specs/3/d/b/DatadogRUM/3.20.0/DatadogRUM.podspec.json",
+    "deprecated": false
+   },
+   "repo": "DataDog/dd-sdk-ios",
+   "state": "behind",
+   "newest": {
+    "version": "3.24.0",
+    "tag": "3.24.0",
+    "date": "2026-12-17"
+   },
+   "missing": [
+    {
+     "version": "3.21.0",
+     "tag": "3.21.0",
+     "date": "2026-10-29"
+    },
+    {
+     "version": "3.22.0",
+     "tag": "3.22.0",
+     "date": "2026-11-12"
+    },
+    {
+     "version": "3.23.0",
+     "tag": "3.23.0",
+     "date": "2026-11-24"
+    },
+    {
+     "version": "3.24.0",
+     "tag": "3.24.0",
+     "date": "2026-12-17"
+    }
+   ],
+   "first_missing": "2026-10-29",
+   "cut": "earlier",
+   "release": "https://github.com/DataDog/dd-sdk-ios/releases/tag/3.24.0",
+   "podspec": {
+    "file": "DatadogRUM.podspec",
+    "url": "https://github.com/DataDog/dd-sdk-ios/blob/3.24.0/DatadogRUM.podspec",
+    "names_version": "3.24.0",
+    "source": "git"
+   },
+   "route": "git",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/DataDog/dd-sdk-ios",
+    "tag": "3.24.0"
+   },
+   "quote": null,
+   "quote_url": null,
+   "note": null
+  },
+  {
+   "pod": "DatadogSessionReplay",
+   "trunk": {
+    "version": "3.20.0",
+    "date": "2026-10-19",
+    "podspec": "https://cdn.cocoapods.org/Specs/f/2/2/DatadogSessionReplay/3.20.0/DatadogSessionReplay.podspec.json",
+    "deprecated": false
+   },
+   "repo": "DataDog/dd-sdk-ios",
+   "state": "behind",
+   "newest": {
+    "version": "3.24.0",
+    "tag": "3.24.0",
+    "date": "2026-12-17"
+   },
+   "missing": [
+    {
+     "version": "3.21.0",
+     "tag": "3.21.0",
+     "date": "2026-10-29"
+    },
+    {
+     "version": "3.22.0",
+     "tag": "3.22.0",
+     "date": "2026-11-12"
+    },
+    {
+     "version": "3.23.0",
+     "tag": "3.23.0",
+     "date": "2026-11-24"
+    },
+    {
+     "version": "3.24.0",
+     "tag": "3.24.0",
+     "date": "2026-12-17"
+    }
+   ],
+   "first_missing": "2026-10-29",
+   "cut": "earlier",
+   "release": "https://github.com/DataDog/dd-sdk-ios/releases/tag/3.24.0",
+   "podspec": {
+    "file": "DatadogSessionReplay.podspec",
+    "url": "https://github.com/DataDog/dd-sdk-ios/blob/3.24.0/DatadogSessionReplay.podspec",
+    "names_version": "3.24.0",
+    "source": "git"
+   },
+   "route": "git",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/DataDog/dd-sdk-ios",
+    "tag": "3.24.0"
+   },
+   "quote": null,
+   "quote_url": null,
+   "note": null
+  },
+  {
+   "pod": "DatadogTrace",
+   "trunk": {
+    "version": "3.20.0",
+    "date": "2026-10-19",
+    "podspec": "https://cdn.cocoapods.org/Specs/3/2/5/DatadogTrace/3.20.0/DatadogTrace.podspec.json",
+    "deprecated": false
+   },
+   "repo": "DataDog/dd-sdk-ios",
+   "state": "behind",
+   "newest": {
+    "version": "3.24.0",
+    "tag": "3.24.0",
+    "date": "2026-12-17"
+   },
+   "missing": [
+    {
+     "version": "3.21.0",
+     "tag": "3.21.0",
+     "date": "2026-10-29"
+    },
+    {
+     "version": "3.22.0",
+     "tag": "3.22.0",
+     "date": "2026-11-12"
+    },
+    {
+     "version": "3.23.0",
+     "tag": "3.23.0",
+     "date": "2026-11-24"
+    },
+    {
+     "version": "3.24.0",
+     "tag": "3.24.0",
+     "date": "2026-12-17"
+    }
+   ],
+   "first_missing": "2026-10-29",
+   "cut": "earlier",
+   "release": "https://github.com/DataDog/dd-sdk-ios/releases/tag/3.24.0",
+   "podspec": {
+    "file": "DatadogTrace.podspec",
+    "url": "https://github.com/DataDog/dd-sdk-ios/blob/3.24.0/DatadogTrace.podspec",
+    "names_version": "3.24.0",
+    "source": "git"
+   },
+   "route": "git",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/DataDog/dd-sdk-ios",
+    "tag": "3.24.0"
+   },
+   "quote": null,
+   "quote_url": null,
+   "note": null
+  },
+  {
+   "pod": "DatadogWebViewTracking",
+   "trunk": {
+    "version": "3.20.0",
+    "date": "2026-10-19",
+    "podspec": "https://cdn.cocoapods.org/Specs/6/f/8/DatadogWebViewTracking/3.20.0/DatadogWebViewTracking.podspec.json",
+    "deprecated": false
+   },
+   "repo": "DataDog/dd-sdk-ios",
+   "state": "behind",
+   "newest": {
+    "version": "3.24.0",
+    "tag": "3.24.0",
+    "date": "2026-12-17"
+   },
+   "missing": [
+    {
+     "version": "3.21.0",
+     "tag": "3.21.0",
+     "date": "2026-10-29"
+    },
+    {
+     "version": "3.22.0",
+     "tag": "3.22.0",
+     "date": "2026-11-12"
+    },
+    {
+     "version": "3.23.0",
+     "tag": "3.23.0",
+     "date": "2026-11-24"
+    },
+    {
+     "version": "3.24.0",
+     "tag": "3.24.0",
+     "date": "2026-12-17"
+    }
+   ],
+   "first_missing": "2026-10-29",
+   "cut": "earlier",
+   "release": "https://github.com/DataDog/dd-sdk-ios/releases/tag/3.24.0",
+   "podspec": {
+    "file": "DatadogWebViewTracking.podspec",
+    "url": "https://github.com/DataDog/dd-sdk-ios/blob/3.24.0/DatadogWebViewTracking.podspec",
+    "names_version": "3.24.0",
+    "source": "git"
+   },
+   "route": "git",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/DataDog/dd-sdk-ios",
+    "tag": "3.24.0"
+   },
+   "quote": null,
+   "quote_url": null,
+   "note": null
+  },
+  {
+   "pod": "EmarsysSDK",
+   "trunk": {
+    "version": "3.10.2",
+    "date": "2026-08-18",
+    "podspec": "https://cdn.cocoapods.org/Specs/f/a/2/EmarsysSDK/3.10.2/EmarsysSDK.podspec.json",
+    "deprecated": false
+   },
+   "repo": "emartech/ios-emarsys-sdk",
+   "state": "behind",
+   "newest": {
+    "version": "3.11.0",
+    "tag": "3.11.0",
+    "date": "2026-12-17"
+   },
+   "missing": [
+    {
+     "version": "3.11.0",
+     "tag": "3.11.0",
+     "date": "2026-12-17"
+    }
+   ],
+   "first_missing": "2026-12-17",
+   "cut": "switch",
+   "release": "https://github.com/emartech/ios-emarsys-sdk/releases/tag/3.11.0",
+   "podspec": {
+    "file": "EmarsysSDK.podspec",
+    "url": "https://github.com/emartech/ios-emarsys-sdk/blob/3.11.0/EmarsysSDK.podspec",
+    "names_version": "3.11.0",
+    "source": "git"
+   },
+   "route": "git-documented",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/emartech/ios-emarsys-sdk",
+    "tag": "3.11.0"
+   },
+   "quote": "CocoaPods trunk has become read-only, so new versions of the Emarsys SDK are no longer published there. The last version available on CocoaPods trunk will not receive any updates.",
+   "quote_url": "https://github.com/emartech/ios-emarsys-sdk/blob/3.11.0/README.md",
+   "note": "Emarsys says that CocoaPods support through git is only kept temporarily."
+  },
+  {
+   "pod": "ExponeaSDK",
+   "trunk": {
+    "version": "5.1.0",
+    "date": "2026-11-16",
+    "podspec": "https://cdn.cocoapods.org/Specs/9/7/5/ExponeaSDK/5.1.0/ExponeaSDK.podspec.json",
+    "deprecated": false
+   },
+   "repo": "exponea/exponea-ios-sdk",
+   "state": "behind",
+   "newest": {
+    "version": "5.3.0",
+    "tag": "5.3.0",
+    "date": "2026-12-15"
+   },
+   "missing": [
+    {
+     "version": "5.2.0",
+     "tag": "5.2.0",
+     "date": "2026-12-03"
+    },
+    {
+     "version": "5.3.0",
+     "tag": "5.3.0",
+     "date": "2026-12-15"
+    }
+   ],
+   "first_missing": "2026-12-03",
+   "cut": "switch",
+   "release": "https://github.com/exponea/exponea-ios-sdk/releases/tag/5.3.0",
+   "podspec": {
+    "file": "ExponeaSDK.podspec",
+    "url": "https://github.com/exponea/exponea-ios-sdk/blob/5.3.0/ExponeaSDK.podspec",
+    "names_version": "5.3.0",
+    "source": "git"
+   },
+   "route": "git",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/exponea/exponea-ios-sdk",
+    "tag": "5.3.0"
+   },
+   "quote": "5.1.0 is the last SDK version on CocoaPods. CocoaPods trunk became read-only on December 2, 2026. Later versions, including bug fixes and security fixes, are available only through Swift Package Manager.",
+   "quote_url": "https://github.com/exponea/exponea-ios-sdk/blob/5.3.0/README.md",
+   "note": null
+  },
+  {
+   "pod": "FBAEMKit",
+   "trunk": {
+    "version": "19.0.0",
+    "date": "2026-10-16",
+    "podspec": "https://cdn.cocoapods.org/Specs/6/f/6/FBAEMKit/19.0.0/FBAEMKit.podspec.json",
+    "deprecated": false
+   },
+   "repo": "facebook/facebook-ios-sdk",
+   "state": "behind",
+   "newest": {
+    "version": "19.1.0",
+    "tag": "v19.1.0",
+    "date": "2026-12-18"
+   },
+   "missing": [
+    {
+     "version": "19.0.1",
+     "tag": "v19.0.1",
+     "date": "2026-11-02"
+    },
+    {
+     "version": "19.1.0",
+     "tag": "v19.1.0",
+     "date": "2026-12-18"
+    }
+   ],
+   "first_missing": "2026-11-02",
+   "cut": "earlier",
+   "release": "https://github.com/facebook/facebook-ios-sdk/releases/tag/v19.1.0",
+   "podspec": {
+    "file": "FBAEMKit.podspec",
+    "url": "https://github.com/facebook/facebook-ios-sdk/blob/v19.1.0/FBAEMKit.podspec",
+    "names_version": "19.1.0",
+    "source": "download"
+   },
+   "route": "podspec",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/meta/facebook-ios-sdk",
+    "tag": "v19.1.0"
+   },
+   "quote": "CocoaPods is no longer supported, starting with v19.0.1.",
+   "quote_url": "https://github.com/facebook/facebook-ios-sdk/blob/v19.1.0/README.md",
+   "note": null
+  },
+  {
+   "pod": "FBSDKCoreKit",
+   "trunk": {
+    "version": "19.0.0",
+    "date": "2026-10-16",
+    "podspec": "https://cdn.cocoapods.org/Specs/9/b/5/FBSDKCoreKit/19.0.0/FBSDKCoreKit.podspec.json",
+    "deprecated": false
+   },
+   "repo": "facebook/facebook-ios-sdk",
+   "state": "behind",
+   "newest": {
+    "version": "19.1.0",
+    "tag": "v19.1.0",
+    "date": "2026-12-18"
+   },
+   "missing": [
+    {
+     "version": "19.0.1",
+     "tag": "v19.0.1",
+     "date": "2026-11-02"
+    },
+    {
+     "version": "19.1.0",
+     "tag": "v19.1.0",
+     "date": "2026-12-18"
+    }
+   ],
+   "first_missing": "2026-11-02",
+   "cut": "earlier",
+   "release": "https://github.com/facebook/facebook-ios-sdk/releases/tag/v19.1.0",
+   "podspec": {
+    "file": "FBSDKCoreKit.podspec",
+    "url": "https://github.com/facebook/facebook-ios-sdk/blob/v19.1.0/FBSDKCoreKit.podspec",
+    "names_version": "19.1.0",
+    "source": "download"
+   },
+   "route": "podspec",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/meta/facebook-ios-sdk",
+    "tag": "v19.1.0"
+   },
+   "quote": "CocoaPods is no longer supported, starting with v19.0.1.",
+   "quote_url": "https://github.com/facebook/facebook-ios-sdk/blob/v19.1.0/README.md",
+   "note": null
+  },
+  {
+   "pod": "FBSDKGamingServicesKit",
+   "trunk": {
+    "version": "19.0.0",
+    "date": "2026-10-16",
+    "podspec": "https://cdn.cocoapods.org/Specs/f/1/b/FBSDKGamingServicesKit/19.0.0/FBSDKGamingServicesKit.podspec.json",
+    "deprecated": false
+   },
+   "repo": "facebook/facebook-ios-sdk",
+   "state": "behind",
+   "newest": {
+    "version": "19.1.0",
+    "tag": "v19.1.0",
+    "date": "2026-12-18"
+   },
+   "missing": [
+    {
+     "version": "19.0.1",
+     "tag": "v19.0.1",
+     "date": "2026-11-02"
+    },
+    {
+     "version": "19.1.0",
+     "tag": "v19.1.0",
+     "date": "2026-12-18"
+    }
+   ],
+   "first_missing": "2026-11-02",
+   "cut": "earlier",
+   "release": "https://github.com/facebook/facebook-ios-sdk/releases/tag/v19.1.0",
+   "podspec": {
+    "file": "FBSDKGamingServicesKit.podspec",
+    "url": "https://github.com/facebook/facebook-ios-sdk/blob/v19.1.0/FBSDKGamingServicesKit.podspec",
+    "names_version": "19.1.0",
+    "source": "download"
+   },
+   "route": "podspec",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/meta/facebook-ios-sdk",
+    "tag": "v19.1.0"
+   },
+   "quote": "CocoaPods is no longer supported, starting with v19.0.1.",
+   "quote_url": "https://github.com/facebook/facebook-ios-sdk/blob/v19.1.0/README.md",
+   "note": null
+  },
+  {
+   "pod": "FBSDKLoginKit",
+   "trunk": {
+    "version": "19.0.0",
+    "date": "2026-10-16",
+    "podspec": "https://cdn.cocoapods.org/Specs/b/3/c/FBSDKLoginKit/19.0.0/FBSDKLoginKit.podspec.json",
+    "deprecated": false
+   },
+   "repo": "facebook/facebook-ios-sdk",
+   "state": "behind",
+   "newest": {
+    "version": "19.1.0",
+    "tag": "v19.1.0",
+    "date": "2026-12-18"
+   },
+   "missing": [
+    {
+     "version": "19.0.1",
+     "tag": "v19.0.1",
+     "date": "2026-11-02"
+    },
+    {
+     "version": "19.1.0",
+     "tag": "v19.1.0",
+     "date": "2026-12-18"
+    }
+   ],
+   "first_missing": "2026-11-02",
+   "cut": "earlier",
+   "release": "https://github.com/facebook/facebook-ios-sdk/releases/tag/v19.1.0",
+   "podspec": {
+    "file": "FBSDKLoginKit.podspec",
+    "url": "https://github.com/facebook/facebook-ios-sdk/blob/v19.1.0/FBSDKLoginKit.podspec",
+    "names_version": "19.1.0",
+    "source": "download"
+   },
+   "route": "podspec",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/meta/facebook-ios-sdk",
+    "tag": "v19.1.0"
+   },
+   "quote": "CocoaPods is no longer supported, starting with v19.0.1.",
+   "quote_url": "https://github.com/facebook/facebook-ios-sdk/blob/v19.1.0/README.md",
+   "note": null
+  },
+  {
+   "pod": "FBSDKShareKit",
+   "trunk": {
+    "version": "19.0.0",
+    "date": "2026-10-16",
+    "podspec": "https://cdn.cocoapods.org/Specs/c/a/b/FBSDKShareKit/19.0.0/FBSDKShareKit.podspec.json",
+    "deprecated": false
+   },
+   "repo": "facebook/facebook-ios-sdk",
+   "state": "behind",
+   "newest": {
+    "version": "19.1.0",
+    "tag": "v19.1.0",
+    "date": "2026-12-18"
+   },
+   "missing": [
+    {
+     "version": "19.0.1",
+     "tag": "v19.0.1",
+     "date": "2026-11-02"
+    },
+    {
+     "version": "19.1.0",
+     "tag": "v19.1.0",
+     "date": "2026-12-18"
+    }
+   ],
+   "first_missing": "2026-11-02",
+   "cut": "earlier",
+   "release": "https://github.com/facebook/facebook-ios-sdk/releases/tag/v19.1.0",
+   "podspec": {
+    "file": "FBSDKShareKit.podspec",
+    "url": "https://github.com/facebook/facebook-ios-sdk/blob/v19.1.0/FBSDKShareKit.podspec",
+    "names_version": "19.1.0",
+    "source": "download"
+   },
+   "route": "podspec",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/meta/facebook-ios-sdk",
+    "tag": "v19.1.0"
+   },
+   "quote": "CocoaPods is no longer supported, starting with v19.0.1.",
+   "quote_url": "https://github.com/facebook/facebook-ios-sdk/blob/v19.1.0/README.md",
+   "note": null
+  },
+  {
+   "pod": "Firebase",
+   "trunk": {
+    "version": "12.19.3",
+    "date": "2026-10-22",
+    "podspec": "https://cdn.cocoapods.org/Specs/0/3/5/Firebase/12.19.3/Firebase.podspec.json",
+    "deprecated": false
+   },
+   "repo": "firebase/firebase-ios-sdk",
+   "state": "behind",
+   "newest": {
+    "version": "13.3.0",
+    "tag": "13.3.0",
+    "date": "2026-12-09"
+   },
+   "missing": [
+    {
+     "version": "13.0.0",
+     "tag": "13.0.0",
+     "date": "2026-10-07"
+    },
+    {
+     "version": "13.0.1",
+     "tag": "13.0.1",
+     "date": "2026-10-07"
+    },
+    {
+     "version": "13.1.0",
+     "tag": "13.1.0",
+     "date": "2026-10-21"
+    },
+    {
+     "version": "13.1.1",
+     "tag": "13.1.1",
+     "date": "2026-10-22"
+    },
+    {
+     "version": "13.2.0",
+     "tag": "13.2.0",
+     "date": "2026-11-13"
+    },
+    {
+     "version": "13.3.0",
+     "tag": "13.3.0",
+     "date": "2026-12-09"
+    }
+   ],
+   "first_missing": "2026-10-07",
+   "cut": "earlier",
+   "release": "https://github.com/firebase/firebase-ios-sdk/releases/tag/13.3.0",
+   "podspec": {
+    "file": "Firebase.podspec",
+    "url": "https://github.com/firebase/firebase-ios-sdk/blob/13.3.0/Firebase.podspec",
+    "names_version": "13.3.0",
+    "source": "git"
+   },
+   "route": "git",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/firebase/firebase-ios-sdk",
+    "tag": "13.3.0"
+   },
+   "quote": "New versions of the Firebase Apple SDK will no longer be published to CocoaPods after October 2026.",
+   "quote_url": "https://github.com/firebase/firebase-ios-sdk/blob/13.3.0/README.md",
+   "note": "Google's guide for leaving CocoaPods: https://firebase.google.com/docs/ios/cocoapods-deprecation"
+  },
+  {
+   "pod": "FirebaseABTesting",
+   "trunk": {
+    "version": "12.19.0",
+    "date": "2026-09-09",
+    "podspec": "https://cdn.cocoapods.org/Specs/d/c/1/FirebaseABTesting/12.19.0/FirebaseABTesting.podspec.json",
+    "deprecated": false
+   },
+   "repo": "firebase/firebase-ios-sdk",
+   "state": "behind",
+   "newest": {
+    "version": "13.3.0",
+    "tag": "13.3.0",
+    "date": "2026-12-09"
+   },
+   "missing": [
+    {
+     "version": "12.19.1",
+     "tag": "12.19.1",
+     "date": "2026-09-09"
+    },
+    {
+     "version": "12.19.2",
+     "tag": "12.19.2",
+     "date": "2026-09-15"
+    },
+    {
+     "version": "12.19.3",
+     "tag": "12.19.3",
+     "date": "2026-10-22"
+    },
+    {
+     "version": "13.0.0",
+     "tag": "13.0.0",
+     "date": "2026-10-07"
+    },
+    {
+     "version": "13.0.1",
+     "tag": "13.0.1",
+     "date": "2026-10-07"
+    },
+    {
+     "version": "13.1.0",
+     "tag": "13.1.0",
+     "date": "2026-10-21"
+    },
+    {
+     "version": "13.1.1",
+     "tag": "13.1.1",
+     "date": "2026-10-22"
+    },
+    {
+     "version": "13.2.0",
+     "tag": "13.2.0",
+     "date": "2026-11-13"
+    },
+    {
+     "version": "13.3.0",
+     "tag": "13.3.0",
+     "date": "2026-12-09"
+    }
+   ],
+   "first_missing": "2026-09-09",
+   "cut": "earlier",
+   "release": "https://github.com/firebase/firebase-ios-sdk/releases/tag/13.3.0",
+   "podspec": {
+    "file": "FirebaseABTesting.podspec",
+    "url": "https://github.com/firebase/firebase-ios-sdk/blob/13.3.0/FirebaseABTesting.podspec",
+    "names_version": "13.3.0",
+    "source": "git"
+   },
+   "route": "git",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/firebase/firebase-ios-sdk",
+    "tag": "13.3.0"
+   },
+   "quote": "New versions of the Firebase Apple SDK will no longer be published to CocoaPods after October 2026.",
+   "quote_url": "https://github.com/firebase/firebase-ios-sdk/blob/13.3.0/README.md",
+   "note": "Google's guide for leaving CocoaPods: https://firebase.google.com/docs/ios/cocoapods-deprecation"
+  },
+  {
+   "pod": "FirebaseAnalytics",
+   "trunk": {
+    "version": "12.19.0",
+    "date": "2026-09-09",
+    "podspec": "https://cdn.cocoapods.org/Specs/e/2/1/FirebaseAnalytics/12.19.0/FirebaseAnalytics.podspec.json",
+    "deprecated": false
+   },
+   "repo": "firebase/firebase-ios-sdk",
+   "state": "behind",
+   "newest": {
+    "version": "13.3.0",
+    "tag": "13.3.0",
+    "date": "2026-12-09"
+   },
+   "missing": [
+    {
+     "version": "12.19.1",
+     "tag": "12.19.1",
+     "date": "2026-09-09"
+    },
+    {
+     "version": "12.19.2",
+     "tag": "12.19.2",
+     "date": "2026-09-15"
+    },
+    {
+     "version": "12.19.3",
+     "tag": "12.19.3",
+     "date": "2026-10-22"
+    },
+    {
+     "version": "13.0.0",
+     "tag": "13.0.0",
+     "date": "2026-10-07"
+    },
+    {
+     "version": "13.0.1",
+     "tag": "13.0.1",
+     "date": "2026-10-07"
+    },
+    {
+     "version": "13.1.0",
+     "tag": "13.1.0",
+     "date": "2026-10-21"
+    },
+    {
+     "version": "13.1.1",
+     "tag": "13.1.1",
+     "date": "2026-10-22"
+    },
+    {
+     "version": "13.2.0",
+     "tag": "13.2.0",
+     "date": "2026-11-13"
+    },
+    {
+     "version": "13.3.0",
+     "tag": "13.3.0",
+     "date": "2026-12-09"
+    }
+   ],
+   "first_missing": "2026-09-09",
+   "cut": "earlier",
+   "release": "https://github.com/firebase/firebase-ios-sdk/releases/tag/13.3.0",
+   "podspec": {
+    "file": "FirebaseAnalytics.podspec",
+    "url": "https://github.com/firebase/firebase-ios-sdk/blob/13.3.0/FirebaseAnalytics.podspec",
+    "names_version": "13.3.0",
+    "source": "download"
+   },
+   "route": "podspec",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/firebase/firebase-ios-sdk",
+    "tag": "13.3.0"
+   },
+   "quote": "New versions of the Firebase Apple SDK will no longer be published to CocoaPods after October 2026.",
+   "quote_url": "https://github.com/firebase/firebase-ios-sdk/blob/13.3.0/README.md",
+   "note": "Google's guide for leaving CocoaPods: https://firebase.google.com/docs/ios/cocoapods-deprecation"
+  },
+  {
+   "pod": "FirebaseAppCheck",
+   "trunk": {
+    "version": "12.19.0",
+    "date": "2026-09-09",
+    "podspec": "https://cdn.cocoapods.org/Specs/1/8/e/FirebaseAppCheck/12.19.0/FirebaseAppCheck.podspec.json",
+    "deprecated": false
+   },
+   "repo": "firebase/firebase-ios-sdk",
+   "state": "behind",
+   "newest": {
+    "version": "13.3.0",
+    "tag": "13.3.0",
+    "date": "2026-12-09"
+   },
+   "missing": [
+    {
+     "version": "12.19.1",
+     "tag": "12.19.1",
+     "date": "2026-09-09"
+    },
+    {
+     "version": "12.19.2",
+     "tag": "12.19.2",
+     "date": "2026-09-15"
+    },
+    {
+     "version": "12.19.3",
+     "tag": "12.19.3",
+     "date": "2026-10-22"
+    },
+    {
+     "version": "13.0.0",
+     "tag": "13.0.0",
+     "date": "2026-10-07"
+    },
+    {
+     "version": "13.0.1",
+     "tag": "13.0.1",
+     "date": "2026-10-07"
+    },
+    {
+     "version": "13.1.0",
+     "tag": "13.1.0",
+     "date": "2026-10-21"
+    },
+    {
+     "version": "13.1.1",
+     "tag": "13.1.1",
+     "date": "2026-10-22"
+    },
+    {
+     "version": "13.2.0",
+     "tag": "13.2.0",
+     "date": "2026-11-13"
+    },
+    {
+     "version": "13.3.0",
+     "tag": "13.3.0",
+     "date": "2026-12-09"
+    }
+   ],
+   "first_missing": "2026-09-09",
+   "cut": "earlier",
+   "release": "https://github.com/firebase/firebase-ios-sdk/releases/tag/13.3.0",
+   "podspec": {
+    "file": "FirebaseAppCheck.podspec",
+    "url": "https://github.com/firebase/firebase-ios-sdk/blob/13.3.0/FirebaseAppCheck.podspec",
+    "names_version": "13.3.0",
+    "source": "git"
+   },
+   "route": "git",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/firebase/firebase-ios-sdk",
+    "tag": "13.3.0"
+   },
+   "quote": "New versions of the Firebase Apple SDK will no longer be published to CocoaPods after October 2026.",
+   "quote_url": "https://github.com/firebase/firebase-ios-sdk/blob/13.3.0/README.md",
+   "note": "Google's guide for leaving CocoaPods: https://firebase.google.com/docs/ios/cocoapods-deprecation"
+  },
+  {
+   "pod": "FirebaseAuth",
+   "trunk": {
+    "version": "12.19.0",
+    "date": "2026-09-09",
+    "podspec": "https://cdn.cocoapods.org/Specs/6/3/6/FirebaseAuth/12.19.0/FirebaseAuth.podspec.json",
+    "deprecated": false
+   },
+   "repo": "firebase/firebase-ios-sdk",
+   "state": "behind",
+   "newest": {
+    "version": "13.3.0",
+    "tag": "13.3.0",
+    "date": "2026-12-09"
+   },
+   "missing": [
+    {
+     "version": "12.19.1",
+     "tag": "12.19.1",
+     "date": "2026-09-09"
+    },
+    {
+     "version": "12.19.2",
+     "tag": "12.19.2",
+     "date": "2026-09-15"
+    },
+    {
+     "version": "12.19.3",
+     "tag": "12.19.3",
+     "date": "2026-10-22"
+    },
+    {
+     "version": "13.0.0",
+     "tag": "13.0.0",
+     "date": "2026-10-07"
+    },
+    {
+     "version": "13.0.1",
+     "tag": "13.0.1",
+     "date": "2026-10-07"
+    },
+    {
+     "version": "13.1.0",
+     "tag": "13.1.0",
+     "date": "2026-10-21"
+    },
+    {
+     "version": "13.1.1",
+     "tag": "13.1.1",
+     "date": "2026-10-22"
+    },
+    {
+     "version": "13.2.0",
+     "tag": "13.2.0",
+     "date": "2026-11-13"
+    },
+    {
+     "version": "13.3.0",
+     "tag": "13.3.0",
+     "date": "2026-12-09"
+    }
+   ],
+   "first_missing": "2026-09-09",
+   "cut": "earlier",
+   "release": "https://github.com/firebase/firebase-ios-sdk/releases/tag/13.3.0",
+   "podspec": {
+    "file": "FirebaseAuth.podspec",
+    "url": "https://github.com/firebase/firebase-ios-sdk/blob/13.3.0/FirebaseAuth.podspec",
+    "names_version": "13.3.0",
+    "source": "git"
+   },
+   "route": "git",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/firebase/firebase-ios-sdk",
+    "tag": "13.3.0"
+   },
+   "quote": "New versions of the Firebase Apple SDK will no longer be published to CocoaPods after October 2026.",
+   "quote_url": "https://github.com/firebase/firebase-ios-sdk/blob/13.3.0/README.md",
+   "note": "Google's guide for leaving CocoaPods: https://firebase.google.com/docs/ios/cocoapods-deprecation"
+  },
+  {
+   "pod": "FirebaseCore",
+   "trunk": {
+    "version": "12.19.3",
+    "date": "2026-10-22",
+    "podspec": "https://cdn.cocoapods.org/Specs/8/b/d/FirebaseCore/12.19.3/FirebaseCore.podspec.json",
+    "deprecated": true
+   },
+   "repo": "firebase/firebase-ios-sdk",
+   "state": "behind",
+   "newest": {
+    "version": "13.3.0",
+    "tag": "13.3.0",
+    "date": "2026-12-09"
+   },
+   "missing": [
+    {
+     "version": "13.0.0",
+     "tag": "13.0.0",
+     "date": "2026-10-07"
+    },
+    {
+     "version": "13.0.1",
+     "tag": "13.0.1",
+     "date": "2026-10-07"
+    },
+    {
+     "version": "13.1.0",
+     "tag": "13.1.0",
+     "date": "2026-10-21"
+    },
+    {
+     "version": "13.1.1",
+     "tag": "13.1.1",
+     "date": "2026-10-22"
+    },
+    {
+     "version": "13.2.0",
+     "tag": "13.2.0",
+     "date": "2026-11-13"
+    },
+    {
+     "version": "13.3.0",
+     "tag": "13.3.0",
+     "date": "2026-12-09"
+    }
+   ],
+   "first_missing": "2026-10-07",
+   "cut": "earlier",
+   "release": "https://github.com/firebase/firebase-ios-sdk/releases/tag/13.3.0",
+   "podspec": {
+    "file": "FirebaseCore.podspec",
+    "url": "https://github.com/firebase/firebase-ios-sdk/blob/13.3.0/FirebaseCore.podspec",
+    "names_version": "13.3.0",
+    "source": "git"
+   },
+   "route": "git",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/firebase/firebase-ios-sdk",
+    "tag": "13.3.0"
+   },
+   "quote": "New versions of the Firebase Apple SDK will no longer be published to CocoaPods after October 2026.",
+   "quote_url": "https://github.com/firebase/firebase-ios-sdk/blob/13.3.0/README.md",
+   "note": "Google's guide for leaving CocoaPods: https://firebase.google.com/docs/ios/cocoapods-deprecation"
+  },
+  {
+   "pod": "FirebaseCrashlytics",
+   "trunk": {
+    "version": "12.19.0",
+    "date": "2026-09-09",
+    "podspec": "https://cdn.cocoapods.org/Specs/e/7/d/FirebaseCrashlytics/12.19.0/FirebaseCrashlytics.podspec.json",
+    "deprecated": false
+   },
+   "repo": "firebase/firebase-ios-sdk",
+   "state": "behind",
+   "newest": {
+    "version": "13.3.0",
+    "tag": "13.3.0",
+    "date": "2026-12-09"
+   },
+   "missing": [
+    {
+     "version": "12.19.1",
+     "tag": "12.19.1",
+     "date": "2026-09-09"
+    },
+    {
+     "version": "12.19.2",
+     "tag": "12.19.2",
+     "date": "2026-09-15"
+    },
+    {
+     "version": "12.19.3",
+     "tag": "12.19.3",
+     "date": "2026-10-22"
+    },
+    {
+     "version": "13.0.0",
+     "tag": "13.0.0",
+     "date": "2026-10-07"
+    },
+    {
+     "version": "13.0.1",
+     "tag": "13.0.1",
+     "date": "2026-10-07"
+    },
+    {
+     "version": "13.1.0",
+     "tag": "13.1.0",
+     "date": "2026-10-21"
+    },
+    {
+     "version": "13.1.1",
+     "tag": "13.1.1",
+     "date": "2026-10-22"
+    },
+    {
+     "version": "13.2.0",
+     "tag": "13.2.0",
+     "date": "2026-11-13"
+    },
+    {
+     "version": "13.3.0",
+     "tag": "13.3.0",
+     "date": "2026-12-09"
+    }
+   ],
+   "first_missing": "2026-09-09",
+   "cut": "earlier",
+   "release": "https://github.com/firebase/firebase-ios-sdk/releases/tag/13.3.0",
+   "podspec": {
+    "file": "FirebaseCrashlytics.podspec",
+    "url": "https://github.com/firebase/firebase-ios-sdk/blob/13.3.0/FirebaseCrashlytics.podspec",
+    "names_version": "13.3.0",
+    "source": "git"
+   },
+   "route": "git",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/firebase/firebase-ios-sdk",
+    "tag": "13.3.0"
+   },
+   "quote": "New versions of the Firebase Apple SDK will no longer be published to CocoaPods after October 2026.",
+   "quote_url": "https://github.com/firebase/firebase-ios-sdk/blob/13.3.0/README.md",
+   "note": "Google's guide for leaving CocoaPods: https://firebase.google.com/docs/ios/cocoapods-deprecation"
+  },
+  {
+   "pod": "FirebaseDatabase",
+   "trunk": {
+    "version": "12.19.0",
+    "date": "2026-09-09",
+    "podspec": "https://cdn.cocoapods.org/Specs/d/8/2/FirebaseDatabase/12.19.0/FirebaseDatabase.podspec.json",
+    "deprecated": false
+   },
+   "repo": "firebase/firebase-ios-sdk",
+   "state": "behind",
+   "newest": {
+    "version": "13.3.0",
+    "tag": "13.3.0",
+    "date": "2026-12-09"
+   },
+   "missing": [
+    {
+     "version": "12.19.1",
+     "tag": "12.19.1",
+     "date": "2026-09-09"
+    },
+    {
+     "version": "12.19.2",
+     "tag": "12.19.2",
+     "date": "2026-09-15"
+    },
+    {
+     "version": "12.19.3",
+     "tag": "12.19.3",
+     "date": "2026-10-22"
+    },
+    {
+     "version": "13.0.0",
+     "tag": "13.0.0",
+     "date": "2026-10-07"
+    },
+    {
+     "version": "13.0.1",
+     "tag": "13.0.1",
+     "date": "2026-10-07"
+    },
+    {
+     "version": "13.1.0",
+     "tag": "13.1.0",
+     "date": "2026-10-21"
+    },
+    {
+     "version": "13.1.1",
+     "tag": "13.1.1",
+     "date": "2026-10-22"
+    },
+    {
+     "version": "13.2.0",
+     "tag": "13.2.0",
+     "date": "2026-11-13"
+    },
+    {
+     "version": "13.3.0",
+     "tag": "13.3.0",
+     "date": "2026-12-09"
+    }
+   ],
+   "first_missing": "2026-09-09",
+   "cut": "earlier",
+   "release": "https://github.com/firebase/firebase-ios-sdk/releases/tag/13.3.0",
+   "podspec": {
+    "file": "FirebaseDatabase.podspec",
+    "url": "https://github.com/firebase/firebase-ios-sdk/blob/13.3.0/FirebaseDatabase.podspec",
+    "names_version": "13.3.0",
+    "source": "git"
+   },
+   "route": "git",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/firebase/firebase-ios-sdk",
+    "tag": "13.3.0"
+   },
+   "quote": "New versions of the Firebase Apple SDK will no longer be published to CocoaPods after October 2026.",
+   "quote_url": "https://github.com/firebase/firebase-ios-sdk/blob/13.3.0/README.md",
+   "note": "Google's guide for leaving CocoaPods: https://firebase.google.com/docs/ios/cocoapods-deprecation"
+  },
+  {
+   "pod": "FirebaseFirestore",
+   "trunk": {
+    "version": "12.19.3",
+    "date": "2026-10-22",
+    "podspec": "https://cdn.cocoapods.org/Specs/0/9/f/FirebaseFirestore/12.19.3/FirebaseFirestore.podspec.json",
+    "deprecated": false
+   },
+   "repo": "firebase/firebase-ios-sdk",
+   "state": "behind",
+   "newest": {
+    "version": "13.3.0",
+    "tag": "13.3.0",
+    "date": "2026-12-09"
+   },
+   "missing": [
+    {
+     "version": "13.0.0",
+     "tag": "13.0.0",
+     "date": "2026-10-07"
+    },
+    {
+     "version": "13.0.1",
+     "tag": "13.0.1",
+     "date": "2026-10-07"
+    },
+    {
+     "version": "13.1.0",
+     "tag": "13.1.0",
+     "date": "2026-10-21"
+    },
+    {
+     "version": "13.1.1",
+     "tag": "13.1.1",
+     "date": "2026-10-22"
+    },
+    {
+     "version": "13.2.0",
+     "tag": "13.2.0",
+     "date": "2026-11-13"
+    },
+    {
+     "version": "13.3.0",
+     "tag": "13.3.0",
+     "date": "2026-12-09"
+    }
+   ],
+   "first_missing": "2026-10-07",
+   "cut": "earlier",
+   "release": "https://github.com/firebase/firebase-ios-sdk/releases/tag/13.3.0",
+   "podspec": {
+    "file": "FirebaseFirestore.podspec",
+    "url": "https://github.com/firebase/firebase-ios-sdk/blob/13.3.0/FirebaseFirestore.podspec",
+    "names_version": "13.3.0",
+    "source": "git"
+   },
+   "route": "git",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/firebase/firebase-ios-sdk",
+    "tag": "13.3.0"
+   },
+   "quote": "New versions of the Firebase Apple SDK will no longer be published to CocoaPods after October 2026.",
+   "quote_url": "https://github.com/firebase/firebase-ios-sdk/blob/13.3.0/README.md",
+   "note": "Google's guide for leaving CocoaPods: https://firebase.google.com/docs/ios/cocoapods-deprecation"
+  },
+  {
+   "pod": "FirebaseFunctions",
+   "trunk": {
+    "version": "12.19.0",
+    "date": "2026-09-09",
+    "podspec": "https://cdn.cocoapods.org/Specs/c/5/4/FirebaseFunctions/12.19.0/FirebaseFunctions.podspec.json",
+    "deprecated": false
+   },
+   "repo": "firebase/firebase-ios-sdk",
+   "state": "behind",
+   "newest": {
+    "version": "13.3.0",
+    "tag": "13.3.0",
+    "date": "2026-12-09"
+   },
+   "missing": [
+    {
+     "version": "12.19.1",
+     "tag": "12.19.1",
+     "date": "2026-09-09"
+    },
+    {
+     "version": "12.19.2",
+     "tag": "12.19.2",
+     "date": "2026-09-15"
+    },
+    {
+     "version": "12.19.3",
+     "tag": "12.19.3",
+     "date": "2026-10-22"
+    },
+    {
+     "version": "13.0.0",
+     "tag": "13.0.0",
+     "date": "2026-10-07"
+    },
+    {
+     "version": "13.0.1",
+     "tag": "13.0.1",
+     "date": "2026-10-07"
+    },
+    {
+     "version": "13.1.0",
+     "tag": "13.1.0",
+     "date": "2026-10-21"
+    },
+    {
+     "version": "13.1.1",
+     "tag": "13.1.1",
+     "date": "2026-10-22"
+    },
+    {
+     "version": "13.2.0",
+     "tag": "13.2.0",
+     "date": "2026-11-13"
+    },
+    {
+     "version": "13.3.0",
+     "tag": "13.3.0",
+     "date": "2026-12-09"
+    }
+   ],
+   "first_missing": "2026-09-09",
+   "cut": "earlier",
+   "release": "https://github.com/firebase/firebase-ios-sdk/releases/tag/13.3.0",
+   "podspec": {
+    "file": "FirebaseFunctions.podspec",
+    "url": "https://github.com/firebase/firebase-ios-sdk/blob/13.3.0/FirebaseFunctions.podspec",
+    "names_version": "13.3.0",
+    "source": "git"
+   },
+   "route": "git",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/firebase/firebase-ios-sdk",
+    "tag": "13.3.0"
+   },
+   "quote": "New versions of the Firebase Apple SDK will no longer be published to CocoaPods after October 2026.",
+   "quote_url": "https://github.com/firebase/firebase-ios-sdk/blob/13.3.0/README.md",
+   "note": "Google's guide for leaving CocoaPods: https://firebase.google.com/docs/ios/cocoapods-deprecation"
+  },
+  {
+   "pod": "FirebaseInstallations",
+   "trunk": {
+    "version": "12.19.0",
+    "date": "2026-09-09",
+    "podspec": "https://cdn.cocoapods.org/Specs/2/f/7/FirebaseInstallations/12.19.0/FirebaseInstallations.podspec.json",
+    "deprecated": false
+   },
+   "repo": "firebase/firebase-ios-sdk",
+   "state": "behind",
+   "newest": {
+    "version": "13.3.0",
+    "tag": "13.3.0",
+    "date": "2026-12-09"
+   },
+   "missing": [
+    {
+     "version": "12.19.1",
+     "tag": "12.19.1",
+     "date": "2026-09-09"
+    },
+    {
+     "version": "12.19.2",
+     "tag": "12.19.2",
+     "date": "2026-09-15"
+    },
+    {
+     "version": "12.19.3",
+     "tag": "12.19.3",
+     "date": "2026-10-22"
+    },
+    {
+     "version": "13.0.0",
+     "tag": "13.0.0",
+     "date": "2026-10-07"
+    },
+    {
+     "version": "13.0.1",
+     "tag": "13.0.1",
+     "date": "2026-10-07"
+    },
+    {
+     "version": "13.1.0",
+     "tag": "13.1.0",
+     "date": "2026-10-21"
+    },
+    {
+     "version": "13.1.1",
+     "tag": "13.1.1",
+     "date": "2026-10-22"
+    },
+    {
+     "version": "13.2.0",
+     "tag": "13.2.0",
+     "date": "2026-11-13"
+    },
+    {
+     "version": "13.3.0",
+     "tag": "13.3.0",
+     "date": "2026-12-09"
+    }
+   ],
+   "first_missing": "2026-09-09",
+   "cut": "earlier",
+   "release": "https://github.com/firebase/firebase-ios-sdk/releases/tag/13.3.0",
+   "podspec": {
+    "file": "FirebaseInstallations.podspec",
+    "url": "https://github.com/firebase/firebase-ios-sdk/blob/13.3.0/FirebaseInstallations.podspec",
+    "names_version": "13.3.0",
+    "source": "git"
+   },
+   "route": "git",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/firebase/firebase-ios-sdk",
+    "tag": "13.3.0"
+   },
+   "quote": "New versions of the Firebase Apple SDK will no longer be published to CocoaPods after October 2026.",
+   "quote_url": "https://github.com/firebase/firebase-ios-sdk/blob/13.3.0/README.md",
+   "note": "Google's guide for leaving CocoaPods: https://firebase.google.com/docs/ios/cocoapods-deprecation"
+  },
+  {
+   "pod": "FirebaseMessaging",
+   "trunk": {
+    "version": "12.19.0",
+    "date": "2026-09-09",
+    "podspec": "https://cdn.cocoapods.org/Specs/2/d/6/FirebaseMessaging/12.19.0/FirebaseMessaging.podspec.json",
+    "deprecated": false
+   },
+   "repo": "firebase/firebase-ios-sdk",
+   "state": "behind",
+   "newest": {
+    "version": "13.3.0",
+    "tag": "13.3.0",
+    "date": "2026-12-09"
+   },
+   "missing": [
+    {
+     "version": "12.19.1",
+     "tag": "12.19.1",
+     "date": "2026-09-09"
+    },
+    {
+     "version": "12.19.2",
+     "tag": "12.19.2",
+     "date": "2026-09-15"
+    },
+    {
+     "version": "12.19.3",
+     "tag": "12.19.3",
+     "date": "2026-10-22"
+    },
+    {
+     "version": "13.0.0",
+     "tag": "13.0.0",
+     "date": "2026-10-07"
+    },
+    {
+     "version": "13.0.1",
+     "tag": "13.0.1",
+     "date": "2026-10-07"
+    },
+    {
+     "version": "13.1.0",
+     "tag": "13.1.0",
+     "date": "2026-10-21"
+    },
+    {
+     "version": "13.1.1",
+     "tag": "13.1.1",
+     "date": "2026-10-22"
+    },
+    {
+     "version": "13.2.0",
+     "tag": "13.2.0",
+     "date": "2026-11-13"
+    },
+    {
+     "version": "13.3.0",
+     "tag": "13.3.0",
+     "date": "2026-12-09"
+    }
+   ],
+   "first_missing": "2026-09-09",
+   "cut": "earlier",
+   "release": "https://github.com/firebase/firebase-ios-sdk/releases/tag/13.3.0",
+   "podspec": {
+    "file": "FirebaseMessaging.podspec",
+    "url": "https://github.com/firebase/firebase-ios-sdk/blob/13.3.0/FirebaseMessaging.podspec",
+    "names_version": "13.3.0",
+    "source": "git"
+   },
+   "route": "git",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/firebase/firebase-ios-sdk",
+    "tag": "13.3.0"
+   },
+   "quote": "New versions of the Firebase Apple SDK will no longer be published to CocoaPods after October 2026.",
+   "quote_url": "https://github.com/firebase/firebase-ios-sdk/blob/13.3.0/README.md",
+   "note": "Google's guide for leaving CocoaPods: https://firebase.google.com/docs/ios/cocoapods-deprecation"
+  },
+  {
+   "pod": "FirebasePerformance",
+   "trunk": {
+    "version": "12.19.0",
+    "date": "2026-09-09",
+    "podspec": "https://cdn.cocoapods.org/Specs/e/5/6/FirebasePerformance/12.19.0/FirebasePerformance.podspec.json",
+    "deprecated": false
+   },
+   "repo": "firebase/firebase-ios-sdk",
+   "state": "behind",
+   "newest": {
+    "version": "13.3.0",
+    "tag": "13.3.0",
+    "date": "2026-12-09"
+   },
+   "missing": [
+    {
+     "version": "12.19.1",
+     "tag": "12.19.1",
+     "date": "2026-09-09"
+    },
+    {
+     "version": "12.19.2",
+     "tag": "12.19.2",
+     "date": "2026-09-15"
+    },
+    {
+     "version": "12.19.3",
+     "tag": "12.19.3",
+     "date": "2026-10-22"
+    },
+    {
+     "version": "13.0.0",
+     "tag": "13.0.0",
+     "date": "2026-10-07"
+    },
+    {
+     "version": "13.0.1",
+     "tag": "13.0.1",
+     "date": "2026-10-07"
+    },
+    {
+     "version": "13.1.0",
+     "tag": "13.1.0",
+     "date": "2026-10-21"
+    },
+    {
+     "version": "13.1.1",
+     "tag": "13.1.1",
+     "date": "2026-10-22"
+    },
+    {
+     "version": "13.2.0",
+     "tag": "13.2.0",
+     "date": "2026-11-13"
+    },
+    {
+     "version": "13.3.0",
+     "tag": "13.3.0",
+     "date": "2026-12-09"
+    }
+   ],
+   "first_missing": "2026-09-09",
+   "cut": "earlier",
+   "release": "https://github.com/firebase/firebase-ios-sdk/releases/tag/13.3.0",
+   "podspec": {
+    "file": "FirebasePerformance.podspec",
+    "url": "https://github.com/firebase/firebase-ios-sdk/blob/13.3.0/FirebasePerformance.podspec",
+    "names_version": "13.3.0",
+    "source": "git"
+   },
+   "route": "git",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/firebase/firebase-ios-sdk",
+    "tag": "13.3.0"
+   },
+   "quote": "New versions of the Firebase Apple SDK will no longer be published to CocoaPods after October 2026.",
+   "quote_url": "https://github.com/firebase/firebase-ios-sdk/blob/13.3.0/README.md",
+   "note": "Google's guide for leaving CocoaPods: https://firebase.google.com/docs/ios/cocoapods-deprecation"
+  },
+  {
+   "pod": "FirebaseRemoteConfig",
+   "trunk": {
+    "version": "12.19.0",
+    "date": "2026-09-09",
+    "podspec": "https://cdn.cocoapods.org/Specs/f/2/a/FirebaseRemoteConfig/12.19.0/FirebaseRemoteConfig.podspec.json",
+    "deprecated": false
+   },
+   "repo": "firebase/firebase-ios-sdk",
+   "state": "behind",
+   "newest": {
+    "version": "13.3.0",
+    "tag": "13.3.0",
+    "date": "2026-12-09"
+   },
+   "missing": [
+    {
+     "version": "12.19.1",
+     "tag": "12.19.1",
+     "date": "2026-09-09"
+    },
+    {
+     "version": "12.19.2",
+     "tag": "12.19.2",
+     "date": "2026-09-15"
+    },
+    {
+     "version": "12.19.3",
+     "tag": "12.19.3",
+     "date": "2026-10-22"
+    },
+    {
+     "version": "13.0.0",
+     "tag": "13.0.0",
+     "date": "2026-10-07"
+    },
+    {
+     "version": "13.0.1",
+     "tag": "13.0.1",
+     "date": "2026-10-07"
+    },
+    {
+     "version": "13.1.0",
+     "tag": "13.1.0",
+     "date": "2026-10-21"
+    },
+    {
+     "version": "13.1.1",
+     "tag": "13.1.1",
+     "date": "2026-10-22"
+    },
+    {
+     "version": "13.2.0",
+     "tag": "13.2.0",
+     "date": "2026-11-13"
+    },
+    {
+     "version": "13.3.0",
+     "tag": "13.3.0",
+     "date": "2026-12-09"
+    }
+   ],
+   "first_missing": "2026-09-09",
+   "cut": "earlier",
+   "release": "https://github.com/firebase/firebase-ios-sdk/releases/tag/13.3.0",
+   "podspec": {
+    "file": "FirebaseRemoteConfig.podspec",
+    "url": "https://github.com/firebase/firebase-ios-sdk/blob/13.3.0/FirebaseRemoteConfig.podspec",
+    "names_version": "13.3.0",
+    "source": "git"
+   },
+   "route": "git",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/firebase/firebase-ios-sdk",
+    "tag": "13.3.0"
+   },
+   "quote": "New versions of the Firebase Apple SDK will no longer be published to CocoaPods after October 2026.",
+   "quote_url": "https://github.com/firebase/firebase-ios-sdk/blob/13.3.0/README.md",
+   "note": "Google's guide for leaving CocoaPods: https://firebase.google.com/docs/ios/cocoapods-deprecation"
+  },
+  {
+   "pod": "FirebaseStorage",
+   "trunk": {
+    "version": "12.19.0",
+    "date": "2026-09-09",
+    "podspec": "https://cdn.cocoapods.org/Specs/3/c/c/FirebaseStorage/12.19.0/FirebaseStorage.podspec.json",
+    "deprecated": false
+   },
+   "repo": "firebase/firebase-ios-sdk",
+   "state": "behind",
+   "newest": {
+    "version": "13.3.0",
+    "tag": "13.3.0",
+    "date": "2026-12-09"
+   },
+   "missing": [
+    {
+     "version": "12.19.1",
+     "tag": "12.19.1",
+     "date": "2026-09-09"
+    },
+    {
+     "version": "12.19.2",
+     "tag": "12.19.2",
+     "date": "2026-09-15"
+    },
+    {
+     "version": "12.19.3",
+     "tag": "12.19.3",
+     "date": "2026-10-22"
+    },
+    {
+     "version": "13.0.0",
+     "tag": "13.0.0",
+     "date": "2026-10-07"
+    },
+    {
+     "version": "13.0.1",
+     "tag": "13.0.1",
+     "date": "2026-10-07"
+    },
+    {
+     "version": "13.1.0",
+     "tag": "13.1.0",
+     "date": "2026-10-21"
+    },
+    {
+     "version": "13.1.1",
+     "tag": "13.1.1",
+     "date": "2026-10-22"
+    },
+    {
+     "version": "13.2.0",
+     "tag": "13.2.0",
+     "date": "2026-11-13"
+    },
+    {
+     "version": "13.3.0",
+     "tag": "13.3.0",
+     "date": "2026-12-09"
+    }
+   ],
+   "first_missing": "2026-09-09",
+   "cut": "earlier",
+   "release": "https://github.com/firebase/firebase-ios-sdk/releases/tag/13.3.0",
+   "podspec": {
+    "file": "FirebaseStorage.podspec",
+    "url": "https://github.com/firebase/firebase-ios-sdk/blob/13.3.0/FirebaseStorage.podspec",
+    "names_version": "13.3.0",
+    "source": "git"
+   },
+   "route": "git",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/firebase/firebase-ios-sdk",
+    "tag": "13.3.0"
+   },
+   "quote": "New versions of the Firebase Apple SDK will no longer be published to CocoaPods after October 2026.",
+   "quote_url": "https://github.com/firebase/firebase-ios-sdk/blob/13.3.0/README.md",
+   "note": "Google's guide for leaving CocoaPods: https://firebase.google.com/docs/ios/cocoapods-deprecation"
+  },
+  {
+   "pod": "FlareLane",
+   "trunk": {
+    "version": "1.12.0",
+    "date": "2026-11-12",
+    "podspec": "https://cdn.cocoapods.org/Specs/4/1/5/FlareLane/1.12.0/FlareLane.podspec.json",
+    "deprecated": false
+   },
+   "repo": "flarelane/FlareLane-iOS-SDK",
+   "state": "behind",
+   "newest": {
+    "version": "1.12.1",
+    "tag": "1.12.1",
+    "date": "2026-12-08"
+   },
+   "missing": [
+    {
+     "version": "1.12.1",
+     "tag": "1.12.1",
+     "date": "2026-12-08"
+    }
+   ],
+   "first_missing": "2026-12-08",
+   "cut": "switch",
+   "release": "https://github.com/flarelane/FlareLane-iOS-SDK/releases/tag/1.12.1",
+   "podspec": {
+    "file": "FlareLane/1.12.1/FlareLane.podspec",
+    "url": "https://github.com/flarelane/Specs/blob/HEAD/FlareLane/1.12.1/FlareLane.podspec",
+    "names_version": "1.12.1",
+    "source": "vendor spec repo"
+   },
+   "route": "vendor-source",
+   "source_repo": "https://github.com/flarelane/Specs.git",
+   "swift_package": {
+    "url": "https://github.com/flarelane/FlareLane-iOS-SDK",
+    "tag": "1.12.1"
+   },
+   "quote": "CocoaPods trunk stopped accepting new versions on 2026-12-02, so FlareLane 1.12.1 and later are published here.",
+   "quote_url": "https://github.com/flarelane/Specs/blob/main/README.md",
+   "note": null
+  },
+  {
+   "pod": "GoogleUtilities",
+   "trunk": {
+    "version": "8.1.5",
+    "date": "2026-10-14",
+    "podspec": "https://cdn.cocoapods.org/Specs/0/8/4/GoogleUtilities/8.1.5/GoogleUtilities.podspec.json",
+    "deprecated": false
+   },
+   "repo": "google/GoogleUtilities",
+   "state": "behind",
+   "newest": {
+    "version": "8.1.6",
+    "tag": "8.1.6",
+    "date": "2026-12-03"
+   },
+   "missing": [
+    {
+     "version": "8.1.6",
+     "tag": "8.1.6",
+     "date": "2026-12-03"
+    }
+   ],
+   "first_missing": "2026-12-03",
+   "cut": "switch",
+   "release": "https://github.com/google/GoogleUtilities/releases/tag/8.1.6",
+   "podspec": {
+    "file": "GoogleUtilities.podspec",
+    "url": "https://github.com/google/GoogleUtilities/blob/8.1.6/GoogleUtilities.podspec",
+    "names_version": "8.1.6",
+    "source": "git"
+   },
+   "route": "git",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/google/GoogleUtilities",
+    "tag": "8.1.6"
+   },
+   "quote": null,
+   "quote_url": null,
+   "note": null
+  },
+  {
+   "pod": "gRPC-C++",
+   "trunk": {
+    "version": "1.86.0",
+    "date": "2026-12-01",
+    "podspec": "https://cdn.cocoapods.org/Specs/c/8/7/gRPC-C++/1.86.0/gRPC-C++.podspec.json",
+    "deprecated": false
+   },
+   "repo": "grpc/grpc-ios",
+   "state": "behind",
+   "newest": {
+    "version": "1.86.1",
+    "tag": "v1.86.1",
+    "date": "2026-12-15"
+   },
+   "missing": [
+    {
+     "version": "1.86.1",
+     "tag": "v1.86.1",
+     "date": "2026-12-15"
+    }
+   ],
+   "first_missing": "2026-12-15",
+   "cut": "switch",
+   "release": "https://github.com/grpc/grpc-ios/releases/tag/v1.86.1",
+   "podspec": {
+    "file": "gRPC-C++.podspec",
+    "url": "https://github.com/grpc/grpc-ios/blob/v1.86.1/gRPC-C++.podspec",
+    "names_version": null,
+    "source": "git"
+   },
+   "route": "git",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/grpc/grpc-ios",
+    "tag": "v1.86.1"
+   },
+   "quote": null,
+   "quote_url": null,
+   "note": null
+  },
+  {
+   "pod": "gRPC-Core",
+   "trunk": {
+    "version": "1.86.0",
+    "date": "2026-12-01",
+    "podspec": "https://cdn.cocoapods.org/Specs/9/1/0/gRPC-Core/1.86.0/gRPC-Core.podspec.json",
+    "deprecated": false
+   },
+   "repo": "grpc/grpc-ios",
+   "state": "behind",
+   "newest": {
+    "version": "1.86.1",
+    "tag": "v1.86.1",
+    "date": "2026-12-15"
+   },
+   "missing": [
+    {
+     "version": "1.86.1",
+     "tag": "v1.86.1",
+     "date": "2026-12-15"
+    }
+   ],
+   "first_missing": "2026-12-15",
+   "cut": "switch",
+   "release": "https://github.com/grpc/grpc-ios/releases/tag/v1.86.1",
+   "podspec": {
+    "file": "gRPC-Core.podspec",
+    "url": "https://github.com/grpc/grpc-ios/blob/v1.86.1/gRPC-Core.podspec",
+    "names_version": null,
+    "source": "git"
+   },
+   "route": "git",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/grpc/grpc-ios",
+    "tag": "v1.86.1"
+   },
+   "quote": null,
+   "quote_url": null,
+   "note": null
+  },
+  {
+   "pod": "GTMAppAuth",
+   "trunk": {
+    "version": "6.0.0",
+    "date": "2026-08-28",
+    "podspec": "https://cdn.cocoapods.org/Specs/2/c/c/GTMAppAuth/6.0.0/GTMAppAuth.podspec.json",
+    "deprecated": true
+   },
+   "repo": "google/GTMAppAuth",
+   "state": "behind",
+   "newest": {
+    "version": "6.1.0",
+    "tag": "6.1.0",
+    "date": "2026-12-10"
+   },
+   "missing": [
+    {
+     "version": "6.1.0",
+     "tag": "6.1.0",
+     "date": "2026-12-10"
+    }
+   ],
+   "first_missing": "2026-12-10",
+   "cut": "switch",
+   "release": "https://github.com/google/GTMAppAuth/releases/tag/6.1.0",
+   "podspec": {
+    "file": "GTMAppAuth.podspec",
+    "url": "https://github.com/google/GTMAppAuth/blob/6.1.0/GTMAppAuth.podspec",
+    "names_version": "6.0.0",
+    "source": "git"
+   },
+   "route": "other-version",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/google/GTMAppAuth",
+    "tag": "6.1.0"
+   },
+   "quote": "GTMAppAuth 6.0.0 is the last version published to CocoaPods; future releases are distributed through Swift Package Manager only.",
+   "quote_url": "https://github.com/google/GTMAppAuth/blob/6.1.0/README.md",
+   "note": null
+  },
+  {
+   "pod": "Intercom",
+   "trunk": {
+    "version": "19.13.0",
+    "date": "2026-11-26",
+    "podspec": "https://cdn.cocoapods.org/Specs/a/6/2/Intercom/19.13.0/Intercom.podspec.json",
+    "deprecated": false
+   },
+   "repo": "intercom/intercom-ios",
+   "state": "behind",
+   "newest": {
+    "version": "19.14.1",
+    "tag": "19.14.1",
+    "date": "2026-12-18"
+   },
+   "missing": [
+    {
+     "version": "19.14.0",
+     "tag": "19.14.0",
+     "date": "2026-12-04"
+    },
+    {
+     "version": "19.14.1",
+     "tag": "19.14.1",
+     "date": "2026-12-18"
+    }
+   ],
+   "first_missing": "2026-12-04",
+   "cut": "switch",
+   "release": "https://github.com/intercom/intercom-ios/releases/tag/19.14.1",
+   "podspec": {
+    "file": "Intercom.podspec",
+    "url": "https://github.com/intercom/intercom-ios/blob/19.14.1/Intercom.podspec",
+    "names_version": "19.13.0",
+    "source": "download"
+   },
+   "route": "other-version",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/intercom/intercom-ios-sp",
+    "tag": "19.14.1"
+   },
+   "quote": "CocoaPods support is deprecated. We no longer publish new versions to the CocoaPods trunk, which became read-only on 2 December 2026.",
+   "quote_url": "https://github.com/intercom/intercom-ios/blob/19.14.1/README.md",
+   "note": null
+  },
+  {
+   "pod": "JWTDecode",
+   "trunk": {
+    "version": "4.0.0",
+    "date": "2026-02-23",
+    "podspec": "https://cdn.cocoapods.org/Specs/7/3/e/JWTDecode/4.0.0/JWTDecode.podspec.json",
+    "deprecated": false
+   },
+   "repo": "auth0/JWTDecode.swift",
+   "state": "behind",
+   "newest": {
+    "version": "4.1.0",
+    "tag": "4.1.0",
+    "date": "2026-12-14"
+   },
+   "missing": [
+    {
+     "version": "4.1.0",
+     "tag": "4.1.0",
+     "date": "2026-12-14"
+    }
+   ],
+   "first_missing": "2026-12-14",
+   "cut": "switch",
+   "release": "https://github.com/auth0/JWTDecode.swift/releases/tag/4.1.0",
+   "podspec": null,
+   "route": "none",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/auth0/JWTDecode.swift",
+    "tag": "4.1.0"
+   },
+   "quote": "CocoaPods support has effectively stopped. New releases of JWTDecode.swift are no longer published to CocoaPods",
+   "quote_url": "https://github.com/auth0/JWTDecode.swift/blob/4.1.0/README.md",
+   "note": null
+  },
+  {
+   "pod": "Kingfisher",
+   "trunk": {
+    "version": "8.16.0",
+    "date": "2026-11-14",
+    "podspec": "https://cdn.cocoapods.org/Specs/a/a/6/Kingfisher/8.16.0/Kingfisher.podspec.json",
+    "deprecated": false
+   },
+   "repo": "onevcat/Kingfisher",
+   "state": "behind",
+   "newest": {
+    "version": "8.17.2",
+    "tag": "8.17.2",
+    "date": "2026-12-19"
+   },
+   "missing": [
+    {
+     "version": "8.17.0",
+     "tag": "8.17.0",
+     "date": "2026-11-28"
+    },
+    {
+     "version": "8.17.1",
+     "tag": "8.17.1",
+     "date": "2026-12-05"
+    },
+    {
+     "version": "8.17.2",
+     "tag": "8.17.2",
+     "date": "2026-12-19"
+    }
+   ],
+   "first_missing": "2026-11-28",
+   "cut": "earlier",
+   "release": "https://github.com/onevcat/Kingfisher/releases/tag/8.17.2",
+   "podspec": null,
+   "route": "none",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/onevcat/Kingfisher",
+    "tag": "8.17.2"
+   },
+   "quote": "Kingfisher is no longer published to CocoaPods.",
+   "quote_url": "https://github.com/onevcat/Kingfisher/blob/8.17.2/README.md",
+   "note": null
+  },
+  {
+   "pod": "KlaviyoCore",
+   "trunk": {
+    "version": "5.6.0",
+    "date": "2026-10-27",
+    "podspec": "https://cdn.cocoapods.org/Specs/6/4/6/KlaviyoCore/5.6.0/KlaviyoCore.podspec.json",
+    "deprecated": false
+   },
+   "repo": "klaviyo/klaviyo-swift-sdk",
+   "state": "behind",
+   "newest": {
+    "version": "5.8.0",
+    "tag": "5.8.0",
+    "date": "2026-12-18"
+   },
+   "missing": [
+    {
+     "version": "5.7.0",
+     "tag": "5.7.0",
+     "date": "2026-12-08"
+    },
+    {
+     "version": "5.8.0",
+     "tag": "5.8.0",
+     "date": "2026-12-18"
+    }
+   ],
+   "first_missing": "2026-12-08",
+   "cut": "switch",
+   "release": "https://github.com/klaviyo/klaviyo-swift-sdk/releases/tag/5.8.0",
+   "podspec": {
+    "file": "Specs/KlaviyoCore/5.8.0/KlaviyoCore.podspec",
+    "url": "https://github.com/klaviyo/klaviyo-swift-sdk/blob/HEAD/Specs/KlaviyoCore/5.8.0/KlaviyoCore.podspec",
+    "names_version": "5.8.0",
+    "source": "vendor spec repo"
+   },
+   "route": "vendor-source",
+   "source_repo": "https://github.com/klaviyo/klaviyo-swift-sdk.git",
+   "swift_package": {
+    "url": "https://github.com/klaviyo/klaviyo-swift-sdk",
+    "tag": "5.8.0"
+   },
+   "quote": "CocoaPods trunk has been read-only since December 2, 2026, so releases after 5.6.0 are not published there. They are served from the Specs/ folder of this repository, until the May 2027 release.",
+   "quote_url": "https://github.com/klaviyo/klaviyo-swift-sdk/blob/5.8.0/MIGRATION_GUIDE.md",
+   "note": null
+  },
+  {
+   "pod": "KlaviyoForms",
+   "trunk": {
+    "version": "5.6.0",
+    "date": "2026-10-27",
+    "podspec": "https://cdn.cocoapods.org/Specs/5/1/d/KlaviyoForms/5.6.0/KlaviyoForms.podspec.json",
+    "deprecated": false
+   },
+   "repo": "klaviyo/klaviyo-swift-sdk",
+   "state": "behind",
+   "newest": {
+    "version": "5.8.0",
+    "tag": "5.8.0",
+    "date": "2026-12-18"
+   },
+   "missing": [
+    {
+     "version": "5.7.0",
+     "tag": "5.7.0",
+     "date": "2026-12-08"
+    },
+    {
+     "version": "5.8.0",
+     "tag": "5.8.0",
+     "date": "2026-12-18"
+    }
+   ],
+   "first_missing": "2026-12-08",
+   "cut": "switch",
+   "release": "https://github.com/klaviyo/klaviyo-swift-sdk/releases/tag/5.8.0",
+   "podspec": {
+    "file": "Specs/KlaviyoForms/5.8.0/KlaviyoForms.podspec",
+    "url": "https://github.com/klaviyo/klaviyo-swift-sdk/blob/HEAD/Specs/KlaviyoForms/5.8.0/KlaviyoForms.podspec",
+    "names_version": "5.8.0",
+    "source": "vendor spec repo"
+   },
+   "route": "vendor-source",
+   "source_repo": "https://github.com/klaviyo/klaviyo-swift-sdk.git",
+   "swift_package": {
+    "url": "https://github.com/klaviyo/klaviyo-swift-sdk",
+    "tag": "5.8.0"
+   },
+   "quote": "CocoaPods trunk has been read-only since December 2, 2026, so releases after 5.6.0 are not published there. They are served from the Specs/ folder of this repository, until the May 2027 release.",
+   "quote_url": "https://github.com/klaviyo/klaviyo-swift-sdk/blob/5.8.0/MIGRATION_GUIDE.md",
+   "note": null
+  },
+  {
+   "pod": "KlaviyoSwift",
+   "trunk": {
+    "version": "5.6.0",
+    "date": "2026-10-27",
+    "podspec": "https://cdn.cocoapods.org/Specs/b/1/7/KlaviyoSwift/5.6.0/KlaviyoSwift.podspec.json",
+    "deprecated": false
+   },
+   "repo": "klaviyo/klaviyo-swift-sdk",
+   "state": "behind",
+   "newest": {
+    "version": "5.8.0",
+    "tag": "5.8.0",
+    "date": "2026-12-18"
+   },
+   "missing": [
+    {
+     "version": "5.7.0",
+     "tag": "5.7.0",
+     "date": "2026-12-08"
+    },
+    {
+     "version": "5.8.0",
+     "tag": "5.8.0",
+     "date": "2026-12-18"
+    }
+   ],
+   "first_missing": "2026-12-08",
+   "cut": "switch",
+   "release": "https://github.com/klaviyo/klaviyo-swift-sdk/releases/tag/5.8.0",
+   "podspec": {
+    "file": "Specs/KlaviyoSwift/5.8.0/KlaviyoSwift.podspec",
+    "url": "https://github.com/klaviyo/klaviyo-swift-sdk/blob/HEAD/Specs/KlaviyoSwift/5.8.0/KlaviyoSwift.podspec",
+    "names_version": "5.8.0",
+    "source": "vendor spec repo"
+   },
+   "route": "vendor-source",
+   "source_repo": "https://github.com/klaviyo/klaviyo-swift-sdk.git",
+   "swift_package": {
+    "url": "https://github.com/klaviyo/klaviyo-swift-sdk",
+    "tag": "5.8.0"
+   },
+   "quote": "CocoaPods trunk has been read-only since December 2, 2026, so releases after 5.6.0 are not published there. They are served from the Specs/ folder of this repository, until the May 2027 release.",
+   "quote_url": "https://github.com/klaviyo/klaviyo-swift-sdk/blob/5.8.0/MIGRATION_GUIDE.md",
+   "note": null
+  },
+  {
+   "pod": "KlaviyoSwiftExtension",
+   "trunk": {
+    "version": "5.6.0",
+    "date": "2026-10-27",
+    "podspec": "https://cdn.cocoapods.org/Specs/2/3/2/KlaviyoSwiftExtension/5.6.0/KlaviyoSwiftExtension.podspec.json",
+    "deprecated": false
+   },
+   "repo": "klaviyo/klaviyo-swift-sdk",
+   "state": "behind",
+   "newest": {
+    "version": "5.8.0",
+    "tag": "5.8.0",
+    "date": "2026-12-18"
+   },
+   "missing": [
+    {
+     "version": "5.7.0",
+     "tag": "5.7.0",
+     "date": "2026-12-08"
+    },
+    {
+     "version": "5.8.0",
+     "tag": "5.8.0",
+     "date": "2026-12-18"
+    }
+   ],
+   "first_missing": "2026-12-08",
+   "cut": "switch",
+   "release": "https://github.com/klaviyo/klaviyo-swift-sdk/releases/tag/5.8.0",
+   "podspec": {
+    "file": "Specs/KlaviyoSwiftExtension/5.8.0/KlaviyoSwiftExtension.podspec",
+    "url": "https://github.com/klaviyo/klaviyo-swift-sdk/blob/HEAD/Specs/KlaviyoSwiftExtension/5.8.0/KlaviyoSwiftExtension.podspec",
+    "names_version": "5.8.0",
+    "source": "vendor spec repo"
+   },
+   "route": "vendor-source",
+   "source_repo": "https://github.com/klaviyo/klaviyo-swift-sdk.git",
+   "swift_package": {
+    "url": "https://github.com/klaviyo/klaviyo-swift-sdk",
+    "tag": "5.8.0"
+   },
+   "quote": "CocoaPods trunk has been read-only since December 2, 2026, so releases after 5.6.0 are not published there. They are served from the Specs/ folder of this repository, until the May 2027 release.",
+   "quote_url": "https://github.com/klaviyo/klaviyo-swift-sdk/blob/5.8.0/MIGRATION_GUIDE.md",
+   "note": null
+  },
+  {
+   "pod": "LaunchDarkly",
+   "trunk": {
+    "version": "11.8.1",
+    "date": "2026-11-23",
+    "podspec": "https://cdn.cocoapods.org/Specs/f/0/6/LaunchDarkly/11.8.1/LaunchDarkly.podspec.json",
+    "deprecated": false
+   },
+   "repo": "launchdarkly/ios-client-sdk",
+   "state": "behind",
+   "newest": {
+    "version": "11.10.0",
+    "tag": "11.10.0",
+    "date": "2026-12-22"
+   },
+   "missing": [
+    {
+     "version": "11.8.2",
+     "tag": "11.8.2",
+     "date": "2026-12-04"
+    },
+    {
+     "version": "11.9.0",
+     "tag": "11.9.0",
+     "date": "2026-12-08"
+    },
+    {
+     "version": "11.10.0",
+     "tag": "11.10.0",
+     "date": "2026-12-22"
+    }
+   ],
+   "first_missing": "2026-12-04",
+   "cut": "switch",
+   "release": "https://github.com/launchdarkly/ios-client-sdk/releases/tag/11.10.0",
+   "podspec": {
+    "file": "LaunchDarkly.podspec",
+    "url": "https://github.com/launchdarkly/ios-client-sdk/blob/11.10.0/LaunchDarkly.podspec",
+    "names_version": "11.10.0",
+    "source": "git"
+   },
+   "route": "git-documented",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/launchdarkly/ios-client-sdk",
+    "tag": "11.10.0"
+   },
+   "quote": "CocoaPods trunk stopped accepting new versions on December 2, 2026, so 11.8.1 is the last version available from trunk. Newer versions are released for Swift Package Manager and Carthage. To use one with CocoaPods, install it from its git tag.",
+   "quote_url": "https://github.com/launchdarkly/ios-client-sdk/blob/11.10.0/README.md",
+   "note": null
+  },
+  {
+   "pod": "libPhoneNumber-iOS",
+   "trunk": {
+    "version": "2.1.5",
+    "date": "2026-11-22",
+    "podspec": "https://cdn.cocoapods.org/Specs/6/d/6/libPhoneNumber-iOS/2.1.5/libPhoneNumber-iOS.podspec.json",
+    "deprecated": false
+   },
+   "repo": "iziz/libPhoneNumber-iOS",
+   "state": "behind",
+   "newest": {
+    "version": "2.1.8",
+    "tag": "2.1.8",
+    "date": "2026-12-17"
+   },
+   "missing": [
+    {
+     "version": "2.1.6",
+     "tag": "2.1.6",
+     "date": "2026-12-10"
+    },
+    {
+     "version": "2.1.7",
+     "tag": "2.1.7",
+     "date": "2026-12-14"
+    },
+    {
+     "version": "2.1.8",
+     "tag": "2.1.8",
+     "date": "2026-12-17"
+    }
+   ],
+   "first_missing": "2026-12-10",
+   "cut": "switch",
+   "release": "https://github.com/iziz/libPhoneNumber-iOS/releases/tag/2.1.8",
+   "podspec": {
+    "file": "libPhoneNumber-iOS.podspec",
+    "url": "https://github.com/iziz/libPhoneNumber-iOS/blob/2.1.8/libPhoneNumber-iOS.podspec",
+    "names_version": "2.1.8",
+    "source": "git"
+   },
+   "route": "git-documented",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/iziz/libPhoneNumber-iOS",
+    "tag": "2.1.8"
+   },
+   "quote": "To use a later release, point each pod at this repository's Git tag",
+   "quote_url": "https://github.com/iziz/libPhoneNumber-iOS/blob/2.1.8/README.md",
+   "note": null
+  },
+  {
+   "pod": "MapboxMaps",
+   "trunk": {
+    "version": "11.34.1",
+    "date": "2026-10-29",
+    "podspec": "https://cdn.cocoapods.org/Specs/8/a/8/MapboxMaps/11.34.1/MapboxMaps.podspec.json",
+    "deprecated": false
+   },
+   "repo": "mapbox/mapbox-maps-ios",
+   "state": "behind",
+   "newest": {
+    "version": "11.37.1",
+    "tag": "11.37.1",
+    "date": "2026-12-16"
+   },
+   "missing": [
+    {
+     "version": "11.34.2",
+     "tag": "11.34.2",
+     "date": "2026-11-06"
+    },
+    {
+     "version": "11.34.3",
+     "tag": "11.34.3",
+     "date": "2026-11-19"
+    },
+    {
+     "version": "11.34.4",
+     "tag": "11.34.4",
+     "date": "2026-11-23"
+    },
+    {
+     "version": "11.35.0",
+     "tag": "11.35.0",
+     "date": "2026-11-13"
+    },
+    {
+     "version": "11.35.1",
+     "tag": "11.35.1",
+     "date": "2026-11-19"
+    },
+    {
+     "version": "11.35.2",
+     "tag": "11.35.2",
+     "date": "2026-11-23"
+    },
+    {
+     "version": "11.35.3",
+     "tag": "11.35.3",
+     "date": "2026-11-27"
+    },
+    {
+     "version": "11.35.4",
+     "tag": "11.35.4",
+     "date": "2026-12-04"
+    },
+    {
+     "version": "11.35.5",
+     "tag": "11.35.5",
+     "date": "2026-12-11"
+    },
+    {
+     "version": "11.36.0",
+     "tag": "11.36.0",
+     "date": "2026-11-27"
+    },
+    {
+     "version": "11.36.1",
+     "tag": "11.36.1",
+     "date": "2026-12-04"
+    },
+    {
+     "version": "11.37.0",
+     "tag": "11.37.0",
+     "date": "2026-12-11"
+    },
+    {
+     "version": "11.37.1",
+     "tag": "11.37.1",
+     "date": "2026-12-16"
+    }
+   ],
+   "first_missing": "2026-11-06",
+   "cut": "earlier",
+   "release": "https://github.com/mapbox/mapbox-maps-ios/releases/tag/11.37.1",
+   "podspec": null,
+   "route": "none",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/mapbox/mapbox-maps-ios",
+    "tag": "11.37.1"
+   },
+   "quote": "Previously released versions remain available on CocoaPods, but new versions are not published there and the podspec has been removed.",
+   "quote_url": "https://github.com/mapbox/mapbox-maps-ios/blob/11.37.1/README.md",
+   "note": null
+  },
+  {
+   "pod": "Mixpanel-swift",
+   "trunk": {
+    "version": "7.1.1",
+    "date": "2026-11-23",
+    "podspec": "https://cdn.cocoapods.org/Specs/2/d/e/Mixpanel-swift/7.1.1/Mixpanel-swift.podspec.json",
+    "deprecated": true
+   },
+   "repo": "mixpanel/mixpanel-swift",
+   "state": "behind",
+   "newest": {
+    "version": "7.2.0",
+    "tag": "7.2.0",
+    "date": "2026-12-03"
+   },
+   "missing": [
+    {
+     "version": "7.2.0",
+     "tag": "7.2.0",
+     "date": "2026-12-03"
+    }
+   ],
+   "first_missing": "2026-12-03",
+   "cut": "switch",
+   "release": "https://github.com/mixpanel/mixpanel-swift/releases/tag/7.2.0",
+   "podspec": {
+    "file": "Mixpanel-swift.podspec",
+    "url": "https://github.com/mixpanel/mixpanel-swift/blob/7.2.0/Mixpanel-swift.podspec",
+    "names_version": "7.2.0",
+    "source": "git"
+   },
+   "route": "git-documented",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/mixpanel/mixpanel-swift",
+    "tag": "7.2.0"
+   },
+   "quote": "Versions already published there keep installing with pod 'Mixpanel-swift', but new versions are not published to trunk.",
+   "quote_url": "https://github.com/mixpanel/mixpanel-swift/blob/7.2.0/README.md",
+   "note": null
+  },
+  {
+   "pod": "MMKV",
+   "trunk": {
+    "version": "2.4.3",
+    "date": "2026-10-16",
+    "podspec": "https://cdn.cocoapods.org/Specs/8/8/5/MMKV/2.4.3/MMKV.podspec.json",
+    "deprecated": false
+   },
+   "repo": "Tencent/MMKV",
+   "state": "behind",
+   "newest": {
+    "version": "2.5.0",
+    "tag": "v2.5.0",
+    "date": "2026-12-17"
+   },
+   "missing": [
+    {
+     "version": "2.5.0",
+     "tag": "v2.5.0",
+     "date": "2026-12-17"
+    }
+   ],
+   "first_missing": "2026-12-17",
+   "cut": "switch",
+   "release": "https://github.com/Tencent/MMKV/releases/tag/v2.5.0",
+   "podspec": {
+    "file": "MMKV.podspec",
+    "url": "https://github.com/Tencent/MMKV/blob/v2.5.0/MMKV.podspec",
+    "names_version": "2.5.0",
+    "source": "git"
+   },
+   "route": "git",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/Tencent/MMKV",
+    "tag": "v2.5.0"
+   },
+   "quote": null,
+   "quote_url": null,
+   "note": null
+  },
+  {
+   "pod": "MMKVCore",
+   "trunk": {
+    "version": "2.4.3",
+    "date": "2026-10-16",
+    "podspec": "https://cdn.cocoapods.org/Specs/b/d/5/MMKVCore/2.4.3/MMKVCore.podspec.json",
+    "deprecated": false
+   },
+   "repo": "Tencent/MMKV",
+   "state": "behind",
+   "newest": {
+    "version": "2.5.0",
+    "tag": "v2.5.0",
+    "date": "2026-12-17"
+   },
+   "missing": [
+    {
+     "version": "2.5.0",
+     "tag": "v2.5.0",
+     "date": "2026-12-17"
+    }
+   ],
+   "first_missing": "2026-12-17",
+   "cut": "switch",
+   "release": "https://github.com/Tencent/MMKV/releases/tag/v2.5.0",
+   "podspec": {
+    "file": "MMKVCore.podspec",
+    "url": "https://github.com/Tencent/MMKV/blob/v2.5.0/MMKVCore.podspec",
+    "names_version": "2.5.0",
+    "source": "git"
+   },
+   "route": "git",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/Tencent/MMKV",
+    "tag": "v2.5.0"
+   },
+   "quote": null,
+   "quote_url": null,
+   "note": null
+  },
+  {
+   "pod": "mParticle-Apple-SDK",
+   "trunk": {
+    "version": "9.7.6",
+    "date": "2026-11-16",
+    "podspec": "https://cdn.cocoapods.org/Specs/e/f/9/mParticle-Apple-SDK/9.7.6/mParticle-Apple-SDK.podspec.json",
+    "deprecated": false
+   },
+   "repo": "mParticle/mparticle-apple-sdk",
+   "state": "behind",
+   "newest": {
+    "version": "9.9.1",
+    "tag": "v9.9.1",
+    "date": "2026-12-17"
+   },
+   "missing": [
+    {
+     "version": "9.8.0",
+     "tag": "v9.8.0",
+     "date": "2026-12-03"
+    },
+    {
+     "version": "9.8.1",
+     "tag": "v9.8.1",
+     "date": "2026-12-08"
+    },
+    {
+     "version": "9.8.2",
+     "tag": "v9.8.2",
+     "date": "2026-12-11"
+    },
+    {
+     "version": "9.9.0",
+     "tag": "v9.9.0",
+     "date": "2026-12-16"
+    },
+    {
+     "version": "9.9.1",
+     "tag": "v9.9.1",
+     "date": "2026-12-17"
+    }
+   ],
+   "first_missing": "2026-12-03",
+   "cut": "switch",
+   "release": "https://github.com/mParticle/mparticle-apple-sdk/releases/tag/v9.9.1",
+   "podspec": {
+    "file": "mParticle-Apple-SDK.podspec",
+    "url": "https://github.com/mParticle/mparticle-apple-sdk/blob/v9.9.1/mParticle-Apple-SDK.podspec",
+    "names_version": "9.9.1",
+    "source": "git"
+   },
+   "route": "git",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/mParticle/mparticle-apple-sdk",
+    "tag": "v9.9.1"
+   },
+   "quote": "Use Swift Package Manager for the latest core SDK and kits. New releases do not publish to CocoaPods Trunk.",
+   "quote_url": "https://github.com/mParticle/mparticle-apple-sdk/blob/v9.9.1/README.md",
+   "note": null
+  },
+  {
+   "pod": "OneSignal",
+   "trunk": {
+    "version": "5.8.1",
+    "date": "2026-11-07",
+    "podspec": "https://cdn.cocoapods.org/Specs/c/1/2/OneSignal/5.8.1/OneSignal.podspec.json",
+    "deprecated": false
+   },
+   "repo": "OneSignal/OneSignal-iOS-SDK",
+   "state": "behind",
+   "newest": {
+    "version": "5.9.1",
+    "tag": "5.9.1",
+    "date": "2026-12-18"
+   },
+   "missing": [
+    {
+     "version": "5.9.0",
+     "tag": "5.9.0",
+     "date": "2026-12-04"
+    },
+    {
+     "version": "5.9.1",
+     "tag": "5.9.1",
+     "date": "2026-12-18"
+    }
+   ],
+   "first_missing": "2026-12-04",
+   "cut": "switch",
+   "release": "https://github.com/OneSignal/OneSignal-iOS-SDK/releases/tag/5.9.1",
+   "podspec": {
+    "file": "OneSignal.podspec",
+    "url": "https://github.com/OneSignal/OneSignal-iOS-SDK/blob/5.9.1/OneSignal.podspec",
+    "names_version": "5.9.1",
+    "source": "git"
+   },
+   "route": "git",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/OneSignal/OneSignal-XCFramework",
+    "tag": "5.9.1"
+   },
+   "quote": "CocoaPods trunk became read-only on December 2, 2026, so CocoaPods installs stay on iOS SDK 5.8.1, the last version published there. To get 5.9.0 and later, add the SDK with Swift Package Manager",
+   "quote_url": "https://github.com/OneSignal/OneSignal-iOS-SDK/releases/tag/5.9.0",
+   "note": null
+  },
+  {
+   "pod": "OneSignalXCFramework",
+   "trunk": {
+    "version": "5.8.1",
+    "date": "2026-11-07",
+    "podspec": "https://cdn.cocoapods.org/Specs/d/f/3/OneSignalXCFramework/5.8.1/OneSignalXCFramework.podspec.json",
+    "deprecated": false
+   },
+   "repo": "OneSignal/OneSignal-iOS-SDK",
+   "state": "behind",
+   "newest": {
+    "version": "5.9.1",
+    "tag": "5.9.1",
+    "date": "2026-12-18"
+   },
+   "missing": [
+    {
+     "version": "5.9.0",
+     "tag": "5.9.0",
+     "date": "2026-12-04"
+    },
+    {
+     "version": "5.9.1",
+     "tag": "5.9.1",
+     "date": "2026-12-18"
+    }
+   ],
+   "first_missing": "2026-12-04",
+   "cut": "switch",
+   "release": "https://github.com/OneSignal/OneSignal-iOS-SDK/releases/tag/5.9.1",
+   "podspec": {
+    "file": "OneSignalXCFramework.podspec",
+    "url": "https://github.com/OneSignal/OneSignal-iOS-SDK/blob/5.9.1/OneSignalXCFramework.podspec",
+    "names_version": "5.9.1",
+    "source": "git"
+   },
+   "route": "git",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/OneSignal/OneSignal-XCFramework",
+    "tag": "5.9.1"
+   },
+   "quote": "CocoaPods trunk became read-only on December 2, 2026, so CocoaPods installs stay on iOS SDK 5.8.1, the last version published there. To get 5.9.0 and later, add the SDK with Swift Package Manager",
+   "quote_url": "https://github.com/OneSignal/OneSignal-iOS-SDK/releases/tag/5.9.0",
+   "note": null
+  },
+  {
+   "pod": "OpenTelemetry-Swift-Api",
+   "trunk": {
+    "version": "2.6.0",
+    "date": "2026-09-24",
+    "podspec": "https://cdn.cocoapods.org/Specs/d/9/9/OpenTelemetry-Swift-Api/2.6.0/OpenTelemetry-Swift-Api.podspec.json",
+    "deprecated": false
+   },
+   "repo": "open-telemetry/opentelemetry-swift-core",
+   "state": "behind",
+   "newest": {
+    "version": "2.6.1",
+    "tag": "2.6.1",
+    "date": "2026-12-21"
+   },
+   "missing": [
+    {
+     "version": "2.6.1",
+     "tag": "2.6.1",
+     "date": "2026-12-21"
+    }
+   ],
+   "first_missing": "2026-12-21",
+   "cut": "switch",
+   "release": "https://github.com/open-telemetry/opentelemetry-swift-core/releases/tag/2.6.1",
+   "podspec": {
+    "file": "OpenTelemetry-Swift-Api.podspec",
+    "url": "https://github.com/open-telemetry/opentelemetry-swift-core/blob/2.6.1/OpenTelemetry-Swift-Api.podspec",
+    "names_version": "2.6.0",
+    "source": "git"
+   },
+   "route": "other-version",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/open-telemetry/opentelemetry-swift-core",
+    "tag": "2.6.1"
+   },
+   "quote": "This is the last release supporting Cocoapods that will be released as announced",
+   "quote_url": "https://github.com/open-telemetry/opentelemetry-swift-core/releases/tag/2.6.0",
+   "note": null
+  },
+  {
+   "pod": "OpenTelemetry-Swift-Sdk",
+   "trunk": {
+    "version": "2.6.0",
+    "date": "2026-10-08",
+    "podspec": "https://cdn.cocoapods.org/Specs/9/d/0/OpenTelemetry-Swift-Sdk/2.6.0/OpenTelemetry-Swift-Sdk.podspec.json",
+    "deprecated": false
+   },
+   "repo": "open-telemetry/opentelemetry-swift-core",
+   "state": "behind",
+   "newest": {
+    "version": "2.6.1",
+    "tag": "2.6.1",
+    "date": "2026-12-21"
+   },
+   "missing": [
+    {
+     "version": "2.6.1",
+     "tag": "2.6.1",
+     "date": "2026-12-21"
+    }
+   ],
+   "first_missing": "2026-12-21",
+   "cut": "switch",
+   "release": "https://github.com/open-telemetry/opentelemetry-swift-core/releases/tag/2.6.1",
+   "podspec": {
+    "file": "OpenTelemetry-Swift-Sdk.podspec",
+    "url": "https://github.com/open-telemetry/opentelemetry-swift-core/blob/2.6.1/OpenTelemetry-Swift-Sdk.podspec",
+    "names_version": "2.6.0",
+    "source": "git"
+   },
+   "route": "other-version",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/open-telemetry/opentelemetry-swift-core",
+    "tag": "2.6.1"
+   },
+   "quote": "This is the last release supporting Cocoapods that will be released as announced",
+   "quote_url": "https://github.com/open-telemetry/opentelemetry-swift-core/releases/tag/2.6.0",
+   "note": null
+  },
+  {
+   "pod": "PolarBleSdk",
+   "trunk": {
+    "version": "8.6.0",
+    "date": "2026-11-13",
+    "podspec": "https://cdn.cocoapods.org/Specs/1/d/4/PolarBleSdk/8.6.0/PolarBleSdk.podspec.json",
+    "deprecated": false
+   },
+   "repo": "polarofficial/polar-ble-sdk",
+   "state": "behind",
+   "newest": {
+    "version": "9.1.0",
+    "tag": "9.1.0",
+    "date": "2026-12-10"
+   },
+   "missing": [
+    {
+     "version": "9.0.0",
+     "tag": "9.0.0",
+     "date": "2026-11-26"
+    },
+    {
+     "version": "9.1.0",
+     "tag": "9.1.0",
+     "date": "2026-12-10"
+    }
+   ],
+   "first_missing": "2026-11-26",
+   "cut": "earlier",
+   "release": "https://github.com/polarofficial/polar-ble-sdk/releases/tag/9.1.0",
+   "podspec": null,
+   "route": "none",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/polarofficial/polar-ble-sdk",
+    "tag": "9.1.0"
+   },
+   "quote": "Release 8.6.0 was the last CocoaPods release for ios-communications SDK.",
+   "quote_url": "https://github.com/polarofficial/polar-ble-sdk/releases/tag/9.0.0",
+   "note": null
+  },
+  {
+   "pod": "PostHog",
+   "trunk": {
+    "version": "3.98.2",
+    "date": "2026-11-19",
+    "podspec": "https://cdn.cocoapods.org/Specs/7/5/5/PostHog/3.98.2/PostHog.podspec.json",
+    "deprecated": false
+   },
+   "repo": "PostHog/posthog-ios",
+   "state": "behind",
+   "newest": {
+    "version": "4.6.3",
+    "tag": "4.6.3",
+    "date": "2026-12-21"
+   },
+   "missing": [
+    {
+     "version": "4.0.0",
+     "tag": "4.0.0",
+     "date": "2026-11-20"
+    },
+    {
+     "version": "4.0.1",
+     "tag": "4.0.1",
+     "date": "2026-11-20"
+    },
+    {
+     "version": "4.0.2",
+     "tag": "4.0.2",
+     "date": "2026-11-20"
+    },
+    {
+     "version": "4.0.3",
+     "tag": "4.0.3",
+     "date": "2026-11-23"
+    },
+    {
+     "version": "4.0.4",
+     "tag": "4.0.4",
+     "date": "2026-11-23"
+    },
+    {
+     "version": "4.0.5",
+     "tag": "4.0.5",
+     "date": "2026-11-23"
+    },
+    {
+     "version": "4.0.6",
+     "tag": "4.0.6",
+     "date": "2026-11-24"
+    },
+    {
+     "version": "4.0.7",
+     "tag": "4.0.7",
+     "date": "2026-11-24"
+    },
+    {
+     "version": "4.0.8",
+     "tag": "4.0.8",
+     "date": "2026-11-24"
+    },
+    {
+     "version": "4.0.9",
+     "tag": "4.0.9",
+     "date": "2026-11-24"
+    },
+    {
+     "version": "4.0.10",
+     "tag": "4.0.10",
+     "date": "2026-11-25"
+    },
+    {
+     "version": "4.0.11",
+     "tag": "4.0.11",
+     "date": "2026-11-25"
+    },
+    {
+     "version": "4.1.0",
+     "tag": "4.1.0",
+     "date": "2026-11-26"
+    },
+    {
+     "version": "4.1.1",
+     "tag": "4.1.1",
+     "date": "2026-11-26"
+    },
+    {
+     "version": "4.1.2",
+     "tag": "4.1.2",
+     "date": "2026-11-30"
+    },
+    {
+     "version": "4.1.3",
+     "tag": "4.1.3",
+     "date": "2026-11-30"
+    },
+    {
+     "version": "4.2.0",
+     "tag": "4.2.0",
+     "date": "2026-11-30"
+    },
+    {
+     "version": "4.2.1",
+     "tag": "4.2.1",
+     "date": "2026-11-30"
+    },
+    {
+     "version": "4.2.2",
+     "tag": "4.2.2",
+     "date": "2026-12-01"
+    },
+    {
+     "version": "4.2.3",
+     "tag": "4.2.3",
+     "date": "2026-12-01"
+    },
+    {
+     "version": "4.2.4",
+     "tag": "4.2.4",
+     "date": "2026-12-02"
+    },
+    {
+     "version": "4.2.5",
+     "tag": "4.2.5",
+     "date": "2026-12-02"
+    },
+    {
+     "version": "4.2.6",
+     "tag": "4.2.6",
+     "date": "2026-12-03"
+    },
+    {
+     "version": "4.2.7",
+     "tag": "4.2.7",
+     "date": "2026-12-03"
+    },
+    {
+     "version": "4.2.8",
+     "tag": "4.2.8",
+     "date": "2026-12-04"
+    },
+    {
+     "version": "4.2.9",
+     "tag": "4.2.9",
+     "date": "2026-12-04"
+    },
+    {
+     "version": "4.2.10",
+     "tag": "4.2.10",
+     "date": "2026-12-07"
+    },
+    {
+     "version": "4.3.0",
+     "tag": "4.3.0",
+     "date": "2026-12-07"
+    },
+    {
+     "version": "4.4.0",
+     "tag": "4.4.0",
+     "date": "2026-12-08"
+    },
+    {
+     "version": "4.4.1",
+     "tag": "4.4.1",
+     "date": "2026-12-08"
+    },
+    {
+     "version": "4.4.2",
+     "tag": "4.4.2",
+     "date": "2026-12-08"
+    },
+    {
+     "version": "4.5.0",
+     "tag": "4.5.0",
+     "date": "2026-12-08"
+    },
+    {
+     "version": "4.5.1",
+     "tag": "4.5.1",
+     "date": "2026-12-08"
+    },
+    {
+     "version": "4.5.2",
+     "tag": "4.5.2",
+     "date": "2026-12-10"
+    },
+    {
+     "version": "4.5.3",
+     "tag": "4.5.3",
+     "date": "2026-12-10"
+    },
+    {
+     "version": "4.5.4",
+     "tag": "4.5.4",
+     "date": "2026-12-11"
+    },
+    {
+     "version": "4.5.5",
+     "tag": "4.5.5",
+     "date": "2026-12-11"
+    },
+    {
+     "version": "4.5.6",
+     "tag": "4.5.6",
+     "date": "2026-12-14"
+    },
+    {
+     "version": "4.5.7",
+     "tag": "4.5.7",
+     "date": "2026-12-14"
+    },
+    {
+     "version": "4.5.8",
+     "tag": "4.5.8",
+     "date": "2026-12-15"
+    },
+    {
+     "version": "4.5.9",
+     "tag": "4.5.9",
+     "date": "2026-12-15"
+    },
+    {
+     "version": "4.5.10",
+     "tag": "4.5.10",
+     "date": "2026-12-15"
+    },
+    {
+     "version": "4.5.11",
+     "tag": "4.5.11",
+     "date": "2026-12-18"
+    },
+    {
+     "version": "4.5.12",
+     "tag": "4.5.12",
+     "date": "2026-12-18"
+    },
+    {
+     "version": "4.6.0",
+     "tag": "4.6.0",
+     "date": "2026-12-18"
+    },
+    {
+     "version": "4.6.1",
+     "tag": "4.6.1",
+     "date": "2026-12-19"
+    },
+    {
+     "version": "4.6.2",
+     "tag": "4.6.2",
+     "date": "2026-12-21"
+    },
+    {
+     "version": "4.6.3",
+     "tag": "4.6.3",
+     "date": "2026-12-21"
+    }
+   ],
+   "first_missing": "2026-11-20",
+   "cut": "earlier",
+   "release": "https://github.com/PostHog/posthog-ios/releases/tag/4.6.3",
+   "podspec": null,
+   "route": "none",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/PostHog/posthog-ios",
+    "tag": "4.6.3"
+   },
+   "quote": "posthog-ios 4.x.x isn't published to CocoaPods. The repository no longer has a PostHog.podspec, so pod 'PostHog', :git => ... can't install 4.x.x either.",
+   "quote_url": "https://github.com/PostHog/posthog-ios/blob/4.6.3/MIGRATION.md",
+   "note": null
+  },
+  {
+   "pod": "PrebidMobile",
+   "trunk": {
+    "version": "3.4.1",
+    "date": "2026-10-06",
+    "podspec": "https://cdn.cocoapods.org/Specs/f/8/6/PrebidMobile/3.4.1/PrebidMobile.podspec.json",
+    "deprecated": false
+   },
+   "repo": "prebid/prebid-mobile-ios",
+   "state": "behind",
+   "newest": {
+    "version": "3.5.0",
+    "tag": "3.5.0",
+    "date": "2026-12-15"
+   },
+   "missing": [
+    {
+     "version": "3.5.0",
+     "tag": "3.5.0",
+     "date": "2026-12-15"
+    }
+   ],
+   "first_missing": "2026-12-15",
+   "cut": "switch",
+   "release": "https://github.com/prebid/prebid-mobile-ios/releases/tag/3.5.0",
+   "podspec": null,
+   "route": "none",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/prebid/prebid-mobile-ios-sdk",
+    "tag": "3.5.0"
+   },
+   "quote": "These versions stay installable, but later versions are available only through SPM.",
+   "quote_url": "https://github.com/prebid/prebid-mobile-ios/blob/3.5.0/README.md",
+   "note": null
+  },
+  {
+   "pod": "PubNub",
+   "trunk": {
+    "version": "7.1.0",
+    "date": "2026-11-09",
+    "podspec": "https://cdn.cocoapods.org/Specs/d/3/2/PubNub/7.1.0/PubNub.podspec.json",
+    "deprecated": false
+   },
+   "repo": "pubnub/objective-c",
+   "state": "behind",
+   "newest": {
+    "version": "7.1.1",
+    "tag": "v7.1.1",
+    "date": "2026-12-17"
+   },
+   "missing": [
+    {
+     "version": "7.1.1",
+     "tag": "v7.1.1",
+     "date": "2026-12-17"
+    }
+   ],
+   "first_missing": "2026-12-17",
+   "cut": "switch",
+   "release": "https://github.com/pubnub/objective-c/releases/tag/v7.1.1",
+   "podspec": {
+    "file": "PubNub.podspec",
+    "url": "https://github.com/pubnub/objective-c/blob/v7.1.1/PubNub.podspec",
+    "names_version": "7.1.1",
+    "source": "git"
+   },
+   "route": "git-documented",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/pubnub/objective-c",
+    "tag": "v7.1.1"
+   },
+   "quote": "CocoaPods Trunk has been read-only since December 2, 2026, so new PubNub versions are no longer published there. The last version on Trunk is 7.1.0.",
+   "quote_url": "https://github.com/pubnub/objective-c/blob/v7.1.1/README.md",
+   "note": null
+  },
+  {
+   "pod": "PubNubSwift",
+   "trunk": {
+    "version": "11.2.0",
+    "date": "2026-12-01",
+    "podspec": "https://cdn.cocoapods.org/Specs/1/7/9/PubNubSwift/11.2.0/PubNubSwift.podspec.json",
+    "deprecated": false
+   },
+   "repo": "pubnub/swift",
+   "state": "behind",
+   "newest": {
+    "version": "11.3.0",
+    "tag": "11.3.0",
+    "date": "2026-12-17"
+   },
+   "missing": [
+    {
+     "version": "11.2.1",
+     "tag": "11.2.1",
+     "date": "2026-12-03"
+    },
+    {
+     "version": "11.2.2",
+     "tag": "11.2.2",
+     "date": "2026-12-11"
+    },
+    {
+     "version": "11.3.0",
+     "tag": "11.3.0",
+     "date": "2026-12-17"
+    }
+   ],
+   "first_missing": "2026-12-03",
+   "cut": "switch",
+   "release": "https://github.com/pubnub/swift/releases/tag/11.3.0",
+   "podspec": {
+    "file": "PubNubSwift.podspec",
+    "url": "https://github.com/pubnub/swift/blob/11.3.0/PubNubSwift.podspec",
+    "names_version": "11.3.0",
+    "source": "git"
+   },
+   "route": "git-documented",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/pubnub/swift",
+    "tag": "11.3.0"
+   },
+   "quote": "CocoaPods Trunk has been read-only since December 2, 2026, so new PubNubSwift versions are no longer published there. The last version on Trunk is 11.2.0.",
+   "quote_url": "https://github.com/pubnub/swift/blob/11.3.0/README.md",
+   "note": null
+  },
+  {
+   "pod": "PurchasesHybridCommon",
+   "trunk": {
+    "version": "20.16.0",
+    "date": "2026-11-30",
+    "podspec": "https://cdn.cocoapods.org/Specs/9/a/d/PurchasesHybridCommon/20.16.0/PurchasesHybridCommon.podspec.json",
+    "deprecated": false
+   },
+   "repo": "revenuecat/purchases-hybrid-common",
+   "state": "behind",
+   "newest": {
+    "version": "22.2.0",
+    "tag": "22.2.0",
+    "date": "2026-12-21"
+   },
+   "missing": [
+    {
+     "version": "21.0.0",
+     "tag": "21.0.0",
+     "date": "2026-11-26"
+    },
+    {
+     "version": "21.1.0",
+     "tag": "21.1.0",
+     "date": "2026-11-27"
+    },
+    {
+     "version": "21.2.0",
+     "tag": "21.2.0",
+     "date": "2026-11-30"
+    },
+    {
+     "version": "21.3.0",
+     "tag": "21.3.0",
+     "date": "2026-12-01"
+    },
+    {
+     "version": "21.4.0",
+     "tag": "21.4.0",
+     "date": "2026-12-03"
+    },
+    {
+     "version": "21.4.1",
+     "tag": "21.4.1",
+     "date": "2026-12-03"
+    },
+    {
+     "version": "21.5.0",
+     "tag": "21.5.0",
+     "date": "2026-12-04"
+    },
+    {
+     "version": "21.6.0",
+     "tag": "21.6.0",
+     "date": "2026-12-04"
+    },
+    {
+     "version": "21.7.0",
+     "tag": "21.7.0",
+     "date": "2026-12-07"
+    },
+    {
+     "version": "21.7.1",
+     "tag": "21.7.1",
+     "date": "2026-12-10"
+    },
+    {
+     "version": "21.8.0",
+     "tag": "21.8.0",
+     "date": "2026-12-10"
+    },
+    {
+     "version": "21.9.0",
+     "tag": "21.9.0",
+     "date": "2026-12-14"
+    },
+    {
+     "version": "21.9.1",
+     "tag": "21.9.1",
+     "date": "2026-12-14"
+    },
+    {
+     "version": "21.10.0",
+     "tag": "21.10.0",
+     "date": "2026-12-16"
+    },
+    {
+     "version": "21.11.0",
+     "tag": "21.11.0",
+     "date": "2026-12-17"
+    },
+    {
+     "version": "21.12.0",
+     "tag": "21.12.0",
+     "date": "2026-12-17"
+    },
+    {
+     "version": "21.13.0",
+     "tag": "21.13.0",
+     "date": "2026-12-18"
+    },
+    {
+     "version": "22.0.0",
+     "tag": "22.0.0",
+     "date": "2026-12-18"
+    },
+    {
+     "version": "22.1.0",
+     "tag": "22.1.0",
+     "date": "2026-12-21"
+    },
+    {
+     "version": "22.2.0",
+     "tag": "22.2.0",
+     "date": "2026-12-21"
+    }
+   ],
+   "first_missing": "2026-11-26",
+   "cut": "earlier",
+   "release": "https://github.com/revenuecat/purchases-hybrid-common/releases/tag/22.2.0",
+   "podspec": {
+    "file": "PurchasesHybridCommon.podspec",
+    "url": "https://github.com/revenuecat/purchases-hybrid-common/blob/22.2.0/PurchasesHybridCommon.podspec",
+    "names_version": "22.2.0",
+    "source": "git"
+   },
+   "route": "git",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/revenuecat/purchases-hybrid-common",
+    "tag": "22.2.0"
+   },
+   "quote": "Starting with 21.0.0, PHC stops publishing PurchasesHybridCommon and PurchasesHybridCommonUI to CocoaPods trunk.",
+   "quote_url": "https://github.com/RevenueCat/purchases-hybrid-common/blob/22.2.0/CHANGELOG.md",
+   "note": null
+  },
+  {
+   "pod": "PurchasesHybridCommonUI",
+   "trunk": {
+    "version": "20.16.0",
+    "date": "2026-11-30",
+    "podspec": "https://cdn.cocoapods.org/Specs/6/a/1/PurchasesHybridCommonUI/20.16.0/PurchasesHybridCommonUI.podspec.json",
+    "deprecated": false
+   },
+   "repo": "revenuecat/purchases-hybrid-common",
+   "state": "behind",
+   "newest": {
+    "version": "22.2.0",
+    "tag": "22.2.0",
+    "date": "2026-12-21"
+   },
+   "missing": [
+    {
+     "version": "21.0.0",
+     "tag": "21.0.0",
+     "date": "2026-11-26"
+    },
+    {
+     "version": "21.1.0",
+     "tag": "21.1.0",
+     "date": "2026-11-27"
+    },
+    {
+     "version": "21.2.0",
+     "tag": "21.2.0",
+     "date": "2026-11-30"
+    },
+    {
+     "version": "21.3.0",
+     "tag": "21.3.0",
+     "date": "2026-12-01"
+    },
+    {
+     "version": "21.4.0",
+     "tag": "21.4.0",
+     "date": "2026-12-03"
+    },
+    {
+     "version": "21.4.1",
+     "tag": "21.4.1",
+     "date": "2026-12-03"
+    },
+    {
+     "version": "21.5.0",
+     "tag": "21.5.0",
+     "date": "2026-12-04"
+    },
+    {
+     "version": "21.6.0",
+     "tag": "21.6.0",
+     "date": "2026-12-04"
+    },
+    {
+     "version": "21.7.0",
+     "tag": "21.7.0",
+     "date": "2026-12-07"
+    },
+    {
+     "version": "21.7.1",
+     "tag": "21.7.1",
+     "date": "2026-12-10"
+    },
+    {
+     "version": "21.8.0",
+     "tag": "21.8.0",
+     "date": "2026-12-10"
+    },
+    {
+     "version": "21.9.0",
+     "tag": "21.9.0",
+     "date": "2026-12-14"
+    },
+    {
+     "version": "21.9.1",
+     "tag": "21.9.1",
+     "date": "2026-12-14"
+    },
+    {
+     "version": "21.10.0",
+     "tag": "21.10.0",
+     "date": "2026-12-16"
+    },
+    {
+     "version": "21.11.0",
+     "tag": "21.11.0",
+     "date": "2026-12-17"
+    },
+    {
+     "version": "21.12.0",
+     "tag": "21.12.0",
+     "date": "2026-12-17"
+    },
+    {
+     "version": "21.13.0",
+     "tag": "21.13.0",
+     "date": "2026-12-18"
+    },
+    {
+     "version": "22.0.0",
+     "tag": "22.0.0",
+     "date": "2026-12-18"
+    },
+    {
+     "version": "22.1.0",
+     "tag": "22.1.0",
+     "date": "2026-12-21"
+    },
+    {
+     "version": "22.2.0",
+     "tag": "22.2.0",
+     "date": "2026-12-21"
+    }
+   ],
+   "first_missing": "2026-11-26",
+   "cut": "earlier",
+   "release": "https://github.com/revenuecat/purchases-hybrid-common/releases/tag/22.2.0",
+   "podspec": {
+    "file": "PurchasesHybridCommonUI.podspec",
+    "url": "https://github.com/revenuecat/purchases-hybrid-common/blob/22.2.0/PurchasesHybridCommonUI.podspec",
+    "names_version": "22.2.0",
+    "source": "git"
+   },
+   "route": "git",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/revenuecat/purchases-hybrid-common",
+    "tag": "22.2.0"
+   },
+   "quote": "Starting with 21.0.0, PHC stops publishing PurchasesHybridCommon and PurchasesHybridCommonUI to CocoaPods trunk.",
+   "quote_url": "https://github.com/RevenueCat/purchases-hybrid-common/blob/22.2.0/CHANGELOG.md",
+   "note": null
+  },
+  {
+   "pod": "PushwooshXCFramework",
+   "trunk": {
+    "version": "7.3.1",
+    "date": "2026-11-12",
+    "podspec": "https://cdn.cocoapods.org/Specs/6/d/2/PushwooshXCFramework/7.3.1/PushwooshXCFramework.podspec.json",
+    "deprecated": false
+   },
+   "repo": "Pushwoosh/pushwoosh-ios-sdk",
+   "state": "behind",
+   "newest": {
+    "version": "7.3.3",
+    "tag": "7.3.3",
+    "date": "2026-12-03"
+   },
+   "missing": [
+    {
+     "version": "7.3.2",
+     "tag": "7.3.2",
+     "date": "2026-11-25"
+    },
+    {
+     "version": "7.3.3",
+     "tag": "7.3.3",
+     "date": "2026-12-03"
+    }
+   ],
+   "first_missing": "2026-11-25",
+   "cut": "earlier",
+   "release": "https://github.com/Pushwoosh/pushwoosh-ios-sdk/releases/tag/7.3.3",
+   "podspec": {
+    "file": "PushwooshXCFramework.podspec",
+    "url": "https://github.com/Pushwoosh/pushwoosh-ios-sdk/blob/7.3.3/PushwooshXCFramework.podspec",
+    "names_version": "7.3.3",
+    "source": "git"
+   },
+   "route": "git",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/Pushwoosh/Pushwoosh-XCFramework",
+    "tag": "7.3.3"
+   },
+   "quote": null,
+   "quote_url": null,
+   "note": null
+  },
+  {
+   "pod": "razorpay-pod",
+   "trunk": {
+    "version": "1.5.9",
+    "date": "2026-10-27",
+    "podspec": "https://cdn.cocoapods.org/Specs/f/9/d/razorpay-pod/1.5.9/razorpay-pod.podspec.json",
+    "deprecated": false
+   },
+   "repo": "razorpay/razorpay-pod",
+   "state": "behind",
+   "newest": {
+    "version": "1.5.10",
+    "tag": "1.5.10",
+    "date": "2026-12-02"
+   },
+   "missing": [
+    {
+     "version": "1.5.10",
+     "tag": "1.5.10",
+     "date": "2026-12-02"
+    }
+   ],
+   "first_missing": "2026-12-02",
+   "cut": "switch",
+   "release": "https://github.com/razorpay/razorpay-pod/releases/tag/1.5.10",
+   "podspec": {
+    "file": "razorpay-pod.podspec",
+    "url": "https://github.com/razorpay/razorpay-pod/blob/1.5.10/razorpay-pod.podspec",
+    "names_version": "1.5.10",
+    "source": "git"
+   },
+   "route": "git",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/razorpay/razorpay-pod",
+    "tag": "1.5.10"
+   },
+   "quote": null,
+   "quote_url": null,
+   "note": null
+  },
+  {
+   "pod": "reown-swift",
+   "trunk": {
+    "version": "2.4.1",
+    "date": "2026-11-26",
+    "podspec": "https://cdn.cocoapods.org/Specs/d/7/4/reown-swift/2.4.1/reown-swift.podspec.json",
+    "deprecated": false
+   },
+   "repo": "reown-com/reown-swift",
+   "state": "behind",
+   "newest": {
+    "version": "2.4.2",
+    "tag": "2.4.2",
+    "date": "2026-12-11"
+   },
+   "missing": [
+    {
+     "version": "2.4.2",
+     "tag": "2.4.2",
+     "date": "2026-12-11"
+    }
+   ],
+   "first_missing": "2026-12-11",
+   "cut": "switch",
+   "release": "https://github.com/reown-com/reown-swift/releases/tag/2.4.2",
+   "podspec": {
+    "file": "reown-swift.podspec",
+    "url": "https://github.com/reown-com/reown-swift/blob/2.4.2/reown-swift.podspec",
+    "names_version": null,
+    "source": "git"
+   },
+   "route": "git",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/reown-com/reown-swift",
+    "tag": "2.4.2"
+   },
+   "quote": null,
+   "quote_url": null,
+   "note": null
+  },
+  {
+   "pod": "RevenueCat",
+   "trunk": {
+    "version": "5.106.0",
+    "date": "2026-12-01",
+    "podspec": "https://cdn.cocoapods.org/Specs/e/9/b/RevenueCat/5.106.0/RevenueCat.podspec.json",
+    "deprecated": false
+   },
+   "repo": "revenuecat/purchases-ios",
+   "state": "behind",
+   "newest": {
+    "version": "5.114.0",
+    "tag": "5.114.0",
+    "date": "2026-12-18"
+   },
+   "missing": [
+    {
+     "version": "5.107.0",
+     "tag": "5.107.0",
+     "date": "2026-12-03"
+    },
+    {
+     "version": "5.108.0",
+     "tag": "5.108.0",
+     "date": "2026-12-10"
+    },
+    {
+     "version": "5.108.1",
+     "tag": "5.108.1",
+     "date": "2026-12-10"
+    },
+    {
+     "version": "5.109.0",
+     "tag": "5.109.0",
+     "date": "2026-12-11"
+    },
+    {
+     "version": "5.110.0",
+     "tag": "5.110.0",
+     "date": "2026-12-14"
+    },
+    {
+     "version": "5.111.0",
+     "tag": "5.111.0",
+     "date": "2026-12-16"
+    },
+    {
+     "version": "5.112.0",
+     "tag": "5.112.0",
+     "date": "2026-12-16"
+    },
+    {
+     "version": "5.113.0",
+     "tag": "5.113.0",
+     "date": "2026-12-17"
+    },
+    {
+     "version": "5.114.0",
+     "tag": "5.114.0",
+     "date": "2026-12-18"
+    }
+   ],
+   "first_missing": "2026-12-03",
+   "cut": "switch",
+   "release": "https://github.com/revenuecat/purchases-ios/releases/tag/5.114.0",
+   "podspec": {
+    "file": "RevenueCat.podspec",
+    "url": "https://github.com/revenuecat/purchases-ios/blob/5.114.0/RevenueCat.podspec",
+    "names_version": "5.114.0",
+    "source": "git"
+   },
+   "route": "git",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/RevenueCat/purchases-ios-spm",
+    "tag": "5.114.0"
+   },
+   "quote": "CocoaPods: releases end December 2, 2026, and existing versions stay available.",
+   "quote_url": "https://github.com/RevenueCat/purchases-ios/blob/5.114.0/README.md",
+   "note": null
+  },
+  {
+   "pod": "RevenueCatUI",
+   "trunk": {
+    "version": "5.106.0",
+    "date": "2026-12-01",
+    "podspec": "https://cdn.cocoapods.org/Specs/c/3/7/RevenueCatUI/5.106.0/RevenueCatUI.podspec.json",
+    "deprecated": false
+   },
+   "repo": "revenuecat/purchases-ios",
+   "state": "behind",
+   "newest": {
+    "version": "5.114.0",
+    "tag": "5.114.0",
+    "date": "2026-12-18"
+   },
+   "missing": [
+    {
+     "version": "5.107.0",
+     "tag": "5.107.0",
+     "date": "2026-12-03"
+    },
+    {
+     "version": "5.108.0",
+     "tag": "5.108.0",
+     "date": "2026-12-10"
+    },
+    {
+     "version": "5.108.1",
+     "tag": "5.108.1",
+     "date": "2026-12-10"
+    },
+    {
+     "version": "5.109.0",
+     "tag": "5.109.0",
+     "date": "2026-12-11"
+    },
+    {
+     "version": "5.110.0",
+     "tag": "5.110.0",
+     "date": "2026-12-14"
+    },
+    {
+     "version": "5.111.0",
+     "tag": "5.111.0",
+     "date": "2026-12-16"
+    },
+    {
+     "version": "5.112.0",
+     "tag": "5.112.0",
+     "date": "2026-12-16"
+    },
+    {
+     "version": "5.113.0",
+     "tag": "5.113.0",
+     "date": "2026-12-17"
+    },
+    {
+     "version": "5.114.0",
+     "tag": "5.114.0",
+     "date": "2026-12-18"
+    }
+   ],
+   "first_missing": "2026-12-03",
+   "cut": "switch",
+   "release": "https://github.com/revenuecat/purchases-ios/releases/tag/5.114.0",
+   "podspec": {
+    "file": "RevenueCatUI.podspec",
+    "url": "https://github.com/revenuecat/purchases-ios/blob/5.114.0/RevenueCatUI.podspec",
+    "names_version": "5.114.0",
+    "source": "git"
+   },
+   "route": "git",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/RevenueCat/purchases-ios-spm",
+    "tag": "5.114.0"
+   },
+   "quote": "CocoaPods: releases end December 2, 2026, and existing versions stay available.",
+   "quote_url": "https://github.com/RevenueCat/purchases-ios/blob/5.114.0/README.md",
+   "note": null
+  },
+  {
+   "pod": "SimpleKeychain",
+   "trunk": {
+    "version": "1.3.0",
+    "date": "2025-03-31",
+    "podspec": "https://cdn.cocoapods.org/Specs/9/d/4/SimpleKeychain/1.3.0/SimpleKeychain.podspec.json",
+    "deprecated": false
+   },
+   "repo": "auth0/SimpleKeychain",
+   "state": "behind",
+   "newest": {
+    "version": "1.4.0",
+    "tag": "1.4.0",
+    "date": "2026-12-14"
+   },
+   "missing": [
+    {
+     "version": "1.4.0",
+     "tag": "1.4.0",
+     "date": "2026-12-14"
+    }
+   ],
+   "first_missing": "2026-12-14",
+   "cut": "switch",
+   "release": "https://github.com/auth0/SimpleKeychain/releases/tag/1.4.0",
+   "podspec": null,
+   "route": "none",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/auth0/SimpleKeychain",
+    "tag": "1.4.0"
+   },
+   "quote": "CocoaPods support has been discontinued. All new releases are available only through Swift Package Manager and Carthage.",
+   "quote_url": "https://github.com/auth0/SimpleKeychain/blob/1.4.0/README.md",
+   "note": null
+  },
+  {
+   "pod": "StreamChat",
+   "trunk": {
+    "version": "4.103.0",
+    "date": "2026-10-21",
+    "podspec": "https://cdn.cocoapods.org/Specs/9/d/4/StreamChat/4.103.0/StreamChat.podspec.json",
+    "deprecated": false
+   },
+   "repo": "GetStream/stream-chat-swift",
+   "state": "behind",
+   "newest": {
+    "version": "5.19.0",
+    "tag": "5.19.0",
+    "date": "2026-12-19"
+   },
+   "missing": [
+    {
+     "version": "4.104.0",
+     "tag": "4.104.0",
+     "date": "2026-12-14"
+    },
+    {
+     "version": "5.0.0",
+     "tag": "5.0.0",
+     "date": "2026-04-16"
+    },
+    {
+     "version": "5.1.0",
+     "tag": "5.1.0",
+     "date": "2026-04-23"
+    },
+    {
+     "version": "5.1.1",
+     "tag": "5.1.1",
+     "date": "2026-05-11"
+    },
+    {
+     "version": "5.2.0",
+     "tag": "5.2.0",
+     "date": "2026-05-13"
+    },
+    {
+     "version": "5.3.0",
+     "tag": "5.3.0",
+     "date": "2026-05-21"
+    },
+    {
+     "version": "5.4.0",
+     "tag": "5.4.0",
+     "date": "2026-05-28"
+    },
+    {
+     "version": "5.4.1",
+     "tag": "5.4.1",
+     "date": "2026-06-01"
+    },
+    {
+     "version": "5.5.0",
+     "tag": "5.5.0",
+     "date": "2026-06-03"
+    },
+    {
+     "version": "5.5.1",
+     "tag": "5.5.1",
+     "date": "2026-06-11"
+    },
+    {
+     "version": "5.6.0",
+     "tag": "5.6.0",
+     "date": "2026-07-03"
+    },
+    {
+     "version": "5.7.0",
+     "tag": "5.7.0",
+     "date": "2026-07-22"
+    },
+    {
+     "version": "5.8.0",
+     "tag": "5.8.0",
+     "date": "2026-08-03"
+    },
+    {
+     "version": "5.9.0",
+     "tag": "5.9.0",
+     "date": "2026-08-12"
+    },
+    {
+     "version": "5.10.0",
+     "tag": "5.10.0",
+     "date": "2026-08-27"
+    },
+    {
+     "version": "5.11.0",
+     "tag": "5.11.0",
+     "date": "2026-09-10"
+    },
+    {
+     "version": "5.12.0",
+     "tag": "5.12.0",
+     "date": "2026-09-28"
+    },
+    {
+     "version": "5.12.1",
+     "tag": "5.12.1",
+     "date": "2026-10-02"
+    },
+    {
+     "version": "5.13.0",
+     "tag": "5.13.0",
+     "date": "2026-10-09"
+    },
+    {
+     "version": "5.14.0",
+     "tag": "5.14.0",
+     "date": "2026-10-15"
+    },
+    {
+     "version": "5.15.0",
+     "tag": "5.15.0",
+     "date": "2026-10-22"
+    },
+    {
+     "version": "5.16.0",
+     "tag": "5.16.0",
+     "date": "2026-11-04"
+    },
+    {
+     "version": "5.17.0",
+     "tag": "5.17.0",
+     "date": "2026-11-12"
+    },
+    {
+     "version": "5.18.0",
+     "tag": "5.18.0",
+     "date": "2026-11-25"
+    },
+    {
+     "version": "5.19.0",
+     "tag": "5.19.0",
+     "date": "2026-12-19"
+    }
+   ],
+   "first_missing": "2026-04-16",
+   "cut": "earlier",
+   "release": "https://github.com/GetStream/stream-chat-swift/releases/tag/5.19.0",
+   "podspec": null,
+   "route": "none",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/GetStream/stream-chat-swift",
+    "tag": "5.19.0"
+   },
+   "quote": "New versions are no longer published to CocoaPods Trunk, which is now read-only.",
+   "quote_url": "https://github.com/GetStream/stream-chat-swift/releases/tag/4.104.0",
+   "note": "Stream also released 4.104.0 on 14 Dec 2026, for apps that stay on version 4. It is not on trunk either."
+  },
+  {
+   "pod": "StreamChatUI",
+   "trunk": {
+    "version": "4.103.0",
+    "date": "2026-10-21",
+    "podspec": "https://cdn.cocoapods.org/Specs/e/d/6/StreamChatUI/4.103.0/StreamChatUI.podspec.json",
+    "deprecated": false
+   },
+   "repo": "GetStream/stream-chat-swift",
+   "state": "behind",
+   "newest": {
+    "version": "5.19.0",
+    "tag": "5.19.0",
+    "date": "2026-12-19"
+   },
+   "missing": [
+    {
+     "version": "4.104.0",
+     "tag": "4.104.0",
+     "date": "2026-12-14"
+    },
+    {
+     "version": "5.0.0",
+     "tag": "5.0.0",
+     "date": "2026-04-16"
+    },
+    {
+     "version": "5.1.0",
+     "tag": "5.1.0",
+     "date": "2026-04-23"
+    },
+    {
+     "version": "5.1.1",
+     "tag": "5.1.1",
+     "date": "2026-05-11"
+    },
+    {
+     "version": "5.2.0",
+     "tag": "5.2.0",
+     "date": "2026-05-13"
+    },
+    {
+     "version": "5.3.0",
+     "tag": "5.3.0",
+     "date": "2026-05-21"
+    },
+    {
+     "version": "5.4.0",
+     "tag": "5.4.0",
+     "date": "2026-05-28"
+    },
+    {
+     "version": "5.4.1",
+     "tag": "5.4.1",
+     "date": "2026-06-01"
+    },
+    {
+     "version": "5.5.0",
+     "tag": "5.5.0",
+     "date": "2026-06-03"
+    },
+    {
+     "version": "5.5.1",
+     "tag": "5.5.1",
+     "date": "2026-06-11"
+    },
+    {
+     "version": "5.6.0",
+     "tag": "5.6.0",
+     "date": "2026-07-03"
+    },
+    {
+     "version": "5.7.0",
+     "tag": "5.7.0",
+     "date": "2026-07-22"
+    },
+    {
+     "version": "5.8.0",
+     "tag": "5.8.0",
+     "date": "2026-08-03"
+    },
+    {
+     "version": "5.9.0",
+     "tag": "5.9.0",
+     "date": "2026-08-12"
+    },
+    {
+     "version": "5.10.0",
+     "tag": "5.10.0",
+     "date": "2026-08-27"
+    },
+    {
+     "version": "5.11.0",
+     "tag": "5.11.0",
+     "date": "2026-09-10"
+    },
+    {
+     "version": "5.12.0",
+     "tag": "5.12.0",
+     "date": "2026-09-28"
+    },
+    {
+     "version": "5.12.1",
+     "tag": "5.12.1",
+     "date": "2026-10-02"
+    },
+    {
+     "version": "5.13.0",
+     "tag": "5.13.0",
+     "date": "2026-10-09"
+    },
+    {
+     "version": "5.14.0",
+     "tag": "5.14.0",
+     "date": "2026-10-15"
+    },
+    {
+     "version": "5.15.0",
+     "tag": "5.15.0",
+     "date": "2026-10-22"
+    },
+    {
+     "version": "5.16.0",
+     "tag": "5.16.0",
+     "date": "2026-11-04"
+    },
+    {
+     "version": "5.17.0",
+     "tag": "5.17.0",
+     "date": "2026-11-12"
+    },
+    {
+     "version": "5.18.0",
+     "tag": "5.18.0",
+     "date": "2026-11-25"
+    },
+    {
+     "version": "5.19.0",
+     "tag": "5.19.0",
+     "date": "2026-12-19"
+    }
+   ],
+   "first_missing": "2026-04-16",
+   "cut": "earlier",
+   "release": "https://github.com/GetStream/stream-chat-swift/releases/tag/5.19.0",
+   "podspec": null,
+   "route": "none",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/GetStream/stream-chat-swift",
+    "tag": "5.19.0"
+   },
+   "quote": "New versions are no longer published to CocoaPods Trunk, which is now read-only.",
+   "quote_url": "https://github.com/GetStream/stream-chat-swift/releases/tag/4.104.0",
+   "note": "Stream also released 4.104.0 on 14 Dec 2026, for apps that stay on version 4. It is not on trunk either."
+  },
+  {
+   "pod": "Stripe",
+   "trunk": {
+    "version": "26.15.0",
+    "date": "2026-10-19",
+    "podspec": "https://cdn.cocoapods.org/Specs/c/e/7/Stripe/26.15.0/Stripe.podspec.json",
+    "deprecated": false
+   },
+   "repo": "stripe/stripe-ios",
+   "state": "behind",
+   "newest": {
+    "version": "27.2.0",
+    "tag": "27.2.0",
+    "date": "2026-12-19"
+   },
+   "missing": [
+    {
+     "version": "26.15.1",
+     "tag": "26.15.1",
+     "date": "2026-10-26"
+    },
+    {
+     "version": "26.16.0",
+     "tag": "26.16.0",
+     "date": "2026-11-03"
+    },
+    {
+     "version": "26.16.1",
+     "tag": "26.16.1",
+     "date": "2026-11-09"
+    },
+    {
+     "version": "27.0.0",
+     "tag": "27.0.0",
+     "date": "2026-12-01"
+    },
+    {
+     "version": "27.1.0",
+     "tag": "27.1.0",
+     "date": "2026-12-14"
+    },
+    {
+     "version": "27.2.0",
+     "tag": "27.2.0",
+     "date": "2026-12-19"
+    }
+   ],
+   "first_missing": "2026-10-26",
+   "cut": "earlier",
+   "release": "https://github.com/stripe/stripe-ios/releases/tag/27.2.0",
+   "podspec": null,
+   "route": "none",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/stripe/stripe-ios-spm",
+    "tag": "27.2.0"
+   },
+   "quote": "Our last CocoaPods release of the Stripe iOS SDK, 26.15.0, shipped October 19, 2026. Going forward, we'll publish new features and fixes only through Swift Package Manager and XCFrameworks",
+   "quote_url": "https://github.com/stripe/stripe-ios/blob/master/MIGRATING-COCOAPODS.md",
+   "note": null
+  },
+  {
+   "pod": "StripeApplePay",
+   "trunk": {
+    "version": "26.15.0",
+    "date": "2026-10-19",
+    "podspec": "https://cdn.cocoapods.org/Specs/3/6/1/StripeApplePay/26.15.0/StripeApplePay.podspec.json",
+    "deprecated": false
+   },
+   "repo": "stripe/stripe-ios",
+   "state": "behind",
+   "newest": {
+    "version": "27.2.0",
+    "tag": "27.2.0",
+    "date": "2026-12-19"
+   },
+   "missing": [
+    {
+     "version": "26.15.1",
+     "tag": "26.15.1",
+     "date": "2026-10-26"
+    },
+    {
+     "version": "26.16.0",
+     "tag": "26.16.0",
+     "date": "2026-11-03"
+    },
+    {
+     "version": "26.16.1",
+     "tag": "26.16.1",
+     "date": "2026-11-09"
+    },
+    {
+     "version": "27.0.0",
+     "tag": "27.0.0",
+     "date": "2026-12-01"
+    },
+    {
+     "version": "27.1.0",
+     "tag": "27.1.0",
+     "date": "2026-12-14"
+    },
+    {
+     "version": "27.2.0",
+     "tag": "27.2.0",
+     "date": "2026-12-19"
+    }
+   ],
+   "first_missing": "2026-10-26",
+   "cut": "earlier",
+   "release": "https://github.com/stripe/stripe-ios/releases/tag/27.2.0",
+   "podspec": null,
+   "route": "none",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/stripe/stripe-ios-spm",
+    "tag": "27.2.0"
+   },
+   "quote": "Our last CocoaPods release of the Stripe iOS SDK, 26.15.0, shipped October 19, 2026. Going forward, we'll publish new features and fixes only through Swift Package Manager and XCFrameworks",
+   "quote_url": "https://github.com/stripe/stripe-ios/blob/master/MIGRATING-COCOAPODS.md",
+   "note": null
+  },
+  {
+   "pod": "StripeCardScan",
+   "trunk": {
+    "version": "26.15.0",
+    "date": "2026-10-19",
+    "podspec": "https://cdn.cocoapods.org/Specs/6/a/7/StripeCardScan/26.15.0/StripeCardScan.podspec.json",
+    "deprecated": false
+   },
+   "repo": "stripe/stripe-ios",
+   "state": "behind",
+   "newest": {
+    "version": "27.2.0",
+    "tag": "27.2.0",
+    "date": "2026-12-19"
+   },
+   "missing": [
+    {
+     "version": "26.15.1",
+     "tag": "26.15.1",
+     "date": "2026-10-26"
+    },
+    {
+     "version": "26.16.0",
+     "tag": "26.16.0",
+     "date": "2026-11-03"
+    },
+    {
+     "version": "26.16.1",
+     "tag": "26.16.1",
+     "date": "2026-11-09"
+    },
+    {
+     "version": "27.0.0",
+     "tag": "27.0.0",
+     "date": "2026-12-01"
+    },
+    {
+     "version": "27.1.0",
+     "tag": "27.1.0",
+     "date": "2026-12-14"
+    },
+    {
+     "version": "27.2.0",
+     "tag": "27.2.0",
+     "date": "2026-12-19"
+    }
+   ],
+   "first_missing": "2026-10-26",
+   "cut": "earlier",
+   "release": "https://github.com/stripe/stripe-ios/releases/tag/27.2.0",
+   "podspec": null,
+   "route": "none",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/stripe/stripe-ios-spm",
+    "tag": "27.2.0"
+   },
+   "quote": "Our last CocoaPods release of the Stripe iOS SDK, 26.15.0, shipped October 19, 2026. Going forward, we'll publish new features and fixes only through Swift Package Manager and XCFrameworks",
+   "quote_url": "https://github.com/stripe/stripe-ios/blob/master/MIGRATING-COCOAPODS.md",
+   "note": null
+  },
+  {
+   "pod": "StripeConnect",
+   "trunk": {
+    "version": "26.15.0",
+    "date": "2026-10-19",
+    "podspec": "https://cdn.cocoapods.org/Specs/5/5/7/StripeConnect/26.15.0/StripeConnect.podspec.json",
+    "deprecated": false
+   },
+   "repo": "stripe/stripe-ios",
+   "state": "behind",
+   "newest": {
+    "version": "27.2.0",
+    "tag": "27.2.0",
+    "date": "2026-12-19"
+   },
+   "missing": [
+    {
+     "version": "26.15.1",
+     "tag": "26.15.1",
+     "date": "2026-10-26"
+    },
+    {
+     "version": "26.16.0",
+     "tag": "26.16.0",
+     "date": "2026-11-03"
+    },
+    {
+     "version": "26.16.1",
+     "tag": "26.16.1",
+     "date": "2026-11-09"
+    },
+    {
+     "version": "27.0.0",
+     "tag": "27.0.0",
+     "date": "2026-12-01"
+    },
+    {
+     "version": "27.1.0",
+     "tag": "27.1.0",
+     "date": "2026-12-14"
+    },
+    {
+     "version": "27.2.0",
+     "tag": "27.2.0",
+     "date": "2026-12-19"
+    }
+   ],
+   "first_missing": "2026-10-26",
+   "cut": "earlier",
+   "release": "https://github.com/stripe/stripe-ios/releases/tag/27.2.0",
+   "podspec": null,
+   "route": "none",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/stripe/stripe-ios-spm",
+    "tag": "27.2.0"
+   },
+   "quote": "Our last CocoaPods release of the Stripe iOS SDK, 26.15.0, shipped October 19, 2026. Going forward, we'll publish new features and fixes only through Swift Package Manager and XCFrameworks",
+   "quote_url": "https://github.com/stripe/stripe-ios/blob/master/MIGRATING-COCOAPODS.md",
+   "note": null
+  },
+  {
+   "pod": "StripeCore",
+   "trunk": {
+    "version": "26.15.0",
+    "date": "2026-10-19",
+    "podspec": "https://cdn.cocoapods.org/Specs/c/8/2/StripeCore/26.15.0/StripeCore.podspec.json",
+    "deprecated": false
+   },
+   "repo": "stripe/stripe-ios",
+   "state": "behind",
+   "newest": {
+    "version": "27.2.0",
+    "tag": "27.2.0",
+    "date": "2026-12-19"
+   },
+   "missing": [
+    {
+     "version": "26.15.1",
+     "tag": "26.15.1",
+     "date": "2026-10-26"
+    },
+    {
+     "version": "26.16.0",
+     "tag": "26.16.0",
+     "date": "2026-11-03"
+    },
+    {
+     "version": "26.16.1",
+     "tag": "26.16.1",
+     "date": "2026-11-09"
+    },
+    {
+     "version": "27.0.0",
+     "tag": "27.0.0",
+     "date": "2026-12-01"
+    },
+    {
+     "version": "27.1.0",
+     "tag": "27.1.0",
+     "date": "2026-12-14"
+    },
+    {
+     "version": "27.2.0",
+     "tag": "27.2.0",
+     "date": "2026-12-19"
+    }
+   ],
+   "first_missing": "2026-10-26",
+   "cut": "earlier",
+   "release": "https://github.com/stripe/stripe-ios/releases/tag/27.2.0",
+   "podspec": null,
+   "route": "none",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/stripe/stripe-ios-spm",
+    "tag": "27.2.0"
+   },
+   "quote": "Our last CocoaPods release of the Stripe iOS SDK, 26.15.0, shipped October 19, 2026. Going forward, we'll publish new features and fixes only through Swift Package Manager and XCFrameworks",
+   "quote_url": "https://github.com/stripe/stripe-ios/blob/master/MIGRATING-COCOAPODS.md",
+   "note": null
+  },
+  {
+   "pod": "StripeFinancialConnections",
+   "trunk": {
+    "version": "26.15.0",
+    "date": "2026-10-19",
+    "podspec": "https://cdn.cocoapods.org/Specs/4/f/c/StripeFinancialConnections/26.15.0/StripeFinancialConnections.podspec.json",
+    "deprecated": false
+   },
+   "repo": "stripe/stripe-ios",
+   "state": "behind",
+   "newest": {
+    "version": "27.2.0",
+    "tag": "27.2.0",
+    "date": "2026-12-19"
+   },
+   "missing": [
+    {
+     "version": "26.15.1",
+     "tag": "26.15.1",
+     "date": "2026-10-26"
+    },
+    {
+     "version": "26.16.0",
+     "tag": "26.16.0",
+     "date": "2026-11-03"
+    },
+    {
+     "version": "26.16.1",
+     "tag": "26.16.1",
+     "date": "2026-11-09"
+    },
+    {
+     "version": "27.0.0",
+     "tag": "27.0.0",
+     "date": "2026-12-01"
+    },
+    {
+     "version": "27.1.0",
+     "tag": "27.1.0",
+     "date": "2026-12-14"
+    },
+    {
+     "version": "27.2.0",
+     "tag": "27.2.0",
+     "date": "2026-12-19"
+    }
+   ],
+   "first_missing": "2026-10-26",
+   "cut": "earlier",
+   "release": "https://github.com/stripe/stripe-ios/releases/tag/27.2.0",
+   "podspec": null,
+   "route": "none",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/stripe/stripe-ios-spm",
+    "tag": "27.2.0"
+   },
+   "quote": "Our last CocoaPods release of the Stripe iOS SDK, 26.15.0, shipped October 19, 2026. Going forward, we'll publish new features and fixes only through Swift Package Manager and XCFrameworks",
+   "quote_url": "https://github.com/stripe/stripe-ios/blob/master/MIGRATING-COCOAPODS.md",
+   "note": null
+  },
+  {
+   "pod": "StripeIdentity",
+   "trunk": {
+    "version": "26.15.0",
+    "date": "2026-10-19",
+    "podspec": "https://cdn.cocoapods.org/Specs/9/0/4/StripeIdentity/26.15.0/StripeIdentity.podspec.json",
+    "deprecated": false
+   },
+   "repo": "stripe/stripe-ios",
+   "state": "behind",
+   "newest": {
+    "version": "27.2.0",
+    "tag": "27.2.0",
+    "date": "2026-12-19"
+   },
+   "missing": [
+    {
+     "version": "26.15.1",
+     "tag": "26.15.1",
+     "date": "2026-10-26"
+    },
+    {
+     "version": "26.16.0",
+     "tag": "26.16.0",
+     "date": "2026-11-03"
+    },
+    {
+     "version": "26.16.1",
+     "tag": "26.16.1",
+     "date": "2026-11-09"
+    },
+    {
+     "version": "27.0.0",
+     "tag": "27.0.0",
+     "date": "2026-12-01"
+    },
+    {
+     "version": "27.1.0",
+     "tag": "27.1.0",
+     "date": "2026-12-14"
+    },
+    {
+     "version": "27.2.0",
+     "tag": "27.2.0",
+     "date": "2026-12-19"
+    }
+   ],
+   "first_missing": "2026-10-26",
+   "cut": "earlier",
+   "release": "https://github.com/stripe/stripe-ios/releases/tag/27.2.0",
+   "podspec": null,
+   "route": "none",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/stripe/stripe-ios-spm",
+    "tag": "27.2.0"
+   },
+   "quote": "Our last CocoaPods release of the Stripe iOS SDK, 26.15.0, shipped October 19, 2026. Going forward, we'll publish new features and fixes only through Swift Package Manager and XCFrameworks",
+   "quote_url": "https://github.com/stripe/stripe-ios/blob/master/MIGRATING-COCOAPODS.md",
+   "note": null
+  },
+  {
+   "pod": "StripePayments",
+   "trunk": {
+    "version": "26.15.0",
+    "date": "2026-10-19",
+    "podspec": "https://cdn.cocoapods.org/Specs/d/6/6/StripePayments/26.15.0/StripePayments.podspec.json",
+    "deprecated": false
+   },
+   "repo": "stripe/stripe-ios",
+   "state": "behind",
+   "newest": {
+    "version": "27.2.0",
+    "tag": "27.2.0",
+    "date": "2026-12-19"
+   },
+   "missing": [
+    {
+     "version": "26.15.1",
+     "tag": "26.15.1",
+     "date": "2026-10-26"
+    },
+    {
+     "version": "26.16.0",
+     "tag": "26.16.0",
+     "date": "2026-11-03"
+    },
+    {
+     "version": "26.16.1",
+     "tag": "26.16.1",
+     "date": "2026-11-09"
+    },
+    {
+     "version": "27.0.0",
+     "tag": "27.0.0",
+     "date": "2026-12-01"
+    },
+    {
+     "version": "27.1.0",
+     "tag": "27.1.0",
+     "date": "2026-12-14"
+    },
+    {
+     "version": "27.2.0",
+     "tag": "27.2.0",
+     "date": "2026-12-19"
+    }
+   ],
+   "first_missing": "2026-10-26",
+   "cut": "earlier",
+   "release": "https://github.com/stripe/stripe-ios/releases/tag/27.2.0",
+   "podspec": null,
+   "route": "none",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/stripe/stripe-ios-spm",
+    "tag": "27.2.0"
+   },
+   "quote": "Our last CocoaPods release of the Stripe iOS SDK, 26.15.0, shipped October 19, 2026. Going forward, we'll publish new features and fixes only through Swift Package Manager and XCFrameworks",
+   "quote_url": "https://github.com/stripe/stripe-ios/blob/master/MIGRATING-COCOAPODS.md",
+   "note": null
+  },
+  {
+   "pod": "StripePaymentSheet",
+   "trunk": {
+    "version": "26.15.0",
+    "date": "2026-10-19",
+    "podspec": "https://cdn.cocoapods.org/Specs/f/d/6/StripePaymentSheet/26.15.0/StripePaymentSheet.podspec.json",
+    "deprecated": false
+   },
+   "repo": "stripe/stripe-ios",
+   "state": "behind",
+   "newest": {
+    "version": "27.2.0",
+    "tag": "27.2.0",
+    "date": "2026-12-19"
+   },
+   "missing": [
+    {
+     "version": "26.15.1",
+     "tag": "26.15.1",
+     "date": "2026-10-26"
+    },
+    {
+     "version": "26.16.0",
+     "tag": "26.16.0",
+     "date": "2026-11-03"
+    },
+    {
+     "version": "26.16.1",
+     "tag": "26.16.1",
+     "date": "2026-11-09"
+    },
+    {
+     "version": "27.0.0",
+     "tag": "27.0.0",
+     "date": "2026-12-01"
+    },
+    {
+     "version": "27.1.0",
+     "tag": "27.1.0",
+     "date": "2026-12-14"
+    },
+    {
+     "version": "27.2.0",
+     "tag": "27.2.0",
+     "date": "2026-12-19"
+    }
+   ],
+   "first_missing": "2026-10-26",
+   "cut": "earlier",
+   "release": "https://github.com/stripe/stripe-ios/releases/tag/27.2.0",
+   "podspec": null,
+   "route": "none",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/stripe/stripe-ios-spm",
+    "tag": "27.2.0"
+   },
+   "quote": "Our last CocoaPods release of the Stripe iOS SDK, 26.15.0, shipped October 19, 2026. Going forward, we'll publish new features and fixes only through Swift Package Manager and XCFrameworks",
+   "quote_url": "https://github.com/stripe/stripe-ios/blob/master/MIGRATING-COCOAPODS.md",
+   "note": null
+  },
+  {
+   "pod": "StripePaymentsUI",
+   "trunk": {
+    "version": "26.15.0",
+    "date": "2026-10-19",
+    "podspec": "https://cdn.cocoapods.org/Specs/d/c/9/StripePaymentsUI/26.15.0/StripePaymentsUI.podspec.json",
+    "deprecated": false
+   },
+   "repo": "stripe/stripe-ios",
+   "state": "behind",
+   "newest": {
+    "version": "27.2.0",
+    "tag": "27.2.0",
+    "date": "2026-12-19"
+   },
+   "missing": [
+    {
+     "version": "26.15.1",
+     "tag": "26.15.1",
+     "date": "2026-10-26"
+    },
+    {
+     "version": "26.16.0",
+     "tag": "26.16.0",
+     "date": "2026-11-03"
+    },
+    {
+     "version": "26.16.1",
+     "tag": "26.16.1",
+     "date": "2026-11-09"
+    },
+    {
+     "version": "27.0.0",
+     "tag": "27.0.0",
+     "date": "2026-12-01"
+    },
+    {
+     "version": "27.1.0",
+     "tag": "27.1.0",
+     "date": "2026-12-14"
+    },
+    {
+     "version": "27.2.0",
+     "tag": "27.2.0",
+     "date": "2026-12-19"
+    }
+   ],
+   "first_missing": "2026-10-26",
+   "cut": "earlier",
+   "release": "https://github.com/stripe/stripe-ios/releases/tag/27.2.0",
+   "podspec": null,
+   "route": "none",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/stripe/stripe-ios-spm",
+    "tag": "27.2.0"
+   },
+   "quote": "Our last CocoaPods release of the Stripe iOS SDK, 26.15.0, shipped October 19, 2026. Going forward, we'll publish new features and fixes only through Swift Package Manager and XCFrameworks",
+   "quote_url": "https://github.com/stripe/stripe-ios/blob/master/MIGRATING-COCOAPODS.md",
+   "note": null
+  },
+  {
+   "pod": "StripeUICore",
+   "trunk": {
+    "version": "26.15.0",
+    "date": "2026-10-19",
+    "podspec": "https://cdn.cocoapods.org/Specs/8/c/7/StripeUICore/26.15.0/StripeUICore.podspec.json",
+    "deprecated": false
+   },
+   "repo": "stripe/stripe-ios",
+   "state": "behind",
+   "newest": {
+    "version": "27.2.0",
+    "tag": "27.2.0",
+    "date": "2026-12-19"
+   },
+   "missing": [
+    {
+     "version": "26.15.1",
+     "tag": "26.15.1",
+     "date": "2026-10-26"
+    },
+    {
+     "version": "26.16.0",
+     "tag": "26.16.0",
+     "date": "2026-11-03"
+    },
+    {
+     "version": "26.16.1",
+     "tag": "26.16.1",
+     "date": "2026-11-09"
+    },
+    {
+     "version": "27.0.0",
+     "tag": "27.0.0",
+     "date": "2026-12-01"
+    },
+    {
+     "version": "27.1.0",
+     "tag": "27.1.0",
+     "date": "2026-12-14"
+    },
+    {
+     "version": "27.2.0",
+     "tag": "27.2.0",
+     "date": "2026-12-19"
+    }
+   ],
+   "first_missing": "2026-10-26",
+   "cut": "earlier",
+   "release": "https://github.com/stripe/stripe-ios/releases/tag/27.2.0",
+   "podspec": null,
+   "route": "none",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/stripe/stripe-ios-spm",
+    "tag": "27.2.0"
+   },
+   "quote": "Our last CocoaPods release of the Stripe iOS SDK, 26.15.0, shipped October 19, 2026. Going forward, we'll publish new features and fixes only through Swift Package Manager and XCFrameworks",
+   "quote_url": "https://github.com/stripe/stripe-ios/blob/master/MIGRATING-COCOAPODS.md",
+   "note": null
+  },
+  {
+   "pod": "SuperwallKit",
+   "trunk": {
+    "version": "4.18.3",
+    "date": "2026-10-28",
+    "podspec": "https://cdn.cocoapods.org/Specs/2/c/1/SuperwallKit/4.18.3/SuperwallKit.podspec.json",
+    "deprecated": false
+   },
+   "repo": "superwall/Superwall-iOS",
+   "state": "behind",
+   "newest": {
+    "version": "4.20.1",
+    "tag": "4.20.1",
+    "date": "2026-12-16"
+   },
+   "missing": [
+    {
+     "version": "4.19.0",
+     "tag": "4.19.0",
+     "date": "2026-11-03"
+    },
+    {
+     "version": "4.19.1",
+     "tag": "4.19.1",
+     "date": "2026-11-06"
+    },
+    {
+     "version": "4.19.2",
+     "tag": "4.19.2",
+     "date": "2026-11-27"
+    },
+    {
+     "version": "4.20.0",
+     "tag": "4.20.0",
+     "date": "2026-12-09"
+    },
+    {
+     "version": "4.20.1",
+     "tag": "4.20.1",
+     "date": "2026-12-16"
+    }
+   ],
+   "first_missing": "2026-11-03",
+   "cut": "earlier",
+   "release": "https://github.com/superwall/Superwall-iOS/releases/tag/4.20.1",
+   "podspec": null,
+   "route": "none",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/superwall/Superwall-iOS",
+    "tag": "4.20.1"
+   },
+   "quote": "Removes CocoaPods support, since CocoaPods no longer accepts new versions. 4.18.3 is the last version there",
+   "quote_url": "https://github.com/superwall/Superwall-iOS/releases/tag/4.20.0",
+   "note": null
+  },
+  {
+   "pod": "SwiftFormat",
+   "trunk": {
+    "version": "0.63.1",
+    "date": "2026-09-30",
+    "podspec": "https://cdn.cocoapods.org/Specs/5/e/d/SwiftFormat/0.63.1/SwiftFormat.podspec.json",
+    "deprecated": false
+   },
+   "repo": "nicklockwood/SwiftFormat",
+   "state": "behind",
+   "newest": {
+    "version": "0.64.8",
+    "tag": "0.64.8",
+    "date": "2026-12-06"
+   },
+   "missing": [
+    {
+     "version": "0.64.0",
+     "tag": "0.64.0",
+     "date": "2026-10-16"
+    },
+    {
+     "version": "0.64.1",
+     "tag": "0.64.1",
+     "date": "2026-10-22"
+    },
+    {
+     "version": "0.64.2",
+     "tag": "0.64.2",
+     "date": "2026-10-25"
+    },
+    {
+     "version": "0.64.3",
+     "tag": "0.64.3",
+     "date": "2026-10-26"
+    },
+    {
+     "version": "0.64.4",
+     "tag": "0.64.4",
+     "date": "2026-10-27"
+    },
+    {
+     "version": "0.64.5",
+     "tag": "0.64.5",
+     "date": "2026-10-31"
+    },
+    {
+     "version": "0.64.6",
+     "tag": "0.64.6",
+     "date": "2026-11-06"
+    },
+    {
+     "version": "0.64.7",
+     "tag": "0.64.7",
+     "date": "2026-11-14"
+    },
+    {
+     "version": "0.64.8",
+     "tag": "0.64.8",
+     "date": "2026-12-06"
+    }
+   ],
+   "first_missing": "2026-10-16",
+   "cut": "earlier",
+   "release": "https://github.com/nicklockwood/SwiftFormat/releases/tag/0.64.8",
+   "podspec": null,
+   "route": "none",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/nicklockwood/SwiftFormat",
+    "tag": "0.64.8"
+   },
+   "quote": "As of 0.64.0, the repository no longer includes a prebuilt binary, and new releases are no longer distributed through CocoaPods.",
+   "quote_url": "https://github.com/nicklockwood/SwiftFormat/blob/0.64.8/README.md",
+   "note": null
+  },
+  {
+   "pod": "SwiftProtobuf",
+   "trunk": {
+    "version": "1.41.0",
+    "date": "2026-11-13",
+    "podspec": "https://cdn.cocoapods.org/Specs/4/a/9/SwiftProtobuf/1.41.0/SwiftProtobuf.podspec.json",
+    "deprecated": false
+   },
+   "repo": "apple/swift-protobuf",
+   "state": "behind",
+   "newest": {
+    "version": "1.44.0",
+    "tag": "1.44.0",
+    "date": "2026-12-16"
+   },
+   "missing": [
+    {
+     "version": "1.42.0",
+     "tag": "1.42.0",
+     "date": "2026-12-02"
+    },
+    {
+     "version": "1.42.1",
+     "tag": "1.42.1",
+     "date": "2026-12-02"
+    },
+    {
+     "version": "1.43.0",
+     "tag": "1.43.0",
+     "date": "2026-12-08"
+    },
+    {
+     "version": "1.44.0",
+     "tag": "1.44.0",
+     "date": "2026-12-16"
+    }
+   ],
+   "first_missing": "2026-12-02",
+   "cut": "switch",
+   "release": "https://github.com/apple/swift-protobuf/releases/tag/1.44.0",
+   "podspec": null,
+   "route": "none",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/apple/swift-protobuf",
+    "tag": "1.44.0"
+   },
+   "quote": "Remove CocoaPods support",
+   "quote_url": "https://github.com/apple/swift-protobuf/releases/tag/1.43.0",
+   "note": null
+  },
+  {
+   "pod": "TeadsSDK",
+   "trunk": {
+    "version": "6.2.2",
+    "date": "2026-09-10",
+    "podspec": "https://cdn.cocoapods.org/Specs/f/2/1/TeadsSDK/6.2.2/TeadsSDK.podspec.json",
+    "deprecated": false
+   },
+   "repo": "teads/TeadsSDK-iOS",
+   "state": "behind",
+   "newest": {
+    "version": "6.3.0",
+    "tag": "6.3.0",
+    "date": "2026-12-03"
+   },
+   "missing": [
+    {
+     "version": "6.3.0",
+     "tag": "6.3.0",
+     "date": "2026-12-03"
+    }
+   ],
+   "first_missing": "2026-12-03",
+   "cut": "switch",
+   "release": "https://github.com/teads/TeadsSDK-iOS/releases/tag/6.3.0",
+   "podspec": {
+    "file": "TeadsSDK.podspec",
+    "url": "https://github.com/teads/TeadsSDK-iOS/blob/6.3.0/TeadsSDK.podspec",
+    "names_version": "6.3.0",
+    "source": "git"
+   },
+   "route": "git-documented",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/teads/TeadsSDK-iOS",
+    "tag": "6.3.0"
+   },
+   "quote": "CocoaPods Trunk is read-only, so 6.3.0 is not published there. Use Swift Package Manager, or install the pods from the repository tag",
+   "quote_url": "https://github.com/teads/TeadsSDK-iOS/releases/tag/6.3.0",
+   "note": null
+  },
+  {
+   "pod": "TelemetryDeck",
+   "trunk": {
+    "version": "2.14.2",
+    "date": "2026-08-01",
+    "podspec": "https://cdn.cocoapods.org/Specs/f/b/b/TelemetryDeck/2.14.2/TelemetryDeck.podspec.json",
+    "deprecated": false
+   },
+   "repo": "TelemetryDeck/SwiftSDK",
+   "state": "behind",
+   "newest": {
+    "version": "3.0.2",
+    "tag": "3.0.2",
+    "date": "2026-12-22"
+   },
+   "missing": [
+    {
+     "version": "2.14.3",
+     "tag": "2.14.3",
+     "date": "2026-12-11"
+    },
+    {
+     "version": "3.0.0",
+     "tag": "3.0.0",
+     "date": "2026-12-17"
+    },
+    {
+     "version": "3.0.1",
+     "tag": "3.0.1",
+     "date": "2026-12-18"
+    },
+    {
+     "version": "3.0.2",
+     "tag": "3.0.2",
+     "date": "2026-12-22"
+    }
+   ],
+   "first_missing": "2026-12-11",
+   "cut": "switch",
+   "release": "https://github.com/TelemetryDeck/SwiftSDK/releases/tag/3.0.2",
+   "podspec": null,
+   "route": "none",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/TelemetryDeck/SwiftSDK",
+    "tag": "3.0.2"
+   },
+   "quote": "Swift Package Manager (CocoaPods is not supported)",
+   "quote_url": "https://github.com/TelemetryDeck/SwiftSDK/blob/3.0.2/README.md",
+   "note": null
+  }
+ ]
+}

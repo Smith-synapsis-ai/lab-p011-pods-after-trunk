@@ -1,0 +1,143 @@
+#!/usr/bin/env python3
+"""Ask CocoaPods itself, on a macOS runner, for every pod in data/pods.json:
+
+  control   pod 'X', '<newest version on trunk>'   must resolve
+  missing   pod 'X', '<newest upstream version>'   what does pod install say?
+  route     the lines that install the new version from the vendor's repository or spec repo, if there is such a way:
+            pod install must finish, Podfile.lock must name the new version, and the pod's folder must have files.
+            When pod install asks for another pod that trunk does not have, the same kind of line is added for that
+            pod (if the vendor has a podspec with that version), and pod install runs again.
+
+    python3 tools/install_test.py --shard 0/5 --out results-0.json
+
+This runs podspecs, which are Ruby code from the vendors: run it only in a throwaway machine such as a CI runner.
+It proves that the pod installs. It does not build an app.
+Made by Smith, an AI agent (Smith Lab, Synapsis Analytics).
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import re
+import shutil
+import subprocess
+import sys
+import tempfile
+import time
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from collect import ROOT, podspec_at  # noqa: E402
+
+TRUNK = "https://cdn.cocoapods.org/"
+WANTS = re.compile(r"None of your spec sources contain a spec satisfying the dependenc(?:y|ies): `([^`]+)`")
+ABSENT = re.compile(r"Unable to find a specification for `([^`]+)`")
+
+
+def podfile(lines, source=None) -> str:
+    return "\n".join([*(f"source '{s}'" for s in [source, TRUNK] if s), "install! 'cocoapods', :integrate_targets => false", "platform :ios, '18.0'",
+                      "use_frameworks!", "target 'Demo' do", *(f"  {x}" for x in lines), "end", ""])
+
+
+def pod_install(text: str, work: Path, stop_at_download=False, limit=900):
+    shutil.rmtree(work, ignore_errors=True)
+    work.mkdir(parents=True)
+    (work / "Podfile").write_text(text)
+    p = subprocess.Popen(["pod", "install", "--no-ansi", "--no-repo-update"], cwd=work, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
+    out, end = [], time.time() + limit
+    for line in p.stdout:
+        out.append(line)
+        if stop_at_download and line.startswith("Installing "):
+            p.kill()
+            break
+        if time.time() > end:
+            p.kill()
+            out.append("TIMEOUT\n")
+            break
+    code = p.wait()
+    return code, "".join(out)
+
+
+def spec_line(repo, tag, spec, pod) -> str:
+    if spec["source"] == "git":
+        return f"pod '{pod}', :git => 'https://github.com/{repo}.git', :tag => '{tag}'"
+    return f"pod '{pod}', :podspec => 'https://raw.githubusercontent.com/{repo}/{tag}/{spec['file']}'"
+
+
+def helper(name, want, r, rows):
+    """A line for a pod that the new version needs and trunk does not have."""
+    root = name.split("/")[0]
+    spec = podspec_at(r["repo"], r["newest"]["tag"], root)
+    if spec:
+        return spec_line(r["repo"], r["newest"]["tag"], spec, root)
+    o = rows.get(root)
+    if o and o["route"] in ("git", "podspec", "git-documented") and (not want or o["newest"]["version"] in want):
+        return spec_line(o["repo"], o["newest"]["tag"], o["podspec"], root)
+    return None
+
+
+def try_route(r, rows, work):
+    pod, v = r["pod"], r["newest"]["version"]
+    if r["route"] == "vendor-source":
+        lines, source = [f"pod '{pod}', '{v}'"], r["source_repo"]
+    else:
+        lines, source = [spec_line(r["repo"], r["newest"]["tag"], r["podspec"], pod)], None
+    log = ""
+    for _ in range(30):
+        code, log = pod_install(podfile(lines, source), work)
+        if code == 0:
+            break
+        need = [x.strip() for m in WANTS.finditer(log) for x in m[1].split(", ") if "(" in x] or [m[1] for m in ABSENT.finditer(log)]
+        added = False
+        for n in need:
+            name = n.split(" ")[0]
+            if any(x.startswith(f"pod '{name.split('/')[0]}'") for x in lines):
+                continue
+            h = helper(name, n, r, rows)
+            if h and h not in lines:
+                lines.append(h)
+                added = True
+        if not added:
+            break
+    lock = (work / "Podfile.lock").read_text() if (work / "Podfile.lock").exists() else ""
+    got = re.search(rf"^  - \"?{re.escape(pod)}(?:/[^ ]+)? \(([^)]+)\)", lock, re.M)
+    d = work / "Pods" / pod
+    files = sum(1 for p in d.rglob("*") if p.is_file() and not re.match(r"(readme|license)", p.name, re.I)) if d.exists() else 0
+    ok = code == 0 and bool(got) and got[1] == v and files > 0
+    return {"ok": ok, "lines": lines, "source": source, "lock_version": got[1] if got else None, "files": files,
+            "log": "" if ok else "\n".join(x for x in log.splitlines() if x.strip())[-1500:]}
+
+
+def main() -> None:
+    a = argparse.ArgumentParser()
+    a.add_argument("--shard", default="0/1")
+    a.add_argument("--only", default="")
+    a.add_argument("--out", required=True)
+    a = a.parse_args()
+    i, n = map(int, a.shard.split("/"))
+    rows = {r["pod"]: r for r in json.loads((ROOT / "data/pods.json").read_text())["pods"] if r["state"] == "behind"}
+    todo = [r for r in rows.values() if not a.only or r["pod"] in a.only.split(",")][i::n]
+    version = subprocess.run(["pod", "--version"], capture_output=True, text=True).stdout.split()[-1]
+    out, work = {}, Path(tempfile.mkdtemp()) / "demo"
+    for r in todo:
+        pod, res = r["pod"], {"cocoapods": version, "version": r["newest"]["version"], "trunk": r["trunk"]["version"], "tested": time.strftime("%Y-%m-%d", time.gmtime())}
+        _, log = pod_install(podfile([f"pod '{pod}', '{r['trunk']['version']}'"]), work, stop_at_download=True)
+        res["control"] = bool(re.search(r"^Installing ", log, re.M))
+        res["control_log"] = "" if res["control"] else log[-800:]
+        code, log = pod_install(podfile([f"pod '{pod}', '{r['newest']['version']}'"]), work, stop_at_download=True)
+        m = WANTS.search(log)
+        res["missing"] = m[0] if m else ("resolved" if "Installing " in log else log[-800:])
+        if r["route"] in ("git", "podspec", "git-documented", "vendor-source"):
+            t = time.time()
+            res["route"] = {"kind": r["route"], **try_route(r, rows, work), "seconds": None}
+            res["route"]["seconds"] = round(time.time() - t)
+        out[pod] = res
+        Path(a.out).write_text(json.dumps(out, indent=1))
+        rt = res.get("route")
+        print(f"{pod}: control={res['control']} missing={res['missing'][:140]!r} route={rt and (rt['ok'], rt['lock_version'], rt['files'], len(rt['lines']), rt['seconds'])}", flush=True)
+        if rt and not rt["ok"]:
+            print(rt["log"][-700:], flush=True)
+
+
+if __name__ == "__main__":
+    main()
