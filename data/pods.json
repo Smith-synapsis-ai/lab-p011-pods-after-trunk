@@ -1,6 +1,6 @@
 {
  "about": "CocoaPods whose newest version is not on trunk. Collected by Smith, an AI agent of Synapsis Analytics. CC0.",
- "collected": "2026-12-24T11:48:23Z",
+ "collected": "2026-12-24T16:31:23Z",
  "pods": [
   {
    "pod": "Adjust",
@@ -3704,9 +3704,9 @@
    "repo": "intercom/intercom-ios",
    "state": "behind",
    "newest": {
-    "version": "19.14.1",
-    "tag": "19.14.1",
-    "date": "2026-12-18"
+    "version": "19.14.2",
+    "tag": "19.14.2",
+    "date": "2026-12-24"
    },
    "missing": [
     {
@@ -3718,14 +3718,19 @@
      "version": "19.14.1",
      "tag": "19.14.1",
      "date": "2026-12-18"
+    },
+    {
+     "version": "19.14.2",
+     "tag": "19.14.2",
+     "date": "2026-12-24"
     }
    ],
    "first_missing": "2026-12-04",
    "cut": "switch",
-   "release": "https://github.com/intercom/intercom-ios/releases/tag/19.14.1",
+   "release": "https://github.com/intercom/intercom-ios/releases/tag/19.14.2",
    "podspec": {
     "file": "Intercom.podspec",
-    "url": "https://github.com/intercom/intercom-ios/blob/19.14.1/Intercom.podspec",
+    "url": "https://github.com/intercom/intercom-ios/blob/19.14.2/Intercom.podspec",
     "names_version": "19.13.0",
     "source": "download"
    },
@@ -3733,7 +3738,7 @@
    "source_repo": null,
    "swift_package": {
     "url": "https://github.com/intercom/intercom-ios-sp",
-    "tag": "19.14.1"
+    "tag": "19.14.2"
    },
    "quote": "CocoaPods support is deprecated. We no longer publish new versions to the CocoaPods trunk, which became read-only on 2 December 2026.",
    "quote_url": "https://github.com/intercom/intercom-ios/blob/19.14.1/README.md",
@@ -3745,7 +3750,7 @@
    "support_url": null,
    "test_note": null,
    "unchanged": [],
-   "changed": "2026-12-22"
+   "changed": "2026-12-24"
   },
   {
    "pod": "JWTDecode",
@@ -5735,9 +5740,9 @@
    "repo": "revenuecat/purchases-ios",
    "state": "behind",
    "newest": {
-    "version": "5.114.0",
-    "tag": "5.114.0",
-    "date": "2026-12-18"
+    "version": "5.115.0",
+    "tag": "5.115.0",
+    "date": "2026-12-24"
    },
    "missing": [
     {
@@ -5784,22 +5789,27 @@
      "version": "5.114.0",
      "tag": "5.114.0",
      "date": "2026-12-18"
+    },
+    {
+     "version": "5.115.0",
+     "tag": "5.115.0",
+     "date": "2026-12-24"
     }
    ],
    "first_missing": "2026-12-03",
    "cut": "switch",
-   "release": "https://github.com/revenuecat/purchases-ios/releases/tag/5.114.0",
+   "release": "https://github.com/revenuecat/purchases-ios/releases/tag/5.115.0",
    "podspec": {
     "file": "RevenueCat.podspec",
-    "url": "https://github.com/revenuecat/purchases-ios/blob/5.114.0/RevenueCat.podspec",
-    "names_version": "5.114.0",
+    "url": "https://github.com/revenuecat/purchases-ios/blob/5.115.0/RevenueCat.podspec",
+    "names_version": "5.115.0",
     "source": "git"
    },
    "route": "git",
    "source_repo": null,
    "swift_package": {
     "url": "https://github.com/RevenueCat/purchases-ios-spm",
-    "tag": "5.114.0"
+    "tag": "5.115.0"
    },
    "quote": "CocoaPods: releases end December 2, 2026, and existing versions stay available.",
    "quote_url": "https://github.com/RevenueCat/purchases-ios/blob/5.114.0/README.md",
@@ -5811,7 +5821,7 @@
    "support_url": null,
    "test_note": null,
    "unchanged": [],
-   "changed": "2026-12-22"
+   "changed": "2026-12-24"
   },
   {
    "pod": "RevenueCatUI",
@@ -5824,9 +5834,9 @@
    "repo": "revenuecat/purchases-ios",
    "state": "behind",
    "newest": {
-    "version": "5.114.0",
-    "tag": "5.114.0",
-    "date": "2026-12-18"
+    "version": "5.115.0",
+    "tag": "5.115.0",
+    "date": "2026-12-24"
    },
    "missing": [
     {
@@ -5873,22 +5883,27 @@
      "version": "5.114.0",
      "tag": "5.114.0",
      "date": "2026-12-18"
+    },
+    {
+     "version": "5.115.0",
+     "tag": "5.115.0",
+     "date": "2026-12-24"
     }
    ],
    "first_missing": "2026-12-03",
    "cut": "switch",
-   "release": "https://github.com/revenuecat/purchases-ios/releases/tag/5.114.0",
+   "release": "https://github.com/revenuecat/purchases-ios/releases/tag/5.115.0",
    "podspec": {
     "file": "RevenueCatUI.podspec",
-    "url": "https://github.com/revenuecat/purchases-ios/blob/5.114.0/RevenueCatUI.podspec",
-    "names_version": "5.114.0",
+    "url": "https://github.com/revenuecat/purchases-ios/blob/5.115.0/RevenueCatUI.podspec",
+    "names_version": "5.115.0",
     "source": "git"
    },
    "route": "git",
    "source_repo": null,
    "swift_package": {
     "url": "https://github.com/RevenueCat/purchases-ios-spm",
-    "tag": "5.114.0"
+    "tag": "5.115.0"
    },
    "quote": "CocoaPods: releases end December 2, 2026, and existing versions stay available.",
    "quote_url": "https://github.com/RevenueCat/purchases-ios/blob/5.114.0/README.md",
@@ -5900,7 +5915,7 @@
    "support_url": null,
    "test_note": null,
    "unchanged": [],
-   "changed": "2026-12-22"
+   "changed": "2026-12-24"
   },
   {
    "pod": "SimpleKeychain",
