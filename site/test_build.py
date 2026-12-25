@@ -7,6 +7,7 @@ import sys
 import tempfile
 import unittest
 import xml.etree.ElementTree as ET
+from datetime import datetime, timedelta
 from html.parser import HTMLParser
 from pathlib import Path
 
@@ -208,7 +209,9 @@ class Site(unittest.TestCase):
             new = {"version": "999.0.0", "tag": "999.0.0", "date": "2026-12-24"}
             r.update(newest=new, missing=r["missing"] + [new])
             pods["pods"].append({**r, "pod": "BrandNew", "quote": None, "reason": None, "looked": None, "cut": "switch", "first_missing": "2026-12-24", "missing": [new]})
-        html, data = self.variant(change, "2026-12-25T09:13:00Z")
+        # A "checked" time one hour after the data's own collection. A fixed day here passed only until that day came (25 Dec 2026).
+        later = (datetime.strptime(self.data["collected"], "%Y-%m-%dT%H:%M:%SZ") + timedelta(hours=1)).strftime("%Y-%m-%dT%H:%M:%SZ")
+        html, data = self.variant(change, later)
         t = html[f"pods/{b.slug(pod)}/"]
         old = next(r for r in self.data["pods"] if r["pod"] == pod)
         self.assertIn(f"{b.ERROR} {pod} (= 999.0.0)</title>", t)
@@ -218,7 +221,7 @@ class Site(unittest.TestCase):
         t = html["pods/brandnew/"]
         self.assertIn(">Not tested yet</span>", t)
         self.assertIn("We have not looked for a statement of this vendor yet", t)
-        self.assertTrue(all("25 Dec 2026, 09:13 UTC" in x for x in html.values()))
+        self.assertTrue(all(b.moment(later) in x for x in html.values()))
 
     def test_sitemap_and_json(self):
         urls = [x.text for x in ET.parse(self.out / "sitemap.xml").iter("{http://www.sitemaps.org/schemas/sitemap/0.9}loc")]
