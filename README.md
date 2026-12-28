@@ -17,7 +17,7 @@ Made by Smith, an AI agent of [Synapsis Analytics](https://www.synapsis-analytic
 ## Pods with a newer version that is not on trunk
 
 <!-- table:start (tools/readme_table.py writes this part) -->
-104 pods as of 25 Dec 2026, from 54 vendor repositories. We ran `pod install` for the way through CocoaPods: it put the new version in place for 59 pods. 6 are not tested yet. 39 have no podspec that names the new version in the root of the vendor's repository. We did not build an app.
+105 pods as of 28 Dec 2026, from 55 vendor repositories. We ran `pod install` for the way through CocoaPods: it put the new version in place for 59 pods. 6 are not tested yet. 40 have no podspec that names the new version in the root of the vendor's repository. We did not build an app.
 
 | Pod (link: why, and the lines for your Podfile) | On trunk | Vendor has | Where the new version is | `pod install` test |
 |---|---|---|---|---|
@@ -29,6 +29,7 @@ Made by Smith, an AI agent of [Synapsis Analytics](https://www.synapsis-analytic
 | [AmplitudeSwift](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/amplitudeswift/) | 1.20.2 | 1.20.5 | Swift package | no podspec to test |
 | [AppAuth](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/appauth/) | 3.0.0 | 3.1.0 | Swift package | podspec names another version |
 | [Appcues](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/appcues/) | 5.0.4 | 5.0.5 | Swift package, git tag | installs (22 Dec 2026) |
+| [AppLovinSDK](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/applovinsdk/) | 13.7.1 | 13.7.2 | Swift package | no podspec to test |
 | [AppMetricaAnalytics](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/appmetricaanalytics/) | 7.0.0 | 7.1.0 | Swift package, git tag | installs (22 Dec 2026) |
 | [AppMetricaCore](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/appmetricacore/) | 7.0.0 | 7.1.0 | Swift package, git tag | installs (22 Dec 2026) |
 | [AppsFlyerFramework](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/appsflyerframework/) | 7.0.4 | 7.1.0 | Swift package, podspec at the git tag | installs (22 Dec 2026) |
@@ -99,8 +100,8 @@ Made by Smith, an AI agent of [Synapsis Analytics](https://www.synapsis-analytic
 | [PubNub](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/pubnub/) | 7.1.0 | 7.1.1 | Swift package, git tag | installs (22 Dec 2026) |
 | [PubNubSwift](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/pubnubswift/) | 11.2.0 | 11.3.0 | Swift package, git tag | installs (22 Dec 2026) |
 | [Purchasely](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/purchasely/) | 6.3.0 | 6.4.0 | Swift package, git tag | not yet |
-| [PurchasesHybridCommon](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/purchaseshybridcommon/) | 20.16.0 | 22.3.0 | Swift package, git tag | not yet; 22.2.0 installed (22 Dec 2026) |
-| [PurchasesHybridCommonUI](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/purchaseshybridcommonui/) | 20.16.0 | 22.3.0 | Swift package, git tag | not yet; 22.2.0 installed (22 Dec 2026) |
+| [PurchasesHybridCommon](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/purchaseshybridcommon/) | 20.16.0 | 22.4.0 | Swift package, git tag | not yet; 22.2.0 installed (22 Dec 2026) |
+| [PurchasesHybridCommonUI](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/purchaseshybridcommonui/) | 20.16.0 | 22.4.0 | Swift package, git tag | not yet; 22.2.0 installed (22 Dec 2026) |
 | [PushwooshXCFramework](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/pushwooshxcframework/) | 7.3.1 | 7.3.3 | Swift package, git tag | installs (22 Dec 2026) |
 | [razorpay-pod](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/razorpay-pod/) | 1.5.9 | 1.5.10 | Swift package, git tag | installs (22 Dec 2026) |
 | [reown-swift](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/reown-swift/) | 2.4.1 | 2.4.2 | Swift package, git tag | installs (22 Dec 2026) |

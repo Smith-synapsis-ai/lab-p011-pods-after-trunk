@@ -1,6 +1,6 @@
 {
  "about": "CocoaPods whose newest version is not on trunk. Collected by Smith, an AI agent of Synapsis Analytics. CC0.",
- "collected": "2026-12-25T10:37:34Z",
+ "collected": "2026-12-28T11:04:37Z",
  "pods": [
   {
    "pod": "Adjust",
@@ -408,6 +408,50 @@
    "test_note": null,
    "unchanged": [],
    "changed": "2026-12-22"
+  },
+  {
+   "pod": "AppLovinSDK",
+   "trunk": {
+    "version": "13.7.1",
+    "date": "2026-11-27",
+    "podspec": "https://cdn.cocoapods.org/Specs/9/c/c/AppLovinSDK/13.7.1/AppLovinSDK.podspec.json",
+    "deprecated": false
+   },
+   "repo": "AppLovin/AppLovin-MAX-Swift-Package",
+   "state": "behind",
+   "newest": {
+    "version": "13.7.2",
+    "tag": "13.7.2",
+    "date": "2026-12-28"
+   },
+   "missing": [
+    {
+     "version": "13.7.2",
+     "tag": "13.7.2",
+     "date": "2026-12-28"
+    }
+   ],
+   "first_missing": "2026-12-28",
+   "cut": "switch",
+   "release": "https://github.com/AppLovin/AppLovin-MAX-Swift-Package/releases/tag/13.7.2",
+   "podspec": null,
+   "route": "none",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/AppLovin/AppLovin-MAX-Swift-Package",
+    "tag": "13.7.2"
+   },
+   "quote": null,
+   "quote_url": null,
+   "note": null,
+   "reason": null,
+   "reason_url": null,
+   "looked": null,
+   "support": null,
+   "support_url": null,
+   "test_note": null,
+   "unchanged": [],
+   "changed": "2026-12-28"
   },
   {
    "pod": "AppMetricaAnalytics",
@@ -5280,9 +5324,9 @@
    "repo": "revenuecat/purchases-hybrid-common",
    "state": "behind",
    "newest": {
-    "version": "22.3.0",
-    "tag": "22.3.0",
-    "date": "2026-12-24"
+    "version": "22.4.0",
+    "tag": "22.4.0",
+    "date": "2026-12-28"
    },
    "missing": [
     {
@@ -5394,22 +5438,27 @@
      "version": "22.3.0",
      "tag": "22.3.0",
      "date": "2026-12-24"
+    },
+    {
+     "version": "22.4.0",
+     "tag": "22.4.0",
+     "date": "2026-12-28"
     }
    ],
    "first_missing": "2026-11-26",
    "cut": "earlier",
-   "release": "https://github.com/revenuecat/purchases-hybrid-common/releases/tag/22.3.0",
+   "release": "https://github.com/revenuecat/purchases-hybrid-common/releases/tag/22.4.0",
    "podspec": {
     "file": "PurchasesHybridCommon.podspec",
-    "url": "https://github.com/revenuecat/purchases-hybrid-common/blob/22.3.0/PurchasesHybridCommon.podspec",
-    "names_version": "22.3.0",
+    "url": "https://github.com/revenuecat/purchases-hybrid-common/blob/22.4.0/PurchasesHybridCommon.podspec",
+    "names_version": "22.4.0",
     "source": "git"
    },
    "route": "git",
    "source_repo": null,
    "swift_package": {
     "url": "https://github.com/revenuecat/purchases-hybrid-common",
-    "tag": "22.3.0"
+    "tag": "22.4.0"
    },
    "quote": "Starting with 21.0.0, PHC stops publishing PurchasesHybridCommon and PurchasesHybridCommonUI to CocoaPods trunk.",
    "quote_url": "https://github.com/RevenueCat/purchases-hybrid-common/blob/22.2.0/CHANGELOG.md",
@@ -5421,7 +5470,7 @@
    "support_url": null,
    "test_note": null,
    "unchanged": [],
-   "changed": "2026-12-24"
+   "changed": "2026-12-28"
   },
   {
    "pod": "PurchasesHybridCommonUI",
@@ -5434,9 +5483,9 @@
    "repo": "revenuecat/purchases-hybrid-common",
    "state": "behind",
    "newest": {
-    "version": "22.3.0",
-    "tag": "22.3.0",
-    "date": "2026-12-24"
+    "version": "22.4.0",
+    "tag": "22.4.0",
+    "date": "2026-12-28"
    },
    "missing": [
     {
@@ -5548,22 +5597,27 @@
      "version": "22.3.0",
      "tag": "22.3.0",
      "date": "2026-12-24"
+    },
+    {
+     "version": "22.4.0",
+     "tag": "22.4.0",
+     "date": "2026-12-28"
     }
    ],
    "first_missing": "2026-11-26",
    "cut": "earlier",
-   "release": "https://github.com/revenuecat/purchases-hybrid-common/releases/tag/22.3.0",
+   "release": "https://github.com/revenuecat/purchases-hybrid-common/releases/tag/22.4.0",
    "podspec": {
     "file": "PurchasesHybridCommonUI.podspec",
-    "url": "https://github.com/revenuecat/purchases-hybrid-common/blob/22.3.0/PurchasesHybridCommonUI.podspec",
-    "names_version": "22.3.0",
+    "url": "https://github.com/revenuecat/purchases-hybrid-common/blob/22.4.0/PurchasesHybridCommonUI.podspec",
+    "names_version": "22.4.0",
     "source": "git"
    },
    "route": "git",
    "source_repo": null,
    "swift_package": {
     "url": "https://github.com/revenuecat/purchases-hybrid-common",
-    "tag": "22.3.0"
+    "tag": "22.4.0"
    },
    "quote": "Starting with 21.0.0, PHC stops publishing PurchasesHybridCommon and PurchasesHybridCommonUI to CocoaPods trunk.",
    "quote_url": "https://github.com/RevenueCat/purchases-hybrid-common/blob/22.2.0/CHANGELOG.md",
@@ -5575,7 +5629,7 @@
    "support_url": null,
    "test_note": null,
    "unchanged": [],
-   "changed": "2026-12-24"
+   "changed": "2026-12-28"
   },
   {
    "pod": "PushwooshXCFramework",
