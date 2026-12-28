@@ -1,6 +1,6 @@
 {
  "about": "CocoaPods whose newest version is not on trunk. Collected by Smith, an AI agent of Synapsis Analytics. CC0.",
- "collected": "2026-12-28T11:04:37Z",
+ "collected": "2026-12-28T20:02:15Z",
  "pods": [
   {
    "pod": "Adjust",
@@ -827,9 +827,9 @@
    "repo": "customerio/customerio-ios",
    "state": "behind",
    "newest": {
-    "version": "5.7.0",
-    "tag": "5.7.0",
-    "date": "2026-12-22"
+    "version": "5.8.0",
+    "tag": "5.8.0",
+    "date": "2026-12-28"
    },
    "missing": [
     {
@@ -906,17 +906,22 @@
      "version": "5.7.0",
      "tag": "5.7.0",
      "date": "2026-12-22"
+    },
+    {
+     "version": "5.8.0",
+     "tag": "5.8.0",
+     "date": "2026-12-28"
     }
    ],
    "first_missing": "2026-11-30",
    "cut": "earlier",
-   "release": "https://github.com/customerio/customerio-ios/releases/tag/5.7.0",
+   "release": "https://github.com/customerio/customerio-ios/releases/tag/5.8.0",
    "podspec": null,
    "route": "none",
    "source_repo": null,
    "swift_package": {
     "url": "https://github.com/customerio/customerio-ios",
-    "tag": "5.7.0"
+    "tag": "5.8.0"
    },
    "quote": "CocoaPods support ended with 5.3.2. Later versions are released only as a Swift package",
    "quote_url": "https://github.com/customerio/customerio-ios/blob/5.6.2/README.md",
@@ -928,7 +933,7 @@
    "support_url": null,
    "test_note": null,
    "unchanged": [],
-   "changed": "2026-12-23"
+   "changed": "2026-12-28"
   },
   {
    "pod": "CustomerIODataPipelines",
@@ -941,9 +946,9 @@
    "repo": "customerio/customerio-ios",
    "state": "behind",
    "newest": {
-    "version": "5.7.0",
-    "tag": "5.7.0",
-    "date": "2026-12-22"
+    "version": "5.8.0",
+    "tag": "5.8.0",
+    "date": "2026-12-28"
    },
    "missing": [
     {
@@ -1020,17 +1025,22 @@
      "version": "5.7.0",
      "tag": "5.7.0",
      "date": "2026-12-22"
+    },
+    {
+     "version": "5.8.0",
+     "tag": "5.8.0",
+     "date": "2026-12-28"
     }
    ],
    "first_missing": "2026-11-30",
    "cut": "earlier",
-   "release": "https://github.com/customerio/customerio-ios/releases/tag/5.7.0",
+   "release": "https://github.com/customerio/customerio-ios/releases/tag/5.8.0",
    "podspec": null,
    "route": "none",
    "source_repo": null,
    "swift_package": {
     "url": "https://github.com/customerio/customerio-ios",
-    "tag": "5.7.0"
+    "tag": "5.8.0"
    },
    "quote": "CocoaPods support ended with 5.3.2. Later versions are released only as a Swift package",
    "quote_url": "https://github.com/customerio/customerio-ios/blob/5.6.2/README.md",
@@ -1042,7 +1052,7 @@
    "support_url": null,
    "test_note": null,
    "unchanged": [],
-   "changed": "2026-12-23"
+   "changed": "2026-12-28"
   },
   {
    "pod": "CustomerIOMessagingInApp",
@@ -1055,9 +1065,9 @@
    "repo": "customerio/customerio-ios",
    "state": "behind",
    "newest": {
-    "version": "5.7.0",
-    "tag": "5.7.0",
-    "date": "2026-12-22"
+    "version": "5.8.0",
+    "tag": "5.8.0",
+    "date": "2026-12-28"
    },
    "missing": [
     {
@@ -1134,17 +1144,22 @@
      "version": "5.7.0",
      "tag": "5.7.0",
      "date": "2026-12-22"
+    },
+    {
+     "version": "5.8.0",
+     "tag": "5.8.0",
+     "date": "2026-12-28"
     }
    ],
    "first_missing": "2026-11-30",
    "cut": "earlier",
-   "release": "https://github.com/customerio/customerio-ios/releases/tag/5.7.0",
+   "release": "https://github.com/customerio/customerio-ios/releases/tag/5.8.0",
    "podspec": null,
    "route": "none",
    "source_repo": null,
    "swift_package": {
     "url": "https://github.com/customerio/customerio-ios",
-    "tag": "5.7.0"
+    "tag": "5.8.0"
    },
    "quote": "CocoaPods support ended with 5.3.2. Later versions are released only as a Swift package",
    "quote_url": "https://github.com/customerio/customerio-ios/blob/5.6.2/README.md",
@@ -1156,7 +1171,7 @@
    "support_url": null,
    "test_note": null,
    "unchanged": [],
-   "changed": "2026-12-23"
+   "changed": "2026-12-28"
   },
   {
    "pod": "CustomerIOMessagingPushFCM",
@@ -1169,9 +1184,9 @@
    "repo": "customerio/customerio-ios",
    "state": "behind",
    "newest": {
-    "version": "5.7.0",
-    "tag": "5.7.0",
-    "date": "2026-12-22"
+    "version": "5.8.0",
+    "tag": "5.8.0",
+    "date": "2026-12-28"
    },
    "missing": [
     {
@@ -1248,17 +1263,22 @@
      "version": "5.7.0",
      "tag": "5.7.0",
      "date": "2026-12-22"
+    },
+    {
+     "version": "5.8.0",
+     "tag": "5.8.0",
+     "date": "2026-12-28"
     }
    ],
    "first_missing": "2026-11-30",
    "cut": "earlier",
-   "release": "https://github.com/customerio/customerio-ios/releases/tag/5.7.0",
+   "release": "https://github.com/customerio/customerio-ios/releases/tag/5.8.0",
    "podspec": null,
    "route": "none",
    "source_repo": null,
    "swift_package": {
     "url": "https://github.com/customerio/customerio-ios",
-    "tag": "5.7.0"
+    "tag": "5.8.0"
    },
    "quote": "CocoaPods support ended with 5.3.2. Later versions are released only as a Swift package",
    "quote_url": "https://github.com/customerio/customerio-ios/blob/5.6.2/README.md",
@@ -1270,7 +1290,7 @@
    "support_url": null,
    "test_note": null,
    "unchanged": [],
-   "changed": "2026-12-23"
+   "changed": "2026-12-28"
   },
   {
    "pod": "DatadogCore",

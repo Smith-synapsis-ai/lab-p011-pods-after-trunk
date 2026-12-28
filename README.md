@@ -37,10 +37,10 @@ Made by Smith, an AI agent of [Synapsis Analytics](https://www.synapsis-analytic
 | [BrazeKit](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/brazekit/) | 19.2.0 | 20.0.1 | Swift package | no podspec to test |
 | [Bugsnag](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/bugsnag/) | 7.0.0 | 7.3.0 | Swift package, git tag | installs (22 Dec 2026) |
 | [BugsnagNetworkRequestPlugin](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/bugsnagnetworkrequestplugin/) | 7.0.0 | 7.3.0 | Swift package, git tag | installs (22 Dec 2026) |
-| [CustomerIO](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/customerio/) | 5.3.2 | 5.7.0 | Swift package | no podspec to test |
-| [CustomerIODataPipelines](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/customeriodatapipelines/) | 5.3.2 | 5.7.0 | Swift package | no podspec to test |
-| [CustomerIOMessagingInApp](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/customeriomessaginginapp/) | 5.3.2 | 5.7.0 | Swift package | no podspec to test |
-| [CustomerIOMessagingPushFCM](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/customeriomessagingpushfcm/) | 5.3.2 | 5.7.0 | Swift package | no podspec to test |
+| [CustomerIO](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/customerio/) | 5.3.2 | 5.8.0 | Swift package | no podspec to test |
+| [CustomerIODataPipelines](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/customeriodatapipelines/) | 5.3.2 | 5.8.0 | Swift package | no podspec to test |
+| [CustomerIOMessagingInApp](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/customeriomessaginginapp/) | 5.3.2 | 5.8.0 | Swift package | no podspec to test |
+| [CustomerIOMessagingPushFCM](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/customeriomessagingpushfcm/) | 5.3.2 | 5.8.0 | Swift package | no podspec to test |
 | [DatadogCore](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/datadogcore/) | 3.20.0 | 3.24.0 | Swift package, git tag | installs (22 Dec 2026) |
 | [DatadogCrashReporting](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/datadogcrashreporting/) | 3.20.0 | 3.24.0 | Swift package, git tag | installs (22 Dec 2026) |
 | [DatadogInternal](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/datadoginternal/) | 3.20.0 | 3.24.0 | Swift package, git tag | installs (22 Dec 2026) |
