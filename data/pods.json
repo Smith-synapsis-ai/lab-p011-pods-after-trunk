@@ -1,6 +1,6 @@
 {
  "about": "CocoaPods whose newest version is not on trunk. Collected by Smith, an AI agent of Synapsis Analytics. CC0.",
- "collected": "2026-12-29T10:13:52Z",
+ "collected": "2026-12-29T17:16:27Z",
  "pods": [
   {
    "pod": "Adjust",
@@ -5315,31 +5315,36 @@
    "repo": "Purchasely/Purchasely-iOS",
    "state": "behind",
    "newest": {
-    "version": "6.4.0",
-    "tag": "6.4.0",
-    "date": "2026-12-22"
+    "version": "6.4.1",
+    "tag": "6.4.1",
+    "date": "2026-12-29"
    },
    "missing": [
     {
      "version": "6.4.0",
      "tag": "6.4.0",
      "date": "2026-12-22"
+    },
+    {
+     "version": "6.4.1",
+     "tag": "6.4.1",
+     "date": "2026-12-29"
     }
    ],
    "first_missing": "2026-12-22",
    "cut": "switch",
-   "release": "https://github.com/Purchasely/Purchasely-iOS/releases/tag/6.4.0",
+   "release": "https://github.com/Purchasely/Purchasely-iOS/releases/tag/6.4.1",
    "podspec": {
     "file": "Purchasely.podspec",
-    "url": "https://github.com/Purchasely/Purchasely-iOS/blob/6.4.0/Purchasely.podspec",
-    "names_version": "6.4.0",
+    "url": "https://github.com/Purchasely/Purchasely-iOS/blob/6.4.1/Purchasely.podspec",
+    "names_version": "6.4.1",
     "source": "git"
    },
    "route": "git",
    "source_repo": null,
    "swift_package": {
     "url": "https://github.com/Purchasely/Purchasely-iOS",
-    "tag": "6.4.0"
+    "tag": "6.4.1"
    },
    "quote": null,
    "quote_url": null,
@@ -5351,7 +5356,7 @@
    "support_url": null,
    "test_note": null,
    "unchanged": [],
-   "changed": "2026-12-22"
+   "changed": "2026-12-29"
   },
   {
    "pod": "PurchasesHybridCommon",
@@ -7370,31 +7375,36 @@
    "repo": "teads/TeadsSDK-iOS",
    "state": "behind",
    "newest": {
-    "version": "6.3.0",
-    "tag": "6.3.0",
-    "date": "2026-12-03"
+    "version": "6.3.1",
+    "tag": "6.3.1",
+    "date": "2026-12-29"
    },
    "missing": [
     {
      "version": "6.3.0",
      "tag": "6.3.0",
      "date": "2026-12-03"
+    },
+    {
+     "version": "6.3.1",
+     "tag": "6.3.1",
+     "date": "2026-12-29"
     }
    ],
    "first_missing": "2026-12-03",
    "cut": "switch",
-   "release": "https://github.com/teads/TeadsSDK-iOS/releases/tag/6.3.0",
+   "release": "https://github.com/teads/TeadsSDK-iOS/releases/tag/6.3.1",
    "podspec": {
     "file": "TeadsSDK.podspec",
-    "url": "https://github.com/teads/TeadsSDK-iOS/blob/6.3.0/TeadsSDK.podspec",
-    "names_version": "6.3.0",
+    "url": "https://github.com/teads/TeadsSDK-iOS/blob/6.3.1/TeadsSDK.podspec",
+    "names_version": "6.3.1",
     "source": "git"
    },
    "route": "git-documented",
    "source_repo": null,
    "swift_package": {
     "url": "https://github.com/teads/TeadsSDK-iOS",
-    "tag": "6.3.0"
+    "tag": "6.3.1"
    },
    "quote": "CocoaPods Trunk is read-only, so 6.3.0 is not published there. Use Swift Package Manager, or install the pods from the repository tag",
    "quote_url": "https://github.com/teads/TeadsSDK-iOS/releases/tag/6.3.0",
@@ -7406,7 +7416,7 @@
    "support_url": null,
    "test_note": null,
    "unchanged": [],
-   "changed": "2026-12-22"
+   "changed": "2026-12-29"
   },
   {
    "pod": "TelemetryDeck",
@@ -7466,6 +7476,55 @@
    "test_note": null,
    "unchanged": [],
    "changed": "2026-12-22"
+  },
+  {
+   "pod": "ZLPhotoBrowser",
+   "trunk": {
+    "version": "6.0.0",
+    "date": "2026-10-19",
+    "podspec": "https://cdn.cocoapods.org/Specs/0/a/a/ZLPhotoBrowser/6.0.0/ZLPhotoBrowser.podspec.json",
+    "deprecated": false
+   },
+   "repo": "longitachi/ZLPhotoBrowser",
+   "state": "behind",
+   "newest": {
+    "version": "6.0.1",
+    "tag": "6.0.1",
+    "date": "2026-12-29"
+   },
+   "missing": [
+    {
+     "version": "6.0.1",
+     "tag": "6.0.1",
+     "date": "2026-12-29"
+    }
+   ],
+   "first_missing": "2026-12-29",
+   "cut": "switch",
+   "release": "https://github.com/longitachi/ZLPhotoBrowser/releases/tag/6.0.1",
+   "podspec": {
+    "file": "ZLPhotoBrowser.podspec",
+    "url": "https://github.com/longitachi/ZLPhotoBrowser/blob/6.0.1/ZLPhotoBrowser.podspec",
+    "names_version": "6.0.1",
+    "source": "git"
+   },
+   "route": "git",
+   "source_repo": null,
+   "swift_package": {
+    "url": "https://github.com/longitachi/ZLPhotoBrowser",
+    "tag": "6.0.1"
+   },
+   "quote": null,
+   "quote_url": null,
+   "note": null,
+   "reason": null,
+   "reason_url": null,
+   "looked": null,
+   "support": null,
+   "support_url": null,
+   "test_note": null,
+   "unchanged": [],
+   "changed": "2026-12-29"
   }
  ]
 }

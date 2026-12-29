@@ -1,6 +1,6 @@
 {
  "about": "CocoaPods that trunk was behind on before it became read-only on 2 December 2026: trunk's newest stable version, and the newest stable GitHub release of the vendor. package_swift: that release has a Package.swift in its root. We tested no way to install these. Collected by Smith, an AI agent of Synapsis Analytics. CC0.",
- "collected": "2026-12-22T17:12:08Z",
+ "collected": "2026-12-29T17:16:27Z",
  "pods": [
   {
    "pod": "ActiveLabel",
@@ -30,13 +30,13 @@
     "deprecated": false
    },
    "newest": {
-    "version": "4.8.0",
-    "tag": "4.8.0",
-    "date": "2026-12-15"
+    "version": "4.9.0",
+    "tag": "4.9.0",
+    "date": "2026-12-29"
    },
-   "release": "https://github.com/adaptyteam/AdaptySDK-iOS/releases/tag/4.8.0",
+   "release": "https://github.com/adaptyteam/AdaptySDK-iOS/releases/tag/4.9.0",
    "package_swift": true,
-   "changed": "2026-12-22"
+   "changed": "2026-12-29"
   },
   {
    "pod": "AdaptyUI",
@@ -48,13 +48,13 @@
     "deprecated": false
    },
    "newest": {
-    "version": "4.8.0",
-    "tag": "4.8.0",
-    "date": "2026-12-15"
+    "version": "4.9.0",
+    "tag": "4.9.0",
+    "date": "2026-12-29"
    },
-   "release": "https://github.com/adaptyteam/AdaptySDK-iOS/releases/tag/4.8.0",
+   "release": "https://github.com/adaptyteam/AdaptySDK-iOS/releases/tag/4.9.0",
    "package_swift": true,
-   "changed": "2026-12-22"
+   "changed": "2026-12-29"
   },
   {
    "pod": "AdyenNetworking",
