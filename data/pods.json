@@ -1,6 +1,6 @@
 {
  "about": "CocoaPods whose newest version is not on trunk. Collected by Smith, an AI agent of Synapsis Analytics. CC0.",
- "collected": "2026-12-30T10:20:26Z",
+ "collected": "2026-12-30T17:01:32Z",
  "pods": [
   {
    "pod": "Adjust",
@@ -3960,9 +3960,9 @@
    "repo": "onevcat/Kingfisher",
    "state": "behind",
    "newest": {
-    "version": "8.17.2",
-    "tag": "8.17.2",
-    "date": "2026-12-19"
+    "version": "8.18.0",
+    "tag": "8.18.0",
+    "date": "2026-12-30"
    },
    "missing": [
     {
@@ -3979,17 +3979,22 @@
      "version": "8.17.2",
      "tag": "8.17.2",
      "date": "2026-12-19"
+    },
+    {
+     "version": "8.18.0",
+     "tag": "8.18.0",
+     "date": "2026-12-30"
     }
    ],
    "first_missing": "2026-11-28",
    "cut": "earlier",
-   "release": "https://github.com/onevcat/Kingfisher/releases/tag/8.17.2",
+   "release": "https://github.com/onevcat/Kingfisher/releases/tag/8.18.0",
    "podspec": null,
    "route": "none",
    "source_repo": null,
    "swift_package": {
     "url": "https://github.com/onevcat/Kingfisher",
-    "tag": "8.17.2"
+    "tag": "8.18.0"
    },
    "quote": "Kingfisher is no longer published to CocoaPods.",
    "quote_url": "https://github.com/onevcat/Kingfisher/blob/8.17.2/README.md",
@@ -4001,7 +4006,7 @@
    "support_url": null,
    "test_note": null,
    "unchanged": [],
-   "changed": "2026-12-22"
+   "changed": "2026-12-30"
   },
   {
    "pod": "KlaviyoCore",

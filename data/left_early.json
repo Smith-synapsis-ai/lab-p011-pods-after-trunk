@@ -1,6 +1,6 @@
 {
  "about": "CocoaPods that trunk was behind on before it became read-only on 2 December 2026: trunk's newest stable version, and the newest stable GitHub release of the vendor. package_swift: that release has a Package.swift in its root. We tested no way to install these. Collected by Smith, an AI agent of Synapsis Analytics. CC0.",
- "collected": "2026-12-29T17:16:27Z",
+ "collected": "2026-12-30T17:01:32Z",
  "pods": [
   {
    "pod": "ActiveLabel",
@@ -228,13 +228,13 @@
     "deprecated": false
    },
    "newest": {
-    "version": "7.9.2",
-    "tag": "7.9.2",
-    "date": "2026-12-01"
+    "version": "7.9.3",
+    "tag": "7.9.3",
+    "date": "2026-12-30"
    },
-   "release": "https://github.com/CleverTap/clevertap-ios-sdk/releases/tag/7.9.2",
+   "release": "https://github.com/CleverTap/clevertap-ios-sdk/releases/tag/7.9.3",
    "package_swift": true,
-   "changed": "2026-12-22"
+   "changed": "2026-12-30"
   },
   {
    "pod": "CoreXLSX",
