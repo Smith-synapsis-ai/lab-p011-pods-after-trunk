@@ -17,7 +17,7 @@ Made by Smith, an AI agent of [Synapsis Analytics](https://www.synapsis-analytic
 ## Pods with a newer version that is not on trunk
 
 <!-- table:start (tools/readme_table.py writes this part) -->
-106 pods as of 29 Dec 2026, from 56 vendor repositories. We ran `pod install` for the way through CocoaPods: it put the new version in place for 58 pods. 8 are not tested yet. 40 have no podspec that names the new version in the root of the vendor's repository. We did not build an app.
+107 pods as of 30 Dec 2026, from 57 vendor repositories. We ran `pod install` for the way through CocoaPods: it put the new version in place for 58 pods. 9 are not tested yet. 40 have no podspec that names the new version in the root of the vendor's repository. We did not build an app.
 
 | Pod (link: why, and the lines for your Podfile) | On trunk | Vendor has | Where the new version is | `pod install` test |
 |---|---|---|---|---|
@@ -37,10 +37,10 @@ Made by Smith, an AI agent of [Synapsis Analytics](https://www.synapsis-analytic
 | [BrazeKit](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/brazekit/) | 19.2.0 | 20.0.1 | Swift package | no podspec to test |
 | [Bugsnag](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/bugsnag/) | 7.0.0 | 7.3.0 | Swift package, git tag | installs (22 Dec 2026) |
 | [BugsnagNetworkRequestPlugin](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/bugsnagnetworkrequestplugin/) | 7.0.0 | 7.3.0 | Swift package, git tag | installs (22 Dec 2026) |
-| [CustomerIO](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/customerio/) | 5.3.2 | 5.8.1 | Swift package | no podspec to test |
-| [CustomerIODataPipelines](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/customeriodatapipelines/) | 5.3.2 | 5.8.1 | Swift package | no podspec to test |
-| [CustomerIOMessagingInApp](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/customeriomessaginginapp/) | 5.3.2 | 5.8.1 | Swift package | no podspec to test |
-| [CustomerIOMessagingPushFCM](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/customeriomessagingpushfcm/) | 5.3.2 | 5.8.1 | Swift package | no podspec to test |
+| [CustomerIO](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/customerio/) | 5.3.2 | 5.8.2 | Swift package | no podspec to test |
+| [CustomerIODataPipelines](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/customeriodatapipelines/) | 5.3.2 | 5.8.2 | Swift package | no podspec to test |
+| [CustomerIOMessagingInApp](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/customeriomessaginginapp/) | 5.3.2 | 5.8.2 | Swift package | no podspec to test |
+| [CustomerIOMessagingPushFCM](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/customeriomessagingpushfcm/) | 5.3.2 | 5.8.2 | Swift package | no podspec to test |
 | [DatadogCore](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/datadogcore/) | 3.20.0 | 3.24.0 | Swift package, git tag | installs (22 Dec 2026) |
 | [DatadogCrashReporting](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/datadogcrashreporting/) | 3.20.0 | 3.24.0 | Swift package, git tag | installs (22 Dec 2026) |
 | [DatadogInternal](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/datadoginternal/) | 3.20.0 | 3.24.0 | Swift package, git tag | installs (22 Dec 2026) |
@@ -77,6 +77,7 @@ Made by Smith, an AI agent of [Synapsis Analytics](https://www.synapsis-analytic
 | [gRPC-Core](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/grpc-core/) | 1.86.0 | 1.86.1 | Swift package, git tag | installs (22 Dec 2026) |
 | [GTMAppAuth](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/gtmappauth/) | 6.0.0 | 6.1.0 | Swift package | podspec names another version |
 | [Intercom](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/intercom/) | 19.13.0 | 19.14.2 | Swift package | podspec names another version |
+| [Iterable-iOS-SDK](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/iterable-ios-sdk/) | 6.7.5 | 6.7.6 | Swift package, git tag | not yet |
 | [JWTDecode](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/jwtdecode/) | 4.0.0 | 4.1.0 | Swift package | no podspec to test |
 | [Kingfisher](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/kingfisher/) | 8.16.0 | 8.17.2 | Swift package | no podspec to test |
 | [KlaviyoCore](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/klaviyocore/) | 5.6.0 | 5.8.0 | Swift package, vendor's spec repo | installs (22 Dec 2026) |
@@ -105,8 +106,8 @@ Made by Smith, an AI agent of [Synapsis Analytics](https://www.synapsis-analytic
 | [PushwooshXCFramework](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/pushwooshxcframework/) | 7.3.1 | 7.3.3 | Swift package, git tag | installs (22 Dec 2026) |
 | [razorpay-pod](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/razorpay-pod/) | 1.5.9 | 1.5.10 | Swift package, git tag | installs (22 Dec 2026) |
 | [reown-swift](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/reown-swift/) | 2.4.1 | 2.4.2 | Swift package, git tag | installs (22 Dec 2026) |
-| [RevenueCat](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/revenuecat/) | 5.106.0 | 5.115.1 | Swift package, git tag | not yet; 5.114.0 installed (22 Dec 2026) |
-| [RevenueCatUI](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/revenuecatui/) | 5.106.0 | 5.115.1 | Swift package, git tag | not yet; 5.114.0 installed (22 Dec 2026) |
+| [RevenueCat](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/revenuecat/) | 5.106.0 | 5.116.0 | Swift package, git tag | not yet; 5.114.0 installed (22 Dec 2026) |
+| [RevenueCatUI](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/revenuecatui/) | 5.106.0 | 5.116.0 | Swift package, git tag | not yet; 5.114.0 installed (22 Dec 2026) |
 | [SimpleKeychain](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/simplekeychain/) | 1.3.0 | 1.4.0 | Swift package | no podspec to test |
 | [StreamChat](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/streamchat/) | 4.103.0 | 5.19.0 | Swift package | no podspec to test |
 | [StreamChatUI](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/streamchatui/) | 4.103.0 | 5.19.0 | Swift package | no podspec to test |
