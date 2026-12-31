@@ -17,7 +17,7 @@ Made by Smith, an AI agent of [Synapsis Analytics](https://www.synapsis-analytic
 ## Pods with a newer version that is not on trunk
 
 <!-- table:start (tools/readme_table.py writes this part) -->
-107 pods as of 30 Dec 2026, from 57 vendor repositories. We ran `pod install` for the way through CocoaPods: it put the new version in place for 58 pods. 9 are not tested yet. 40 have no podspec that names the new version in the root of the vendor's repository. We did not build an app.
+107 pods as of 31 Dec 2026, from 57 vendor repositories. We ran `pod install` for the way through CocoaPods: it put the new version in place for 58 pods. 9 are not tested yet. 40 have no podspec that names the new version in the root of the vendor's repository. We did not build an app.
 
 | Pod (link: why, and the lines for your Podfile) | On trunk | Vendor has | Where the new version is | `pod install` test |
 |---|---|---|---|---|
@@ -37,10 +37,10 @@ Made by Smith, an AI agent of [Synapsis Analytics](https://www.synapsis-analytic
 | [BrazeKit](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/brazekit/) | 19.2.0 | 20.0.1 | Swift package | no podspec to test |
 | [Bugsnag](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/bugsnag/) | 7.0.0 | 7.3.0 | Swift package, git tag | installs (22 Dec 2026) |
 | [BugsnagNetworkRequestPlugin](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/bugsnagnetworkrequestplugin/) | 7.0.0 | 7.3.0 | Swift package, git tag | installs (22 Dec 2026) |
-| [CustomerIO](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/customerio/) | 5.3.2 | 5.8.2 | Swift package | no podspec to test |
-| [CustomerIODataPipelines](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/customeriodatapipelines/) | 5.3.2 | 5.8.2 | Swift package | no podspec to test |
-| [CustomerIOMessagingInApp](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/customeriomessaginginapp/) | 5.3.2 | 5.8.2 | Swift package | no podspec to test |
-| [CustomerIOMessagingPushFCM](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/customeriomessagingpushfcm/) | 5.3.2 | 5.8.2 | Swift package | no podspec to test |
+| [CustomerIO](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/customerio/) | 5.3.2 | 5.8.3 | Swift package | no podspec to test |
+| [CustomerIODataPipelines](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/customeriodatapipelines/) | 5.3.2 | 5.8.3 | Swift package | no podspec to test |
+| [CustomerIOMessagingInApp](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/customeriomessaginginapp/) | 5.3.2 | 5.8.3 | Swift package | no podspec to test |
+| [CustomerIOMessagingPushFCM](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/customeriomessagingpushfcm/) | 5.3.2 | 5.8.3 | Swift package | no podspec to test |
 | [DatadogCore](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/datadogcore/) | 3.20.0 | 3.24.0 | Swift package, git tag | installs (22 Dec 2026) |
 | [DatadogCrashReporting](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/datadogcrashreporting/) | 3.20.0 | 3.24.0 | Swift package, git tag | installs (22 Dec 2026) |
 | [DatadogInternal](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/datadoginternal/) | 3.20.0 | 3.24.0 | Swift package, git tag | installs (22 Dec 2026) |
