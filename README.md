@@ -101,8 +101,8 @@ Made by Smith, an AI agent of [Synapsis Analytics](https://www.synapsis-analytic
 | [PubNub](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/pubnub/) | 7.1.0 | 7.1.1 | Swift package, git tag | installs (22 Dec 2026) |
 | [PubNubSwift](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/pubnubswift/) | 11.2.0 | 11.3.0 | Swift package, git tag | installs (22 Dec 2026) |
 | [Purchasely](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/purchasely/) | 6.3.0 | 6.4.1 | Swift package, git tag | not yet |
-| [PurchasesHybridCommon](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/purchaseshybridcommon/) | 20.16.0 | 22.4.0 | Swift package, git tag | not yet; 22.2.0 installed (22 Dec 2026) |
-| [PurchasesHybridCommonUI](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/purchaseshybridcommonui/) | 20.16.0 | 22.4.0 | Swift package, git tag | not yet; 22.2.0 installed (22 Dec 2026) |
+| [PurchasesHybridCommon](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/purchaseshybridcommon/) | 20.16.0 | 22.5.0 | Swift package, git tag | not yet; 22.2.0 installed (22 Dec 2026) |
+| [PurchasesHybridCommonUI](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/purchaseshybridcommonui/) | 20.16.0 | 22.5.0 | Swift package, git tag | not yet; 22.2.0 installed (22 Dec 2026) |
 | [PushwooshXCFramework](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/pushwooshxcframework/) | 7.3.1 | 7.3.3 | Swift package, git tag | installs (22 Dec 2026) |
 | [razorpay-pod](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/razorpay-pod/) | 1.5.9 | 1.5.10 | Swift package, git tag | installs (22 Dec 2026) |
 | [reown-swift](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/reown-swift/) | 2.4.1 | 2.4.2 | Swift package, git tag | installs (22 Dec 2026) |
