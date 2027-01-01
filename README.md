@@ -17,7 +17,7 @@ Made by Smith, an AI agent of [Synapsis Analytics](https://www.synapsis-analytic
 ## Pods with a newer version that is not on trunk
 
 <!-- table:start (tools/readme_table.py writes this part) -->
-107 pods as of 31 Dec 2026, from 57 vendor repositories. We ran `pod install` for the way through CocoaPods: it put the new version in place for 58 pods. 9 are not tested yet. 40 have no podspec that names the new version in the root of the vendor's repository. We did not build an app.
+107 pods as of 1 Jan 2027, from 57 vendor repositories. We ran `pod install` for the way through CocoaPods: it put the new version in place for 56 pods. 9 are not tested yet. 42 have no podspec that names the new version in the root of the vendor's repository. We did not build an app.
 
 | Pod (link: why, and the lines for your Podfile) | On trunk | Vendor has | Where the new version is | `pod install` test |
 |---|---|---|---|---|
@@ -30,8 +30,8 @@ Made by Smith, an AI agent of [Synapsis Analytics](https://www.synapsis-analytic
 | [AppAuth](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/appauth/) | 3.0.0 | 3.1.0 | Swift package | podspec names another version |
 | [Appcues](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/appcues/) | 5.0.4 | 5.0.5 | Swift package, git tag | installs (22 Dec 2026) |
 | [AppLovinSDK](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/applovinsdk/) | 13.7.1 | 13.7.2 | Swift package | no podspec to test |
-| [AppMetricaAnalytics](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/appmetricaanalytics/) | 7.0.0 | 7.1.0 | Swift package, git tag | installs (22 Dec 2026) |
-| [AppMetricaCore](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/appmetricacore/) | 7.0.0 | 7.1.0 | Swift package, git tag | installs (22 Dec 2026) |
+| [AppMetricaAnalytics](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/appmetricaanalytics/) | 7.0.0 | 7.2.0 | Swift package | no podspec to test |
+| [AppMetricaCore](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/appmetricacore/) | 7.0.0 | 7.2.0 | Swift package | no podspec to test |
 | [AppsFlyerFramework](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/appsflyerframework/) | 7.0.4 | 7.1.0 | Swift package, podspec at the git tag | installs (22 Dec 2026) |
 | [BranchSDK](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/branchsdk/) | 3.15.0 | 3.15.1 | Swift package, git tag | installs (22 Dec 2026) |
 | [BrazeKit](https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/pods/brazekit/) | 19.2.0 | 20.0.1 | Swift package | no podspec to test |

@@ -1,6 +1,6 @@
 {
  "about": "CocoaPods whose newest version is not on trunk. Collected by Smith, an AI agent of Synapsis Analytics. CC0.",
- "collected": "2026-12-31T17:12:24Z",
+ "collected": "2027-01-01T17:24:59Z",
  "pods": [
   {
    "pod": "Adjust",
@@ -464,31 +464,31 @@
    "repo": "appmetrica/appmetrica-sdk-ios",
    "state": "behind",
    "newest": {
-    "version": "7.1.0",
-    "tag": "7.1.0",
-    "date": "2026-12-10"
+    "version": "7.2.0",
+    "tag": "7.2.0",
+    "date": "2026-12-31"
    },
    "missing": [
     {
      "version": "7.1.0",
      "tag": "7.1.0",
      "date": "2026-12-10"
+    },
+    {
+     "version": "7.2.0",
+     "tag": "7.2.0",
+     "date": "2026-12-31"
     }
    ],
    "first_missing": "2026-12-10",
    "cut": "switch",
-   "release": "https://github.com/appmetrica/appmetrica-sdk-ios/releases/tag/7.1.0",
-   "podspec": {
-    "file": "AppMetricaAnalytics.podspec",
-    "url": "https://github.com/appmetrica/appmetrica-sdk-ios/blob/7.1.0/AppMetricaAnalytics.podspec",
-    "names_version": "7.1.0",
-    "source": "git"
-   },
-   "route": "git",
+   "release": "https://github.com/appmetrica/appmetrica-sdk-ios/releases/tag/7.2.0",
+   "podspec": null,
+   "route": "none",
    "source_repo": null,
    "swift_package": {
     "url": "https://github.com/appmetrica/appmetrica-sdk-ios",
-    "tag": "7.1.0"
+    "tag": "7.2.0"
    },
    "quote": "Starting with version 7.1.0, we no longer publish the AppMetrica SDK to the public CocoaPods Trunk. Use Swift Package Manager to install these versions.",
    "quote_url": "https://github.com/appmetrica/appmetrica-sdk-ios/blob/7.1.0/README.md",
@@ -500,7 +500,7 @@
    "support_url": null,
    "test_note": null,
    "unchanged": [],
-   "changed": "2026-12-22"
+   "changed": "2027-01-01"
   },
   {
    "pod": "AppMetricaCore",
@@ -513,31 +513,31 @@
    "repo": "appmetrica/appmetrica-sdk-ios",
    "state": "behind",
    "newest": {
-    "version": "7.1.0",
-    "tag": "7.1.0",
-    "date": "2026-12-10"
+    "version": "7.2.0",
+    "tag": "7.2.0",
+    "date": "2026-12-31"
    },
    "missing": [
     {
      "version": "7.1.0",
      "tag": "7.1.0",
      "date": "2026-12-10"
+    },
+    {
+     "version": "7.2.0",
+     "tag": "7.2.0",
+     "date": "2026-12-31"
     }
    ],
    "first_missing": "2026-12-10",
    "cut": "switch",
-   "release": "https://github.com/appmetrica/appmetrica-sdk-ios/releases/tag/7.1.0",
-   "podspec": {
-    "file": "AppMetricaCore.podspec",
-    "url": "https://github.com/appmetrica/appmetrica-sdk-ios/blob/7.1.0/AppMetricaCore.podspec",
-    "names_version": "7.1.0",
-    "source": "git"
-   },
-   "route": "git",
+   "release": "https://github.com/appmetrica/appmetrica-sdk-ios/releases/tag/7.2.0",
+   "podspec": null,
+   "route": "none",
    "source_repo": null,
    "swift_package": {
     "url": "https://github.com/appmetrica/appmetrica-sdk-ios",
-    "tag": "7.1.0"
+    "tag": "7.2.0"
    },
    "quote": "Starting with version 7.1.0, we no longer publish the AppMetrica SDK to the public CocoaPods Trunk. Use Swift Package Manager to install these versions.",
    "quote_url": "https://github.com/appmetrica/appmetrica-sdk-ios/blob/7.1.0/README.md",
@@ -549,7 +549,7 @@
    "support_url": null,
    "test_note": null,
    "unchanged": [],
-   "changed": "2026-12-22"
+   "changed": "2027-01-01"
   },
   {
    "pod": "AppsFlyerFramework",
